@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "body": {
+    "date": "2026-11-08",
+    "high_priority": [],
+    "medium_priority": [],
+    "low_priority": [],
+    "no_crop_plan": [
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Ravi",
+        "phone": "+919833000001",
+        "crops": [
+          {
+            "crop_id": "<id>",
+            "crop_name": "Njali poovan"
+          },
+          {
+            "crop_id": "<id>",
+            "crop_name": "Tomato"
+          }
+        ],
+        "priority": "UNKNOWN",
+        "note": "No crop plan uploaded"
+      },
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Walk-in Farmer",
+        "phone": "+919833000002",
+        "crops": [
+          {
+            "crop_id": "<id>",
+            "crop_name": "Njali poovan"
+          },
+          {
+            "crop_id": "<id>",
+            "crop_name": "Tomato"
+          }
+        ],
+        "priority": "UNKNOWN",
+        "note": "No crop plan uploaded"
+      }
+    ]
+  }
+}

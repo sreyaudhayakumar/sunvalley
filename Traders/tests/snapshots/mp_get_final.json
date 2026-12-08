@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "farmer_id": "<id>",
+    "farmer_name": "Farmer One",
+    "total_payable": 2850.0,
+    "total_paid": 150.0,
+    "balance": 2700.0,
+    "payment_methods": [
+      "bank"
+    ],
+    "payments": [
+      {
+        "id": "<id>",
+        "amount": 100.0,
+        "payment_method": "bank",
+        "payment_reference": "",
+        "bank_transaction_id": "",
+        "paid_date": "<today>"
+      },
+      {
+        "id": "<id>",
+        "amount": 50.0,
+        "payment_method": "bank",
+        "payment_reference": "",
+        "bank_transaction_id": "",
+        "paid_date": "<today>"
+      }
+    ]
+  }
+}

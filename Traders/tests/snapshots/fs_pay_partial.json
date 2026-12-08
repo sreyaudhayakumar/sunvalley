@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "message": "Payment updated successfully",
+    "farmer": "Farmer One",
+    "crop": "Banana",
+    "total_payable": 2850.0,
+    "total_paid": 1000.0,
+    "balance": 1850.0,
+    "payment_breakdown": {
+      "cash": 1000.0,
+      "upi": 0,
+      "bank": 0
+    },
+    "status": "partial"
+  }
+}

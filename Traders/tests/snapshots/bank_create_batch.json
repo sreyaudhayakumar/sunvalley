@@ -1,0 +1,10 @@
+{
+  "status": 200,
+  "body": {
+    "message": "Bank batch created",
+    "batch_id": "<id>",
+    "batch_name": "BATCH-<stamp>",
+    "total_amount": 950.0,
+    "farmers_count": 1
+  }
+}

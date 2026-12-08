@@ -1,0 +1,11 @@
+{
+  "status": 201,
+  "body": {
+    "id": "<id>",
+    "service_name": "openweather",
+    "api_url": "https://api.example.test/",
+    "is_active": true,
+    "created_at": "<datetime>",
+    "updated_at": "<datetime>"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "status": 200,
+  "body": {
+    "message": "Login successful",
+    "user_id": "<id>",
+    "user_type": "farmer",
+    "token": "<token>",
+    "access": "<token>",
+    "refresh": "<token>",
+    "user": {
+      "id": "<id>",
+      "name": "Farmer One",
+      "phone_number": "+919800000002",
+      "email": null,
+      "created_at": "<datetime>",
+      "updated_at": "<datetime>"
+    }
+  }
+}

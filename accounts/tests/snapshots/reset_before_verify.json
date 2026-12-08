@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "Please verify the OTP before resetting your MPIN."
+  }
+}

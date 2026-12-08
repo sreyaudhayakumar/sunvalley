@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "body": {
+    "date": "<today>",
+    "count": 0,
+    "results": []
+  }
+}

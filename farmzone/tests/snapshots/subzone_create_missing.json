@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "zone and boundary are required"
+  }
+}

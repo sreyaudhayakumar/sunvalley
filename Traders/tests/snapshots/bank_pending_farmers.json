@@ -1,0 +1,74 @@
+{
+  "status": 200,
+  "body": {
+    "count": 2,
+    "filters": {
+      "farmer_id": null,
+      "crop_id": null,
+      "date": null,
+      "min_balance": null
+    },
+    "results": [
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Farmer Two",
+        "phone": "+919811000003",
+        "bank_name": null,
+        "account_number": null,
+        "ifsc": null,
+        "total_payable": 950.0,
+        "total_paid": 0.0,
+        "total_balance": 950.0,
+        "crops": [
+          {
+            "farmer_settlement_id": "<id>",
+            "crop_id": "<id>",
+            "crop_name": "Banana",
+            "settlement_date": "2026-01-15",
+            "amount_payable": 950.0,
+            "paid_amount": 0.0,
+            "balance": 950.0,
+            "is_paid": false,
+            "status": "incomplete",
+            "payment_breakdown": {
+              "cash": 0,
+              "upi": 0,
+              "bank": 0
+            },
+            "transaction_ids": []
+          }
+        ]
+      },
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Farmer One",
+        "phone": "+919811000002",
+        "bank_name": null,
+        "account_number": null,
+        "ifsc": null,
+        "total_payable": 2850.0,
+        "total_paid": 1000.0,
+        "total_balance": 1850.0,
+        "crops": [
+          {
+            "farmer_settlement_id": "<id>",
+            "crop_id": "<id>",
+            "crop_name": "Banana",
+            "settlement_date": "2026-01-15",
+            "amount_payable": 2850.0,
+            "paid_amount": 1000.0,
+            "balance": 1850.0,
+            "is_paid": false,
+            "status": "partial",
+            "payment_breakdown": {
+              "cash": 1000.0,
+              "upi": 0,
+              "bank": 0
+            },
+            "transaction_ids": []
+          }
+        ]
+      }
+    ]
+  }
+}

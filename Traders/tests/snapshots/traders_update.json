@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<id>",
+    "name": "Trader One",
+    "phone_number": "9811000100",
+    "email": null,
+    "company_name": "T1 Co",
+    "sunvalleys": [
+      "<id>"
+    ],
+    "address": "Market Road",
+    "created_at": "<datetime>"
+  }
+}

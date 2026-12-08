@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "registered": true,
+    "otp_verified": true,
+    "needs_login_setup": false,
+    "device_trusted": false,
+    "needs_otp": true,
+    "sunvalley": {
+      "id": "<id>",
+      "name": "Snapshot SunValley"
+    }
+  }
+}

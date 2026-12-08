@@ -1,0 +1,153 @@
+{
+  "status": 200,
+  "body": {
+    "filters": {
+      "date": "<today>",
+      "period": null,
+      "group_by": "day",
+      "start_date": null,
+      "end_date": null,
+      "crop_id": null,
+      "farmer_id": null,
+      "trader_id": null,
+      "payment_status": null,
+      "min_stock": null,
+      "max_stock": null,
+      "commission_percentage": null,
+      "min_commission_percentage": null,
+      "max_commission_percentage": null,
+      "min_commission_amount": null,
+      "max_commission_amount": null,
+      "sunvalley_ids": [
+        "<id>"
+      ]
+    },
+    "today_summary": {
+      "total_farmers": 2,
+      "total_traders": 1,
+      "active_farmers": 1,
+      "active_traders": 1,
+      "total_crops": 1,
+      "total_lots": 1,
+      "total_stock_received": 120.0,
+      "total_stock_sold": 150.0,
+      "remaining_stock": -30.0,
+      "commission_earned": 375.0,
+      "amount_paid_to_farmers": 1000.0,
+      "pending_amount": 6125.0
+    },
+    "commission_summary": {
+      "quantity_sold": 150.0,
+      "gross_sales": 7500.0,
+      "commission_earned": 375.0,
+      "net_to_farmers": 7125.0,
+      "effective_rate": 5.0,
+      "settlements": 1,
+      "farmers": 2,
+      "traders": 1,
+      "by_sunvalley": [
+        {
+          "sunvalley": {
+            "id": "<id>",
+            "name": "Snapshot SunValley"
+          },
+          "quantity_sold": 150.0,
+          "gross_sales": 7500.0,
+          "commission_earned": 375.0,
+          "net_to_farmers": 7125.0,
+          "effective_rate": 5.0,
+          "settlements": 1,
+          "farmers": 2,
+          "traders": 1,
+          "share_pct": 100.0
+        }
+      ],
+      "by_crop": [
+        {
+          "crop": {
+            "id": "<id>",
+            "name": "Banana"
+          },
+          "quantity_sold": 150.0,
+          "gross_sales": 7500.0,
+          "commission_earned": 375.0,
+          "net_to_farmers": 7125.0,
+          "effective_rate": 5.0,
+          "settlements": 1,
+          "farmers": 2,
+          "traders": 1,
+          "share_pct": 100.0
+        }
+      ],
+      "by_commission_rate": [
+        {
+          "commission_percentage": 5.0,
+          "quantity_sold": 150.0,
+          "gross_sales": 7500.0,
+          "commission_earned": 375.0,
+          "net_to_farmers": 7125.0,
+          "effective_rate": 5.0,
+          "settlements": 1,
+          "farmers": 2,
+          "traders": 1,
+          "share_pct": 100.0
+        }
+      ]
+    },
+    "date_wise_summary": [
+      {
+        "date": "20-Jan-2026",
+        "period_start": "<today>",
+        "period_end": "<today>",
+        "stock_received": 120.0,
+        "stock_sold": 150.0,
+        "remaining_stock": -30.0,
+        "commission_earned": 375.0,
+        "amount_paid_to_farmers": 1000.0,
+        "pending_amount": 6125.0
+      }
+    ],
+    "crop_wise_summary": [
+      {
+        "crop_id": "<id>",
+        "crop_name": "Banana",
+        "stock_received": 120.0,
+        "stock_sold": 150.0,
+        "remaining_stock": -30.0
+      }
+    ],
+    "farmer_wise_details": [
+      {
+        "farmer": {
+          "id": "<id>",
+          "name": "Farmer One"
+        },
+        "harvest": {
+          "total_harvest": 120.0
+        },
+        "lots": {
+          "total_lots": 1,
+          "total_stock": 120.0,
+          "remaining_stock": 70.0
+        },
+        "traders": [
+          {
+            "trader_id": "<id>",
+            "trader_name": "Trader One",
+            "quantity_sold": 60.0
+          },
+          {
+            "trader_id": "<id>",
+            "trader_name": "Trader One",
+            "quantity_sold": 50.0
+          }
+        ],
+        "payments": {
+          "amount_paid": 1000.0,
+          "pending_amount": 4225.0
+        },
+        "status": "partial"
+      }
+    ]
+  }
+}

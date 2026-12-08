@@ -1,0 +1,13 @@
+{
+  "status": 200,
+  "body": {
+    "crop_id": "<id>",
+    "crop_name": "Banana",
+    "total_collected": 100.0,
+    "total_sold": 75.5,
+    "balance_stock": 24.5,
+    "total_amount": 2718.0,
+    "settled": 0.0,
+    "pending": 2718.0
+  }
+}

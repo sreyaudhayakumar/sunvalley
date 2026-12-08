@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "Ginger is not on your SunValley crop list. Only SunValley list crops can be sold through SunValley. Add it to the SunValley crop list first. Nothing was saved."
+  }
+}

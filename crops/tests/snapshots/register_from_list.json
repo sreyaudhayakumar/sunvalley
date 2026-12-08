@@ -1,0 +1,20 @@
+{
+  "status": 201,
+  "body": {
+    "id": "<id>",
+    "crop_id": "CRCAT-<code>",
+    "crop_name": "Thakkali",
+    "master_crop": {
+      "id": "<id>",
+      "name": "Tomato"
+    },
+    "variety": null,
+    "image": null,
+    "color": "#382AFF",
+    "created_by": "<id>",
+    "created": "<datetime>",
+    "updated": "<datetime>",
+    "sunvalley_crop": "<id>",
+    "is_other_crop": false
+  }
+}

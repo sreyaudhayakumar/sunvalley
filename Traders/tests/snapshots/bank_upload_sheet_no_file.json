@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "batch_id and file required"
+  }
+}

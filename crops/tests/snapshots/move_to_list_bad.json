@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "This crop is not on your SunValley list."
+  }
+}

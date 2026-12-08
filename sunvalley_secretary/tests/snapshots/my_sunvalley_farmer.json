@@ -1,0 +1,6 @@
+{
+  "status": 403,
+  "body": {
+    "error": "User is not a SunValley admin"
+  }
+}

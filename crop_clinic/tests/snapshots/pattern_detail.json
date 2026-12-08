@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<uuid>",
+    "master_crop_name": "Banana",
+    "crop_master_image": null,
+    "issue_summary": "Leaf spot on banana",
+    "center_latitude": 10.005,
+    "center_longitude": 76.305,
+    "radius_km": 10.0,
+    "affected_farms_count": 0,
+    "first_reported_at": "<datetime>",
+    "last_reported_at": "<datetime>",
+    "severity": "high",
+    "severity_display": "High",
+    "admin_notified": false,
+    "admin_notified_at": null,
+    "area_alert_sent": false,
+    "area_alert_sent_at": null,
+    "is_active": true,
+    "created_at": "<datetime>",
+    "updated_at": "<datetime>",
+    "ai_metadata": {
+      "confidence": 0.9,
+      "issue_category": "disease"
+    },
+    "ai_issue_category": "disease",
+    "ai_key_symptoms": [],
+    "ai_confidence": 0.9,
+    "related_queries_detail": []
+  }
+}

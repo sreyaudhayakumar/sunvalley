@@ -1,0 +1,21 @@
+{
+  "status": 200,
+  "body": {
+    "count": 1,
+    "filters": {
+      "sunvalley_id": null,
+      "farmer_id": "<id>",
+      "farmer_name": null
+    },
+    "farmers": [
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Farmer One",
+        "sunvalley": {
+          "id": "<id>",
+          "name": "Snapshot SunValley"
+        }
+      }
+    ]
+  }
+}

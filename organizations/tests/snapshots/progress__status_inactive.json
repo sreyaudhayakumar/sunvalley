@@ -1,0 +1,12 @@
+{
+  "status": 200,
+  "body": {
+    "summary": {
+      "total_farmers": 1,
+      "active_farmers": 0,
+      "inactive_farmers": 0,
+      "harvesting_farmers": 0
+    },
+    "results": []
+  }
+}

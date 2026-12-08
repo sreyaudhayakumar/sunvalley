@@ -1,0 +1,16 @@
+{
+  "status": 200,
+  "body": {
+    "total_farmers": 1,
+    "active_farmers": 1,
+    "inactive_farmers": 0,
+    "upcoming_harvests": 0,
+    "recent_harvests": 0,
+    "on_track": 0,
+    "delayed": 0,
+    "ahead": 0,
+    "phase_counts": {
+      "Vegetative": 1
+    }
+  }
+}

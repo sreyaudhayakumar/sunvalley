@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "message": "SunValley admin assigned successfully",
+    "admin": {
+      "id": "<id>",
+      "user": "<id>",
+      "user_name": "New Person",
+      "phone": "+919844000004",
+      "sunvalley": "<id>",
+      "sunvalley_name": "Snapshot SunValley"
+    }
+  }
+}

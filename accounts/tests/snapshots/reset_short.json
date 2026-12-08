@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "MPIN must be at least 4 digits."
+  }
+}

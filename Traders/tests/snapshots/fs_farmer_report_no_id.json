@@ -1,0 +1,165 @@
+{
+  "status": 200,
+  "body": {
+    "filters": {
+      "farmer_id": null,
+      "date": null
+    },
+    "total_payable": 3800.0,
+    "total_paid": 0.0,
+    "total_balance": 3800.0,
+    "count": 2,
+    "results": [
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Farmer One",
+        "date": "2026-01-15",
+        "crop_id": "<id>",
+        "crop_name": "Banana",
+        "quantity_contributed": 60.0,
+        "amount_payable": 2850.0,
+        "paid_amount": 0.0,
+        "balance": 2850.0,
+        "is_paid": false,
+        "payment_breakdown": {
+          "cash": 0,
+          "upi": 0,
+          "bank": 0
+        },
+        "status": "incomplete",
+        "sales_details": [
+          {
+            "lot_id": "<id>",
+            "arrival_date": "2026-01-15",
+            "grade": "A",
+            "crop_id": "<id>",
+            "crop_name": "Banana",
+            "variety_id": null,
+            "variety": null,
+            "sunvalley_crop": null,
+            "local_name": null,
+            "crop_type": "banana",
+            "booked_kg": null,
+            "actual_kg": 60.0,
+            "bunch_count": null,
+            "cut_type": null,
+            "weight_before_cut": null,
+            "cut_loss_kg": null,
+            "weight_after_cut": 60.0,
+            "trader_id": "<id>",
+            "trader_name": "Trader One",
+            "quantity_sold": 60.0,
+            "sale_price_per_kg": 50.0,
+            "gross_amount": 3000.0,
+            "commission_percentage": 5.0,
+            "commission_amount": 150.0,
+            "amount_payable": 2850.0,
+            "paid_amount": 0.0,
+            "balance": 2850.0,
+            "status": "incomplete"
+          }
+        ],
+        "received_payments": {
+          "gross_amount": 3000.0,
+          "commission_percentage": 5.0,
+          "commission_retained": 150.0,
+          "net_payable": 2850.0,
+          "total_received": 0.0,
+          "payments": []
+        },
+        "pending_details": {
+          "pending_amount": 2850.0,
+          "status": "incomplete",
+          "lots": [
+            {
+              "lot_id": "<id>",
+              "crop_name": "Banana",
+              "local_name": null,
+              "grade": "A",
+              "quantity_sold": 60.0,
+              "amount_payable": 2850.0,
+              "paid_amount": 0.0,
+              "balance": 2850.0
+            }
+          ]
+        }
+      },
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Farmer Two",
+        "date": "2026-01-15",
+        "crop_id": "<id>",
+        "crop_name": "Banana",
+        "quantity_contributed": 20.0,
+        "amount_payable": 950.0,
+        "paid_amount": 0.0,
+        "balance": 950.0,
+        "is_paid": false,
+        "payment_breakdown": {
+          "cash": 0,
+          "upi": 0,
+          "bank": 0
+        },
+        "status": "incomplete",
+        "sales_details": [
+          {
+            "lot_id": "<id>",
+            "arrival_date": "2026-01-15",
+            "grade": "A",
+            "crop_id": "<id>",
+            "crop_name": "Banana",
+            "variety_id": null,
+            "variety": null,
+            "sunvalley_crop": null,
+            "local_name": null,
+            "crop_type": "banana",
+            "booked_kg": null,
+            "actual_kg": 40.0,
+            "bunch_count": null,
+            "cut_type": null,
+            "weight_before_cut": null,
+            "cut_loss_kg": null,
+            "weight_after_cut": 40.0,
+            "trader_id": "<id>",
+            "trader_name": "Trader One",
+            "quantity_sold": 20.0,
+            "sale_price_per_kg": 50.0,
+            "gross_amount": 1000.0,
+            "commission_percentage": 5.0,
+            "commission_amount": 50.0,
+            "amount_payable": 950.0,
+            "paid_amount": 0.0,
+            "balance": 950.0,
+            "status": "incomplete"
+          }
+        ],
+        "received_payments": {
+          "gross_amount": 1000.0,
+          "commission_percentage": 5.0,
+          "commission_retained": 50.0,
+          "net_payable": 950.0,
+          "total_received": 0.0,
+          "payments": []
+        },
+        "pending_details": {
+          "pending_amount": 950.0,
+          "status": "incomplete",
+          "lots": [
+            {
+              "lot_id": "<id>",
+              "crop_name": "Banana",
+              "local_name": null,
+              "grade": "A",
+              "quantity_sold": 20.0,
+              "amount_payable": 950.0,
+              "paid_amount": 0.0,
+              "balance": 950.0
+            }
+          ]
+        }
+      }
+    ],
+    "total_gross": 4000.0,
+    "total_commission_retained": 200.0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "lot_id": "<id>",
+      "crop": "Banana",
+      "local_name": null,
+      "sunvalley_crop": null,
+      "farmer": "Farmer Two",
+      "remaining_quantity": 40.0,
+      "trashed_at": "<datetime>"
+    }
+  ]
+}

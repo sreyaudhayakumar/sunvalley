@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "trader_id": "<id>",
+    "trader_name": "Trader One",
+    "phone_number": "9811000100",
+    "company_name": "T1 Co",
+    "summary": {
+      "total_quantity": 80.0,
+      "total_purchased": 4000.0,
+      "total_commission": 200.0
+    },
+    "settlements": [
+      {
+        "id": "<id>",
+        "settlement_id": "<id>",
+        "settlement_date": "2026-01-15",
+        "crop_name": "Banana",
+        "grade": "A",
+        "variety_name": null,
+        "local_name": null,
+        "quantity_sold": "80.00",
+        "price_per_kg": "50.00",
+        "total_amount": "4000.00",
+        "commission_percentage": "5.00",
+        "commission_amount": "200.00"
+      }
+    ]
+  }
+}

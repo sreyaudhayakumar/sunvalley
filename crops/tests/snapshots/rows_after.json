@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "body": {
+    "crop": {
+      "id": "<id>",
+      "name": "Banana"
+    },
+    "zone": {
+      "id": "<uuid>",
+      "name": "Zone 1"
+    },
+    "user_crop_plan_id": "<id>",
+    "rows": [
+      {
+        "row_number": 1,
+        "user_crop_plan": "<id>",
+        "date": "2026-01-11",
+        "day": 0,
+        "stage": "Planting",
+        "action": "Plant suckers",
+        "created": "<datetime>",
+        "updated": "<datetime>",
+        "user": "<id>",
+        "zone": "<uuid>",
+        "crop": "Banana"
+      },
+      {
+        "row_number": 2,
+        "user_crop_plan": "<id>",
+        "date": "2026-01-21",
+        "day": 10,
+        "stage": "Vegetative",
+        "action": "Apply fertiliser",
+        "created": "<datetime>",
+        "updated": "<datetime>",
+        "user": "<id>",
+        "zone": "<uuid>",
+        "crop": "Banana"
+      },
+      {
+        "row_number": 3,
+        "user_crop_plan": "<id>",
+        "date": "2026-02-10",
+        "day": 30,
+        "stage": "Harvest",
+        "action": "No action is set for today",
+        "created": "<datetime>",
+        "updated": "<datetime>",
+        "user": "<id>",
+        "zone": "<uuid>",
+        "crop": "Banana"
+      }
+    ]
+  }
+}

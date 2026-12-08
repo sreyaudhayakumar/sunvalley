@@ -1,0 +1,24 @@
+{
+  "status": 200,
+  "body": {
+    "registered": true,
+    "otp_verified": true,
+    "needs_login_setup": false,
+    "device_trusted": true,
+    "needs_otp": false,
+    "sunvalley": {
+      "id": "<id>",
+      "name": "Snapshot SunValley"
+    },
+    "lock": "mpin",
+    "farmer": {
+      "id": "<id>",
+      "name": "Farmer One"
+    },
+    "device": {
+      "id": "<id>",
+      "name": "Phone",
+      "last_used_at": null
+    }
+  }
+}

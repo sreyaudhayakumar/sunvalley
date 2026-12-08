@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "body": {
+    "status": "success",
+    "message": "0 notifications marked as read.",
+    "updated": 0,
+    "unread_count": 0
+  }
+}

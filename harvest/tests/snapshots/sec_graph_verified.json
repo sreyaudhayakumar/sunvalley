@@ -1,0 +1,16 @@
+{
+  "status": 200,
+  "body": {
+    "mode": "all_farmers",
+    "date": "2026-11-08",
+    "results": [
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Ravi",
+        "crop_id": "<id>",
+        "crop_name": "Banana",
+        "total_quantity": 432.5
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "Cannot reset MPIN for user_type sunvalley_admin in farmer app."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "body": {
+    "summary": {
+      "total_payable": 0,
+      "total_paid": 0,
+      "total_pending": 0
+    },
+    "transactions": []
+  }
+}

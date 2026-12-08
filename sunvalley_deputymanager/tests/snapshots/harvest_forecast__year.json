@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "body": {
+    "start_date": "<today>",
+    "end_date": "2026-01-27",
+    "high_priority": [],
+    "medium_priority": [],
+    "low_priority": [],
+    "no_crop_plan": [
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Farmer One",
+        "phone": "+919822000002",
+        "sunvalley_id": "<id>",
+        "sunvalley_name": "Snapshot SunValley",
+        "priority": "UNKNOWN",
+        "crops": [
+          {
+            "crop_id": "<id>",
+            "crop_name": "Banana"
+          }
+        ]
+      },
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Farmer Two",
+        "phone": "+919822000003",
+        "sunvalley_id": "<id>",
+        "sunvalley_name": "Snapshot SunValley",
+        "priority": "UNKNOWN",
+        "crops": []
+      }
+    ]
+  }
+}

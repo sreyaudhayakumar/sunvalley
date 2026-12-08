@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "trader_id": "<id>",
+    "trader_name": "Trader One",
+    "phone_number": "9822000100",
+    "company_name": "T1 Co",
+    "sunvalleys": [
+      {
+        "id": "<id>",
+        "name": "Snapshot SunValley"
+      }
+    ],
+    "summary": {
+      "total_quantity": 150.0,
+      "total_purchased": 7500.0,
+      "total_commission": 375.0
+    },
+    "settlements": [
+      {
+        "id": "<id>",
+        "settlement_id": "<id>",
+        "settlement_date": "<today>",
+        "crop_name": "Banana",
+        "grade": "A",
+        "variety_name": null,
+        "local_name": null,
+        "quantity_sold": "150.00",
+        "price_per_kg": "50.00",
+        "total_amount": "7500.00",
+        "commission_percentage": "5.00",
+        "commission_amount": "375.00"
+      }
+    ]
+  }
+}

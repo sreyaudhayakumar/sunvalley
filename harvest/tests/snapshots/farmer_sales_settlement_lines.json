@@ -1,0 +1,16 @@
+{
+  "status": 200,
+  "body": {
+    "count": 0,
+    "totals": {
+      "quantity_sold": 0.0,
+      "gross_amount": 0.0,
+      "commission_amount": 0.0,
+      "amount_payable": 0.0,
+      "paid_amount": 0.0,
+      "balance": 0.0,
+      "unsold_quantity": 0.0
+    },
+    "results": []
+  }
+}

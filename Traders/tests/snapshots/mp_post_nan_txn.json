@@ -1,0 +1,10 @@
+{
+  "status": 200,
+  "body": {
+    "message": "Payment added successfully",
+    "farmer": "Farmer One",
+    "paid_now": 50.0,
+    "total_paid": 150.0,
+    "balance": 2700.0
+  }
+}

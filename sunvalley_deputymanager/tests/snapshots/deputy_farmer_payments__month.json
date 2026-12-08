@@ -1,0 +1,294 @@
+{
+  "status": 200,
+  "body": {
+    "filters": {
+      "date": null,
+      "month": "2026-01",
+      "year": null,
+      "period": null,
+      "start_date": "2026-01-01",
+      "end_date": "2026-01-31",
+      "sunvalley_ids": [
+        "<id>"
+      ],
+      "crop_id": null,
+      "farmer_id": null,
+      "trader_id": null,
+      "settlement_id": null,
+      "payment_method": null,
+      "search": null,
+      "status": null,
+      "min_pending": null,
+      "max_pending": null,
+      "group_by": "month",
+      "ordering": "-pending_amount"
+    },
+    "summary": {
+      "quantity": 150.0,
+      "gross_amount": 7500.0,
+      "commission_amount": 375.0,
+      "amount_payable": 7125.0,
+      "paid_amount": 1000.0,
+      "pending_amount": 6125.0,
+      "paid_pct": 14.04,
+      "settlements": 2,
+      "farmers": 2
+    },
+    "status_counts": {
+      "farmers": {
+        "paid": 0,
+        "partial": 1,
+        "unpaid": 1,
+        "pending": 2,
+        "total": 2
+      },
+      "settlements": {
+        "paid": 0,
+        "partial": 1,
+        "unpaid": 1
+      }
+    },
+    "payment_methods": {
+      "cash": 1000.0,
+      "upi": 0.0,
+      "bank": 0.0,
+      "other": 0.0
+    },
+    "pending_aging": [
+      {
+        "bucket": "0-7 days",
+        "pending_amount": 6125.0,
+        "settlements": 2,
+        "farmers": 2,
+        "share_of_pending_pct": 100.0
+      },
+      {
+        "bucket": "8-30 days",
+        "pending_amount": 0.0,
+        "settlements": 0,
+        "farmers": 0,
+        "share_of_pending_pct": 0.0
+      },
+      {
+        "bucket": "31-90 days",
+        "pending_amount": 0.0,
+        "settlements": 0,
+        "farmers": 0,
+        "share_of_pending_pct": 0.0
+      },
+      {
+        "bucket": "90+ days",
+        "pending_amount": 0.0,
+        "settlements": 0,
+        "farmers": 0,
+        "share_of_pending_pct": 0.0
+      }
+    ],
+    "timeline": [
+      {
+        "period": "Jan-2026",
+        "period_start": "2026-01-01",
+        "period_end": "2026-01-31",
+        "quantity": 150.0,
+        "gross_amount": 7500.0,
+        "commission_amount": 375.0,
+        "amount_payable": 7125.0,
+        "paid_amount": 1000.0,
+        "pending_amount": 6125.0,
+        "paid_pct": 14.04,
+        "settlements": 2,
+        "farmers": 2
+      }
+    ],
+    "breakdown": {
+      "by_sunvalley": [
+        {
+          "sunvalley": {
+            "id": "<id>",
+            "name": "Snapshot SunValley"
+          },
+          "quantity": 150.0,
+          "gross_amount": 7500.0,
+          "commission_amount": 375.0,
+          "amount_payable": 7125.0,
+          "paid_amount": 1000.0,
+          "pending_amount": 6125.0,
+          "paid_pct": 14.04,
+          "settlements": 2,
+          "farmers": 2,
+          "share_of_pending_pct": 100.0
+        }
+      ],
+      "by_crop": [
+        {
+          "crop": {
+            "id": "<id>",
+            "name": "Banana"
+          },
+          "quantity": 150.0,
+          "gross_amount": 7500.0,
+          "commission_amount": 375.0,
+          "amount_payable": 7125.0,
+          "paid_amount": 1000.0,
+          "pending_amount": 6125.0,
+          "paid_pct": 14.04,
+          "settlements": 2,
+          "farmers": 2,
+          "share_of_pending_pct": 100.0
+        }
+      ]
+    },
+    "list_totals": {
+      "farmers": 2,
+      "amount_payable": 7125.0,
+      "paid_amount": 1000.0,
+      "pending_amount": 6125.0,
+      "paid_pct": 14.04
+    },
+    "farmers": [
+      {
+        "farmer": {
+          "id": "<id>",
+          "name": "Farmer One",
+          "phone": "+919822000002"
+        },
+        "sunvalleys": [
+          {
+            "id": "<id>",
+            "name": "Snapshot SunValley"
+          }
+        ],
+        "status": "partial",
+        "settlement_count": 1,
+        "quantity": 110.0,
+        "gross_amount": 5500.0,
+        "commission_amount": 275.0,
+        "amount_payable": 5225.0,
+        "paid_amount": 1000.0,
+        "pending_amount": 4225.0,
+        "paid_pct": 19.14,
+        "payment_breakdown": {
+          "cash": 1000.0,
+          "upi": 0.0,
+          "bank": 0.0,
+          "other": 0.0
+        },
+        "last_paid_date": "<today>",
+        "oldest_pending_date": "<today>",
+        "oldest_pending_days": 0,
+        "settlements": [
+          {
+            "farmer_settlement_id": "<id>",
+            "settlement_id": "<id>",
+            "settlement_date": "<today>",
+            "sunvalley": {
+              "id": "<id>",
+              "name": "Snapshot SunValley"
+            },
+            "crop": {
+              "id": "<id>",
+              "name": "Banana"
+            },
+            "quantity": 110.0,
+            "gross_amount": 5500.0,
+            "commission_percentage": 5.0,
+            "commission_amount": 275.0,
+            "amount_payable": 5225.0,
+            "paid_amount": 1000.0,
+            "pending_amount": 4225.0,
+            "status": "partial",
+            "days_pending": 0,
+            "last_paid_date": "<today>",
+            "payment_breakdown": {
+              "cash": 1000.0,
+              "upi": 0.0,
+              "bank": 0.0,
+              "other": 0.0
+            },
+            "payments": [
+              {
+                "id": "<id>",
+                "amount": 1000.0,
+                "payment_method": "cash",
+                "payment_reference": "",
+                "bank_transaction_id": "",
+                "paid_date": "<today>"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "farmer": {
+          "id": "<id>",
+          "name": "Farmer Two",
+          "phone": "+919822000003"
+        },
+        "sunvalleys": [
+          {
+            "id": "<id>",
+            "name": "Snapshot SunValley"
+          }
+        ],
+        "status": "unpaid",
+        "settlement_count": 1,
+        "quantity": 40.0,
+        "gross_amount": 2000.0,
+        "commission_amount": 100.0,
+        "amount_payable": 1900.0,
+        "paid_amount": 0.0,
+        "pending_amount": 1900.0,
+        "paid_pct": 0.0,
+        "payment_breakdown": {
+          "cash": 0.0,
+          "upi": 0.0,
+          "bank": 0.0,
+          "other": 0.0
+        },
+        "last_paid_date": null,
+        "oldest_pending_date": "<today>",
+        "oldest_pending_days": 0,
+        "settlements": [
+          {
+            "farmer_settlement_id": "<id>",
+            "settlement_id": "<id>",
+            "settlement_date": "<today>",
+            "sunvalley": {
+              "id": "<id>",
+              "name": "Snapshot SunValley"
+            },
+            "crop": {
+              "id": "<id>",
+              "name": "Banana"
+            },
+            "quantity": 40.0,
+            "gross_amount": 2000.0,
+            "commission_percentage": 5.0,
+            "commission_amount": 100.0,
+            "amount_payable": 1900.0,
+            "paid_amount": 0.0,
+            "pending_amount": 1900.0,
+            "status": "unpaid",
+            "days_pending": 0,
+            "last_paid_date": null,
+            "payment_breakdown": {
+              "cash": 0.0,
+              "upi": 0.0,
+              "bank": 0.0,
+              "other": 0.0
+            },
+            "payments": []
+          }
+        ]
+      }
+    ],
+    "pagination": {
+      "count": 2,
+      "page": 1,
+      "page_size": 20,
+      "total_pages": 1,
+      "has_next": false,
+      "has_previous": false
+    }
+  }
+}

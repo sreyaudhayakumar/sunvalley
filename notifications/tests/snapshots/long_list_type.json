@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "id": "<id>",
+      "title": "Payment received",
+      "message": [
+        "Payment received message"
+      ],
+      "date": "2026-01-21",
+      "is_read": false,
+      "created_at": "<datetime>",
+      "notification_type": "farmer_payment",
+      "reference_id": null,
+      "payload_type": "announce",
+      "route": "/farmer/home",
+      "priority": "high",
+      "sender_name": "SunValley Secretary",
+      "actions": [
+        {
+          "label": "Open",
+          "route": "/farmer/home"
+        }
+      ],
+      "push_summary": "Payment received",
+      "notification_id": "<id>",
+      "type": "announce",
+      "description": "Payment received",
+      "query_id": "",
+      "request_id": "<id>",
+      "project": "simplifyagri-farm",
+      "display_title": "Payment received",
+      "type_label": "Farmer payment"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "status": 200,
+  "body": {
+    "total_farmers": 2,
+    "total_farms": 1,
+    "total_zones": 1,
+    "total_subzones": 1,
+    "total_crops": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "body": {
+    "filters": {
+      "date": "2026-01-15",
+      "period": null
+    },
+    "top_crop": null,
+    "all_crops": []
+  }
+}

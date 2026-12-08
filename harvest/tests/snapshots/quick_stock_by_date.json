@@ -1,0 +1,39 @@
+{
+  "status": 200,
+  "body": {
+    "count": 2,
+    "results": [
+      {
+        "stock_date": "<today>",
+        "crop": {
+          "id": "<id>",
+          "name": "Banana"
+        },
+        "variety": {
+          "id": "<id>",
+          "name": "Njali poovan"
+        },
+        "grade": "A",
+        "local_name": "Njali poovan",
+        "sunvalley_crop": "<id>",
+        "total_stock": 220.0,
+        "sold_stock": 0,
+        "available_stock": 220.0
+      },
+      {
+        "stock_date": "<today>",
+        "crop": {
+          "id": "<id>",
+          "name": "Tomato"
+        },
+        "variety": null,
+        "grade": "B",
+        "local_name": null,
+        "sunvalley_crop": "<id>",
+        "total_stock": 40.0,
+        "sold_stock": 0,
+        "available_stock": 40.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "id": "<id>",
+      "crop_master": "<id>",
+      "crop_master_name": "Banana",
+      "variety": "<id>",
+      "variety_name": "Nendran",
+      "local_name": "Nendran Vazha",
+      "display_name": "Nendran Vazha",
+      "image": null,
+      "is_active": true,
+      "farmer_count": 0,
+      "created_at": "<datetime>",
+      "type_of": null,
+      "type_of_name": null,
+      "quantity_mode": "",
+      "counted_by": "bunch",
+      "types": [],
+      "local_name_ml": "",
+      "local_name_ta": "",
+      "local_name_hi": ""
+    }
+  ]
+}

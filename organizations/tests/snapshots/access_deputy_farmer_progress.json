@@ -1,0 +1,52 @@
+{
+  "status": 200,
+  "body": {
+    "summary": {
+      "total_farmers": 2,
+      "active_farmers": 1,
+      "inactive_farmers": 1,
+      "harvesting_farmers": 0
+    },
+    "results": [
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Farmer One",
+        "status": "ACTIVE",
+        "last_activity_date": "2026-01-17",
+        "crops": [
+          {
+            "crop_id": "<id>",
+            "crop_name": "Banana",
+            "zone_name": "Zone 1",
+            "subzone_name": null,
+            "Crop_status": "ACTIVE",
+            "last_activity_date": "2026-01-17",
+            "current_phase": "Vegetative",
+            "current_stage": "Vegetative",
+            "expected_harvest_date": "2026-03-01",
+            "days_to_harvest": 40
+          },
+          {
+            "crop_id": "<id>",
+            "crop_name": "Banana",
+            "zone_name": "Zone 1",
+            "subzone_name": "Sub 1",
+            "Crop_status": "ACTIVE",
+            "last_activity_date": "2026-01-17",
+            "current_phase": "Vegetative",
+            "current_stage": "Vegetative",
+            "expected_harvest_date": "2026-03-01",
+            "days_to_harvest": 40
+          }
+        ]
+      },
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Farmer Two",
+        "status": "INACTIVE",
+        "last_activity_date": null,
+        "crops": []
+      }
+    ]
+  }
+}

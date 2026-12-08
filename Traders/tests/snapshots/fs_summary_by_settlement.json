@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "settlement_id": "<id>",
+    "total_payable": 3800.0,
+    "total_paid": 0.0,
+    "total_balance": 3800.0,
+    "farmers": [
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Farmer One",
+        "net_payable": 2850.0,
+        "paid_amount": 0.0,
+        "balance": 2850.0,
+        "is_paid": false,
+        "payment_breakdown": {
+          "cash": 0,
+          "upi": 0,
+          "bank": 0
+        }
+      },
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Farmer Two",
+        "net_payable": 950.0,
+        "paid_amount": 0.0,
+        "balance": 950.0,
+        "is_paid": false,
+        "payment_breakdown": {
+          "cash": 0,
+          "upi": 0,
+          "bank": 0
+        }
+      }
+    ]
+  }
+}

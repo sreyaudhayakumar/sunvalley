@@ -1,0 +1,18 @@
+{
+  "status": 200,
+  "body": {
+    "batch": "BATCH-<stamp>",
+    "total_amount": 950.0,
+    "farmers": [
+      {
+        "item_id": "<id>",
+        "farmer_name": "Farmer Two",
+        "phone": "+919811000003",
+        "bank_name": null,
+        "account_number": null,
+        "ifsc": null,
+        "amount": 950.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "body": {
+    "message": "Phone number updated successfully.",
+    "old_phone_number": "+919800000002",
+    "new_phone_number": "+919800000050"
+  }
+}

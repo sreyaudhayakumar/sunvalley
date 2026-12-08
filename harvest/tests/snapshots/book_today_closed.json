@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "Booking for <today> closed at 07 Nov 2026 06:00 AM"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "id": "<id>",
+      "name": "Banana",
+      "image": null,
+      "in_sunvalley_list": false,
+      "varieties": [
+        {
+          "id": "<id>",
+          "name": "Nendran",
+          "in_sunvalley_list": true
+        }
+      ]
+    },
+    {
+      "id": "<id>",
+      "name": "Tomato",
+      "image": null,
+      "in_sunvalley_list": false,
+      "varieties": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "id": "<id>",
+      "settlement_id": "<id>",
+      "farmer": "<id>",
+      "farmer_name": "Farmer One",
+      "crop_id": "<id>",
+      "crop_name": "Banana",
+      "settlement_date": "2026-01-15",
+      "quantity_contributed": "60.00",
+      "gross_amount": "3000.00",
+      "commission_amount": "150.00",
+      "amount_payable": "2850.00",
+      "paid_amount": "0.00",
+      "status": "incomplete",
+      "is_paid": false,
+      "paid_date": null,
+      "payment_reference": ""
+    },
+    {
+      "id": "<id>",
+      "settlement_id": "<id>",
+      "farmer": "<id>",
+      "farmer_name": "Farmer Two",
+      "crop_id": "<id>",
+      "crop_name": "Banana",
+      "settlement_date": "2026-01-15",
+      "quantity_contributed": "20.00",
+      "gross_amount": "1000.00",
+      "commission_amount": "50.00",
+      "amount_payable": "950.00",
+      "paid_amount": "0.00",
+      "status": "incomplete",
+      "is_paid": false,
+      "paid_date": null,
+      "payment_reference": ""
+    }
+  ]
+}

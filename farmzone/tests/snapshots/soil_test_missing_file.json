@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "body": {
+    "soil_test": [
+      "No file was submitted."
+    ]
+  }
+}

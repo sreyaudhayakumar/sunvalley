@@ -1,0 +1,7 @@
+{
+  "status": 403,
+  "body": {
+    "error": "current_mpin is required.",
+    "change_lock_needs": "mpin"
+  }
+}

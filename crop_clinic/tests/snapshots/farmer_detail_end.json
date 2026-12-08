@@ -1,0 +1,107 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<uuid>",
+    "farmer": {
+      "id": "<id>",
+      "name": "Farmer One",
+      "phone_number": "+919822000002",
+      "user_type": "farmer"
+    },
+    "farmer_profile": {
+      "name": "Farmer One",
+      "sunvalley": "<id>",
+      "sunvalley_name": "Snapshot SunValley",
+      "profile_picture": null,
+      "country": null,
+      "state": null,
+      "district": null,
+      "city": null,
+      "dob": null,
+      "age": null,
+      "gender": null,
+      "agristack_id": "",
+      "aadhar_number": null,
+      "email": null,
+      "pincode": null,
+      "alternate_phone_number": null,
+      "pan_number": null,
+      "land_tax_receipt": null,
+      "thandaper_number": "",
+      "survey_number": null,
+      "bank_details": null,
+      "organization": "<id>",
+      "organization_name": "Snapshot Org"
+    },
+    "farm": {
+      "id": "<uuid>",
+      "name": "Riverside Farm",
+      "area_value": "121.27",
+      "area_unit": "hectare"
+    },
+    "zone": {
+      "id": "<uuid>",
+      "name": "Zone 1",
+      "area_value": "60.63",
+      "area_unit": "hectare"
+    },
+    "subzone": null,
+    "crop": {
+      "id": "<id>",
+      "crop_name": "Banana",
+      "crop_image": null
+    },
+    "query_title": "Yellow leaves",
+    "query_description": "Leaves turning yellow with spots",
+    "crop_stage": null,
+    "status": "closed",
+    "priority": "medium",
+    "last_response_by": "farmer",
+    "admin_responded": true,
+    "unread_count": 0,
+    "created_at": "<datetime>",
+    "updated_at": "<datetime>",
+    "responses": [
+      {
+        "id": "<uuid>",
+        "sender_id": "<id>",
+        "sender_type": "admin",
+        "admin_type": "crop_clinic_admin",
+        "response_text": "Apply potash.",
+        "contact_info": null,
+        "is_final": false,
+        "is_read": true,
+        "read_at": "<datetime>",
+        "created_at": "<datetime>",
+        "media_files": []
+      },
+      {
+        "id": "<uuid>",
+        "sender_id": "<id>",
+        "sender_type": "farmer",
+        "admin_type": null,
+        "response_text": "Still yellow.",
+        "contact_info": null,
+        "is_final": false,
+        "is_read": false,
+        "read_at": null,
+        "created_at": "<datetime>",
+        "media_files": []
+      },
+      {
+        "id": "<uuid>",
+        "sender_id": "<id>",
+        "sender_type": "farmer",
+        "admin_type": null,
+        "response_text": "Fixed, thanks",
+        "contact_info": null,
+        "is_final": true,
+        "is_read": false,
+        "read_at": null,
+        "created_at": "<datetime>",
+        "media_files": []
+      }
+    ],
+    "media_files": []
+  }
+}

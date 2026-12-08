@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "You already have this crop (Thakkali). Book with that one, or delete it first if it has no bookings."
+  }
+}

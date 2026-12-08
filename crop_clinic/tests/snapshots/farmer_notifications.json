@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "id": "<id>",
+      "title": "Area Alert: disease",
+      "message": [
+        "Check your banana leaves."
+      ],
+      "date": "<today>",
+      "is_read": false,
+      "created_at": "<datetime>",
+      "notification_type": null,
+      "reference_id": null,
+      "payload_type": "alert",
+      "route": "/crop-alert-detail",
+      "priority": "high",
+      "sender_name": "",
+      "actions": [],
+      "push_summary": "Area alert for Banana: Leaf spot on banana. Affected farms: 0. Severity: High.",
+      "notification_id": "<id>",
+      "type": "alert",
+      "description": "Area alert for Banana: Leaf spot on banana. Affected farms: 0. Severity: High.",
+      "query_id": "",
+      "request_id": "<id>",
+      "project": "simplifyagri-farm",
+      "display_title": "Area Alert: disease",
+      "type_label": "Alert"
+    }
+  ]
+}

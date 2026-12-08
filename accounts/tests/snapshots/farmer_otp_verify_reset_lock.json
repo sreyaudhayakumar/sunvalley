@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "token": "<token>",
+    "access": "<token>",
+    "refresh": "<token>",
+    "user_id": "<id>",
+    "user_type": "farmer",
+    "lock": "mpin",
+    "needs_login_setup": false,
+    "device_token": "<token>",
+    "can_change_lock_until": "<datetime>"
+  }
+}

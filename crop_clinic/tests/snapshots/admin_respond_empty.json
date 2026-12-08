@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "body": {
+    "non_field_errors": [
+      "At least one of text or media is required."
+    ]
+  }
+}

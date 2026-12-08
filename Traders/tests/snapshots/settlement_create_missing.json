@@ -1,0 +1,17 @@
+{
+  "status": 400,
+  "body": {
+    "crop": [
+      "This field is required."
+    ],
+    "settlement_date": [
+      "This field is required."
+    ],
+    "commission_percentage": [
+      "This field is required."
+    ],
+    "traders": [
+      "This field is required."
+    ]
+  }
+}

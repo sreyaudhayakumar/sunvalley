@@ -1,0 +1,9 @@
+{
+  "status": 400,
+  "body": {
+    "error": "Please verify this phone with OTP.",
+    "needs_otp": true,
+    "otp_sent": true,
+    "resend_after_seconds": 60
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "status": 201,
+  "body": {
+    "id": "<id>",
+    "settlement_id": "<id>",
+    "sunvalley": "<id>",
+    "crop": "<id>",
+    "crop_name": "Banana",
+    "sunvalley_crop": null,
+    "local_name": null,
+    "variety": null,
+    "crop_image": null,
+    "settlement_date": "2026-01-15",
+    "commission_percentage": "5.00",
+    "total_yield": "0.00",
+    "total_sold": "80.00",
+    "avg_price_per_kg": "50.00",
+    "total_revenue": "4000.00",
+    "commission_amount": "200.00",
+    "net_payable": "3800.00",
+    "trader_breakdown": [
+      {
+        "trader": "<id>",
+        "trader_name": "Trader One",
+        "trader_phone_number": "9811000100",
+        "quantity_sold": "80.00",
+        "price_per_kg": "50.00",
+        "total_amount": "4000.00",
+        "trader_settlement_id": "<id>",
+        "grade": "A",
+        "master_crop": {
+          "id": "<id>",
+          "name": "Banana"
+        },
+        "variety": null,
+        "sunvalley_crop": null,
+        "local_name": null,
+        "lots": [
+          {
+            "lot_id": "<id>",
+            "farmer_id": "<id>",
+            "farmer_name": "Farmer One",
+            "quantity": 60.0,
+            "price_per_kg": 50.0,
+            "amount": 3000.0
+          },
+          {
+            "lot_id": "<id>",
+            "farmer_id": "<id>",
+            "farmer_name": "Farmer Two",
+            "quantity": 20.0,
+            "price_per_kg": 50.0,
+            "amount": 1000.0
+          }
+        ]
+      }
+    ],
+    "farmer_breakdown": [
+      {
+        "id": "<id>",
+        "farmer": "<id>",
+        "farmer_name": "Farmer One",
+        "crop_name": "Banana",
+        "quantity_contributed": "60.00",
+        "gross_amount": "3000.00",
+        "commission_amount": "150.00",
+        "amount_payable": "2850.00",
+        "paid_amount": "0.00",
+        "balance": 2850.0,
+        "status": "incomplete",
+        "is_paid": false,
+        "paid_date": null,
+        "payment_reference": "",
+        "sunvalley_crop": null,
+        "local_name": null,
+        "crop_parts": [
+          {
+            "master_crop": {
+              "id": "<id>",
+              "name": "Banana"
+            },
+            "variety": null,
+            "sunvalley_crop": null,
+            "local_name": null,
+            "quantity": 60.0
+          }
+        ]
+      },
+      {
+        "id": "<id>",
+        "farmer": "<id>",
+        "farmer_name": "Farmer Two",
+        "crop_name": "Banana",
+        "quantity_contributed": "20.00",
+        "gross_amount": "1000.00",
+        "commission_amount": "50.00",
+        "amount_payable": "950.00",
+        "paid_amount": "0.00",
+        "balance": 950.0,
+        "status": "incomplete",
+        "is_paid": false,
+        "paid_date": null,
+        "payment_reference": "",
+        "sunvalley_crop": null,
+        "local_name": null,
+        "crop_parts": [
+          {
+            "master_crop": {
+              "id": "<id>",
+              "name": "Banana"
+            },
+            "variety": null,
+            "sunvalley_crop": null,
+            "local_name": null,
+            "quantity": 20.0
+          }
+        ]
+      }
+    ],
+    "created_at": "<datetime>"
+  }
+}

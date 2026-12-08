@@ -1,0 +1,16 @@
+{
+  "status": 200,
+  "body": {
+    "total_patterns": 1,
+    "active_patterns": 1,
+    "critical_patterns": 0,
+    "high_patterns": 1,
+    "alerts_sent": 0,
+    "alerts_pending": 1,
+    "ai_detected_patterns": 1,
+    "avg_ai_confidence": 0.0,
+    "common_issue_categories": {
+      "disease": 1
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "status": 200,
+  "body": {
+    "count": 2,
+    "results": [
+      {
+        "stock_date": "2026-01-15",
+        "crop": {
+          "id": "<id>",
+          "name": "Banana"
+        },
+        "variety": {
+          "id": "<id>",
+          "name": "Nendran"
+        },
+        "grade": "B",
+        "local_name": "Nendran Vazha",
+        "sunvalley_crop": "<id>",
+        "total_stock": 25.0,
+        "sold_stock": 0,
+        "available_stock": 25.0
+      },
+      {
+        "stock_date": "2026-01-15",
+        "crop": {
+          "id": "<id>",
+          "name": "Banana"
+        },
+        "variety": null,
+        "grade": "A",
+        "local_name": null,
+        "sunvalley_crop": null,
+        "total_stock": 100.0,
+        "sold_stock": 80.0,
+        "available_stock": 20.0
+      }
+    ]
+  }
+}

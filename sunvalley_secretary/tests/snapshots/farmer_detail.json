@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<id>",
+    "name": "Registered Farmer",
+    "phone_number": "+919844000050",
+    "alternate_phone_number": null,
+    "aadhar_number": "XXXX-XXXX-1234",
+    "pan_number": "ABCDE1234F",
+    "registered_by_secretary": true,
+    "status": "pending_first_login",
+    "lock": "none",
+    "crop_count": null
+  }
+}

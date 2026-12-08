@@ -1,0 +1,18 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<uuid>",
+    "issue_pattern_id": "<uuid>",
+    "issue_summary": "Leaf spot on banana",
+    "crop_name": "Banana",
+    "affected_count": 0,
+    "severity": "high",
+    "is_read": false,
+    "read_at": null,
+    "action_taken": null,
+    "created_at": "<datetime>",
+    "ai_issue_category": "disease",
+    "ai_key_symptoms": [],
+    "ai_confidence": 0.9
+  }
+}

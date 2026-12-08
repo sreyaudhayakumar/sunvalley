@@ -1,0 +1,7 @@
+{
+  "status": 401,
+  "body": {
+    "detail": "This phone was removed. Please log in again with OTP.",
+    "code": "device_removed"
+  }
+}

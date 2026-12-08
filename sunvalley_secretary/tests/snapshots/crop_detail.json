@@ -1,0 +1,24 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<id>",
+    "crop_master": "<id>",
+    "crop_master_name": "Tomato",
+    "variety": null,
+    "variety_name": null,
+    "local_name": "Thakkali",
+    "display_name": "Thakkali",
+    "image": null,
+    "is_active": true,
+    "farmer_count": null,
+    "created_at": "<datetime>",
+    "type_of": null,
+    "type_of_name": null,
+    "quantity_mode": "",
+    "counted_by": "weight",
+    "types": [],
+    "local_name_ml": "",
+    "local_name_ta": "",
+    "local_name_hi": ""
+  }
+}

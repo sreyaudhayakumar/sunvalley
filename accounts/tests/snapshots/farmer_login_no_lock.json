@@ -1,0 +1,12 @@
+{
+  "status": 200,
+  "body": {
+    "token": "<token>",
+    "access": "<token>",
+    "refresh": "<token>",
+    "user_id": "<id>",
+    "user_type": "farmer",
+    "lock": "none",
+    "needs_login_setup": false
+  }
+}

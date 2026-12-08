@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "farmer_id": "<id>",
+    "farmer_name": "Farmer One",
+    "date": "2026-01-15",
+    "total_payable": 2850.0,
+    "total_paid": 0.0,
+    "total_balance": 2850.0,
+    "crops": [
+      {
+        "farmer_settlement_id": "<id>",
+        "crop_id": "<id>",
+        "crop_name": "Banana",
+        "quantity_contributed": 60.0,
+        "amount_payable": 2850.0,
+        "paid_amount": 0.0,
+        "balance": 2850.0,
+        "payment_breakdown": {
+          "cash": 0,
+          "upi": 0,
+          "bank": 0
+        },
+        "status": "incomplete"
+      }
+    ]
+  }
+}

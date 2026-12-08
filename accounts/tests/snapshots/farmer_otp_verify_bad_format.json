@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "body": {
+    "otp": [
+      "Enter the 4-digit OTP."
+    ]
+  }
+}

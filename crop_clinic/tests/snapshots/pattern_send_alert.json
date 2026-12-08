@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "body": {
+    "detail": "Area alert has already been sent for this issue pattern",
+    "sent_at": "<datetime>",
+    "sent_by": "Clinic Admin"
+  }
+}

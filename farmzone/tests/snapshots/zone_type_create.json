@@ -1,0 +1,8 @@
+{
+  "status": 201,
+  "body": {
+    "id": "<id>",
+    "name": "Orchard",
+    "description": "Fruit trees"
+  }
+}

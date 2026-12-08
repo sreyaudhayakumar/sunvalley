@@ -1,0 +1,21 @@
+{
+  "status": 200,
+  "body": {
+    "total_farmers": 1,
+    "filters_applied": {
+      "name": null,
+      "district": null,
+      "crop_master": null,
+      "farm_name": null
+    },
+    "farmers": [
+      {
+        "farmer_id": "<id>",
+        "name": "Farmer One",
+        "phone_number": "+919822000002",
+        "image": null,
+        "status": "ACTIVE"
+      }
+    ]
+  }
+}

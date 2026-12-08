@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "filters": {
+      "date": null,
+      "period": null
+    },
+    "top_crop": {
+      "crop": {
+        "id": "<id>",
+        "name": "Banana"
+      },
+      "grade": "A",
+      "local_name": null,
+      "sunvalley_crop": null,
+      "variety": null,
+      "total_sold": 80.0,
+      "sold_percentage": 64.0,
+      "total_revenue": 4000.0
+    },
+    "all_crops": [
+      {
+        "crop": {
+          "id": "<id>",
+          "name": "Banana"
+        },
+        "grade": "A",
+        "local_name": null,
+        "sunvalley_crop": null,
+        "variety": null,
+        "total_sold": 80.0,
+        "sold_percentage": 64.0,
+        "total_revenue": 4000.0
+      }
+    ]
+  }
+}

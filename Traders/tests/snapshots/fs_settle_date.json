@@ -1,0 +1,26 @@
+{
+  "status": 200,
+  "body": {
+    "message": "All crops fully settled for this date",
+    "farmer_id": "<id>",
+    "farmer_name": "Farmer One",
+    "date": "2026-01-15",
+    "settled_now_amount": 1350.0,
+    "total_payable": 2850.0,
+    "total_paid": 2850.0,
+    "total_balance": 0.0,
+    "crops": [
+      {
+        "farmer_settlement_id": "<id>",
+        "crop_id": "<id>",
+        "crop_name": "Banana",
+        "quantity_contributed": 60.0,
+        "amount_payable": 2850.0,
+        "paid_amount": 2850.0,
+        "balance": 0.0,
+        "status": "paid",
+        "payment_reference": "FULL_DATE_SETTLEMENT"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<uuid>",
+    "name": "Zone 2",
+    "farm": "<uuid>",
+    "crops": [
+      "<id>"
+    ],
+    "crop_names": [
+      "Banana"
+    ],
+    "boundary": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            76.305,
+            10.0
+          ],
+          [
+            76.308,
+            10.0
+          ],
+          [
+            76.308,
+            10.003
+          ],
+          [
+            76.305,
+            10.003
+          ],
+          [
+            76.305,
+            10.0
+          ]
+        ]
+      ]
+    },
+    "area_value": "19.40",
+    "area_unit": "hectare",
+    "description": "East side",
+    "active": true,
+    "soil_data": [],
+    "subzones": [],
+    "created_at": "<datetime>",
+    "updated_at": "<datetime>",
+    "zone_color": "#382AFF"
+  }
+}

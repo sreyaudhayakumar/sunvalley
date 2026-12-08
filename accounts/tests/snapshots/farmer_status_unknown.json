@@ -1,0 +1,7 @@
+{
+  "status": 404,
+  "body": {
+    "registered": false,
+    "error": "This number is not registered with any SunValley. Please contact your SunValley secretary."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "body": {
+    "message": "Crop deleted successfully",
+    "harvest_crop_id": "<id>",
+    "harvest_deleted": false
+  }
+}

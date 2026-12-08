@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": [
+    "Manual mode requires farmer_allocations"
+  ]
+}

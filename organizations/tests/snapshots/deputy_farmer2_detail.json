@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "body": {
+    "farmer_id": "<id>",
+    "name": "Farmer Two",
+    "phone_number": "+919822000003",
+    "image": null,
+    "farms": [],
+    "crops": []
+  }
+}

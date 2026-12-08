@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "message": "Profile updated successfully.",
+    "profile": {
+      "name": "Farmer One",
+      "sunvalley": "<id>",
+      "sunvalley_name": "Snapshot SunValley",
+      "profile_picture": null,
+      "country": null,
+      "state": null,
+      "district": null,
+      "city": null,
+      "dob": null,
+      "age": null,
+      "gender": null,
+      "agristack_id": "",
+      "aadhar_number": null,
+      "email": null,
+      "pincode": null,
+      "alternate_phone_number": null,
+      "pan_number": null,
+      "land_tax_receipt": null,
+      "thandaper_number": "",
+      "survey_number": null,
+      "bank_details": null,
+      "organization": null
+    }
+  }
+}

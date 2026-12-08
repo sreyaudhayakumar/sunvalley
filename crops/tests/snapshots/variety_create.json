@@ -1,0 +1,9 @@
+{
+  "status": 201,
+  "body": {
+    "id": "<id>",
+    "name": "Karimunda",
+    "crop_master": "<id>",
+    "image": null
+  }
+}

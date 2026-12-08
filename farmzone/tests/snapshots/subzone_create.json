@@ -1,0 +1,44 @@
+{
+  "status": 201,
+  "body": {
+    "id": "<uuid>",
+    "boundary": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            76.3,
+            10.005
+          ],
+          [
+            76.302,
+            10.005
+          ],
+          [
+            76.302,
+            10.007
+          ],
+          [
+            76.3,
+            10.007
+          ],
+          [
+            76.3,
+            10.005
+          ]
+        ]
+      ]
+    },
+    "crops": [
+      "<id>"
+    ],
+    "name": "Sub 2",
+    "area_value": "4.85",
+    "area_unit": "hectare",
+    "description": null,
+    "active": true,
+    "created_at": "<datetime>",
+    "updated_at": "<datetime>",
+    "zone": "<uuid>"
+  }
+}

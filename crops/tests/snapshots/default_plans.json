@@ -1,0 +1,18 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "id": "<id>",
+      "name": "Banana 12 months",
+      "plan_type": "organic",
+      "crop_master": {
+        "id": "<id>",
+        "name": "Banana",
+        "image": null
+      },
+      "plan_file": "https://simplifyagri-spaces.ams3.cdn.digitaloceanspaces.com/default_crop_plans/banana.xlsx",
+      "description": null,
+      "created": "<datetime>"
+    }
+  ]
+}

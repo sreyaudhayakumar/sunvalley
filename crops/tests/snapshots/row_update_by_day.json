@@ -1,0 +1,16 @@
+{
+  "status": 200,
+  "body": {
+    "row_number": 2,
+    "user_crop_plan": "<id>",
+    "date": "2026-01-19",
+    "day": 10,
+    "stage": "Vegetative",
+    "action": "Apply compost",
+    "created": "<datetime>",
+    "updated": "<datetime>",
+    "user": "<id>",
+    "zone": "<uuid>",
+    "crop": "Banana"
+  }
+}

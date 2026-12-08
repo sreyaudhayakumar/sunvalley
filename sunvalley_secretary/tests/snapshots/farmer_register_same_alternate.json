@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "body": {
+    "alternate_phone_number": [
+      "Must be different from the main number."
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "farmer_id": "<id>",
+      "farmer_name": "Farmer One",
+      "phone_number": "+919822000002",
+      "profile_picture": null,
+      "farms": [
+        {
+          "farm_id": "<uuid>",
+          "farm_name": "Riverside Farm",
+          "queries": [],
+          "zones": [
+            {
+              "zone_id": "<uuid>",
+              "zone_name": "Zone 1",
+              "queries": [
+                {
+                  "query_id": "<uuid>",
+                  "crop_id": "<id>",
+                  "crop_name": "Banana",
+                  "crop_image": null,
+                  "question": "Why yellow leaves?",
+                  "image": null,
+                  "language": "en",
+                  "ai_response": "Spray neem oil twice a week.",
+                  "created_at": "<datetime>"
+                }
+              ],
+              "subzones": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

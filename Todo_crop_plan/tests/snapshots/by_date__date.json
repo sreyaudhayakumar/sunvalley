@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "body": {
+    "today": "<today>",
+    "filter_date": "2026-01-14",
+    "count": 0,
+    "todos": []
+  }
+}

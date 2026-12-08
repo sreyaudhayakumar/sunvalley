@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": [
+    "Invalid variety <id> for selected crop"
+  ]
+}

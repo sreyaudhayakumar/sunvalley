@@ -1,0 +1,10 @@
+{
+  "status": 200,
+  "body": {
+    "message": "OTP verified successfully. Account created.",
+    "token": "<token>",
+    "access": "<token>",
+    "refresh": "<token>",
+    "user_id": "<id>"
+  }
+}

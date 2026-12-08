@@ -1,0 +1,23 @@
+{
+  "status": 200,
+  "body": {
+    "message": "Crops verified successfully",
+    "harvest_id": "<id>",
+    "status": "submitted",
+    "crops": [
+      {
+        "harvest_crop_id": "<id>",
+        "crop_name": "Banana",
+        "type": "banana",
+        "grade": "A",
+        "bunch_count": 20.0,
+        "cut_type": "1.5",
+        "actual_quantity": 230.0,
+        "cut_loss": 30.0,
+        "calculated_kg": 200.0,
+        "counted_by": "bunch",
+        "local_name": "Njali poovan"
+      }
+    ]
+  }
+}

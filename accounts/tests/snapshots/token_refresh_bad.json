@@ -1,0 +1,7 @@
+{
+  "status": 401,
+  "body": {
+    "detail": "Token is invalid",
+    "code": "token_not_valid"
+  }
+}

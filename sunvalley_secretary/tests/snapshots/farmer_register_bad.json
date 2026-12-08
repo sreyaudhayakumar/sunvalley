@@ -1,0 +1,14 @@
+{
+  "status": 400,
+  "body": {
+    "phone_number": [
+      "Enter a valid 10-digit Indian mobile number."
+    ],
+    "aadhar_number": [
+      "Aadhaar must be exactly 12 digits."
+    ],
+    "pan_number": [
+      "Enter a valid PAN, e.g. ABCDE1234F."
+    ]
+  }
+}

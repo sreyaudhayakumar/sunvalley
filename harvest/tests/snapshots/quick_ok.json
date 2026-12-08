@@ -1,0 +1,38 @@
+{
+  "status": 200,
+  "body": {
+    "message": "Harvest saved successfully",
+    "harvest_id": "<id>",
+    "status": "submitted",
+    "crops": [
+      {
+        "harvest_crop_id": "<id>",
+        "crop_name": "Banana",
+        "crop_variety": "Njali poovan",
+        "local_name": "Njali poovan",
+        "type": "banana",
+        "grade": "A",
+        "bunch_count": 20.0,
+        "cut_type": "1.5",
+        "actual_quantity": 250.0,
+        "cut_loss": 30.0,
+        "calculated_kg": 220.0,
+        "counted_by": "bunch",
+        "farmer_crop_id": "<id>",
+        "crop_auto_registered": false
+      },
+      {
+        "harvest_crop_id": "<id>",
+        "crop_name": "Tomato",
+        "crop_variety": null,
+        "local_name": null,
+        "type": "normal",
+        "grade": "B",
+        "calculated_kg": 40.0,
+        "counted_by": "weight",
+        "farmer_crop_id": "<id>",
+        "crop_auto_registered": false
+      }
+    ]
+  }
+}

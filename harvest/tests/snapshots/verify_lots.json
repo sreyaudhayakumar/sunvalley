@@ -1,0 +1,57 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "lot": {
+        "id": "<id>",
+        "total": 105.5,
+        "remaining": 105.5,
+        "is_closed": false,
+        "closed_at": null
+      },
+      "farmer": {
+        "id": "<id>",
+        "name": "Ravi"
+      },
+      "crop": {
+        "id": "<id>",
+        "name": "Banana"
+      },
+      "grade": "A",
+      "local_name": "Njali poovan",
+      "sunvalley_crop": "<id>",
+      "variety": {
+        "id": "<id>",
+        "name": "Njali poovan"
+      },
+      "arrival_date": "2026-11-08",
+      "arrival_time": "<time>"
+    },
+    {
+      "lot": {
+        "id": "<id>",
+        "total": 28.5,
+        "remaining": 28.5,
+        "is_closed": false,
+        "closed_at": null
+      },
+      "farmer": {
+        "id": "<id>",
+        "name": "Ravi"
+      },
+      "crop": {
+        "id": "<id>",
+        "name": "Tomato"
+      },
+      "grade": "B",
+      "local_name": null,
+      "sunvalley_crop": null,
+      "variety": {
+        "id": null,
+        "name": null
+      },
+      "arrival_date": "2026-11-08",
+      "arrival_time": "<time>"
+    }
+  ]
+}

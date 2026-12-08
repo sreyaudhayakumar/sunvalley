@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "body": {
+    "color": [
+      "This value does not match the required pattern."
+    ]
+  }
+}

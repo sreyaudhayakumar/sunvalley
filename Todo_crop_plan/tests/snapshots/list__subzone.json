@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "body": {
+    "today": "<today>",
+    "count": 0,
+    "todos": []
+  }
+}

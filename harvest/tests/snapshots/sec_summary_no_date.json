@@ -1,0 +1,63 @@
+{
+  "status": 200,
+  "body": {
+    "filters": {
+      "date": null,
+      "crop_id": null,
+      "farmer_id": null
+    },
+    "count": 4,
+    "results": [
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Ravi",
+        "phone": "+919833000001",
+        "crop_id": "<id>",
+        "crop_name": "Tomato",
+        "harvest_date": "2026-11-09",
+        "status": "submitted",
+        "expected_quantity": 8.0,
+        "submitted_quantity": 0.0,
+        "bunch_count": 0.0,
+        "cut_loss": 0.0,
+        "calculated_kg": 0.0
+      },
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Ravi",
+        "phone": "+919833000001",
+        "crop_id": "<id>",
+        "crop_name": "Banana",
+        "harvest_date": "2026-11-08",
+        "status": "submitted",
+        "expected_quantity": 0.0,
+        "submitted_quantity": 432.5,
+        "bunch_count": 65.0,
+        "cut_loss": 97.5,
+        "calculated_kg": 432.5
+      },
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Walk-in Farmer",
+        "phone": "+919833000002",
+        "crop_id": "<id>",
+        "crop_name": "Banana",
+        "harvest_date": null,
+        "status": "not_submitted",
+        "expected_quantity": null,
+        "submitted_quantity": null
+      },
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Walk-in Farmer",
+        "phone": "+919833000002",
+        "crop_id": "<id>",
+        "crop_name": "Tomato",
+        "harvest_date": null,
+        "status": "not_submitted",
+        "expected_quantity": null,
+        "submitted_quantity": null
+      }
+    ]
+  }
+}

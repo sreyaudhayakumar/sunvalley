@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "body": {
+    "non_field_errors": [
+      "Choose a crop from your SunValley list, or pick 'Other' and select from the master list."
+    ]
+  }
+}

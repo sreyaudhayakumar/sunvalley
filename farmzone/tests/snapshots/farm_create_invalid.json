@@ -1,0 +1,14 @@
+{
+  "status": 400,
+  "body": {
+    "name": [
+      "This field is required."
+    ],
+    "boundary": [
+      "This field is required."
+    ],
+    "ownership_type": [
+      "This field is required."
+    ]
+  }
+}

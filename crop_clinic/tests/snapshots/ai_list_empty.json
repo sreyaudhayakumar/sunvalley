@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "body": {
+    "message": "No chat history found",
+    "queries": []
+  }
+}

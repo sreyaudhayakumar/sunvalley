@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "lock": "mpin",
+    "needs_login_setup": false,
+    "change_lock_needs": "nothing",
+    "devices": [
+      {
+        "id": "<id>",
+        "device_id": "dev-2",
+        "name": "",
+        "created_at": "<datetime>",
+        "last_used_at": null
+      }
+    ]
+  }
+}

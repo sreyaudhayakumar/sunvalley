@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": {
+    "count": 1,
+    "total_amount": 800.0,
+    "results": [
+      {
+        "payment_id": "<id>",
+        "farmer_settlement_id": "<id>",
+        "settlement_id": "<id>",
+        "settlement_date": "2026-11-08",
+        "crop_name": "Banana",
+        "paid_date": "2026-11-08",
+        "amount": 800.0,
+        "payment_method": "cash",
+        "payment_reference": "",
+        "bank_transaction_id": "",
+        "lots": [
+          {
+            "lot_id": "<id>",
+            "allocation_id": "<id>",
+            "amount": 800.0
+          }
+        ]
+      }
+    ]
+  }
+}

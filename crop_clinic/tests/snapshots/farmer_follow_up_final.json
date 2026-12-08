@@ -1,0 +1,22 @@
+{
+  "status": 201,
+  "body": {
+    "message": "Farmer follow-up added",
+    "query_status": "closed",
+    "last_response_by": "farmer",
+    "is_final": true,
+    "response": {
+      "id": "<uuid>",
+      "sender_id": "<id>",
+      "sender_type": "farmer",
+      "admin_type": null,
+      "response_text": "Fixed, thanks",
+      "contact_info": null,
+      "is_final": true,
+      "is_read": false,
+      "read_at": null,
+      "created_at": "<datetime>",
+      "media_files": []
+    }
+  }
+}

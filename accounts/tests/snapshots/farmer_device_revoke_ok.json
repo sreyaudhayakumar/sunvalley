@@ -1,0 +1,6 @@
+{
+  "status": 200,
+  "body": {
+    "message": "Phone removed. It will need OTP next time."
+  }
+}

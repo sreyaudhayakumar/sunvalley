@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "expected_quantity must be more than 0"
+  }
+}

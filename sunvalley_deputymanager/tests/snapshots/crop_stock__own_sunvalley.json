@@ -1,0 +1,227 @@
+{
+  "status": 200,
+  "body": {
+    "filters": {
+      "sunvalley_id": "<id>",
+      "crop_id": null,
+      "variety_id": null,
+      "grade": null,
+      "farmer_id": null,
+      "start_date": null,
+      "end_date": null
+    },
+    "summary": {
+      "total_stock_received": 245.0,
+      "total_remaining_stock": 95.0,
+      "total_sold_stock": 150.0
+    },
+    "count": 1,
+    "results": [
+      {
+        "crop_id": "<id>",
+        "crop_name": "Banana",
+        "total_stock": 95.0,
+        "total_stock_got": 245.0,
+        "total_remaining_stock": 95.0,
+        "total_sold_stock": 150.0,
+        "varieties": [
+          {
+            "variety_id": null,
+            "variety_name": null,
+            "total_stock": 70.0,
+            "total_stock_got": 220.0,
+            "total_remaining_stock": 70.0,
+            "total_sold_stock": 150.0,
+            "grades": [
+              {
+                "grade": "A",
+                "total_stock": 70.0,
+                "total_stock_got": 220.0,
+                "total_remaining_stock": 70.0,
+                "total_sold_stock": 150.0,
+                "farmers": [
+                  {
+                    "farmer_id": "<id>",
+                    "farmer_name": "Farmer One",
+                    "total_stock": 70.0,
+                    "total_stock_got": 180.0,
+                    "total_remaining_stock": 70.0,
+                    "total_sold_stock": 110.0,
+                    "stock_by_date": [
+                      {
+                        "arrival_date": "<today>",
+                        "total_stock_got_on_date": 120.0,
+                        "remaining_stock_on_date": 70.0,
+                        "sold_stock_on_date": 50.0,
+                        "lots": [
+                          {
+                            "lot_id": "<id>",
+                            "sunvalley": {
+                              "id": "<id>",
+                              "name": "Snapshot SunValley"
+                            },
+                            "farmer": {
+                              "id": "<id>",
+                              "name": "Farmer One"
+                            },
+                            "crop": {
+                              "id": "<id>",
+                              "name": "Banana"
+                            },
+                            "variety": null,
+                            "grade": "A",
+                            "initial_stock": 120.0,
+                            "remaining_stock": 70.0,
+                            "sold_stock": 50.0,
+                            "arrival_date": "<today>",
+                            "arrival_time": "<time>",
+                            "is_closed": false
+                          }
+                        ]
+                      },
+                      {
+                        "arrival_date": "2026-01-15",
+                        "total_stock_got_on_date": 60.0,
+                        "remaining_stock_on_date": 0.0,
+                        "sold_stock_on_date": 60.0,
+                        "lots": [
+                          {
+                            "lot_id": "<id>",
+                            "sunvalley": {
+                              "id": "<id>",
+                              "name": "Snapshot SunValley"
+                            },
+                            "farmer": {
+                              "id": "<id>",
+                              "name": "Farmer One"
+                            },
+                            "crop": {
+                              "id": "<id>",
+                              "name": "Banana"
+                            },
+                            "variety": null,
+                            "grade": "A",
+                            "initial_stock": 60.0,
+                            "remaining_stock": 0.0,
+                            "sold_stock": 60.0,
+                            "arrival_date": "2026-01-15",
+                            "arrival_time": "<time>",
+                            "is_closed": true
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "farmer_id": "<id>",
+                    "farmer_name": "Farmer Two",
+                    "total_stock": 0.0,
+                    "total_stock_got": 40.0,
+                    "total_remaining_stock": 0.0,
+                    "total_sold_stock": 40.0,
+                    "stock_by_date": [
+                      {
+                        "arrival_date": "2026-01-15",
+                        "total_stock_got_on_date": 40.0,
+                        "remaining_stock_on_date": 0.0,
+                        "sold_stock_on_date": 40.0,
+                        "lots": [
+                          {
+                            "lot_id": "<id>",
+                            "sunvalley": {
+                              "id": "<id>",
+                              "name": "Snapshot SunValley"
+                            },
+                            "farmer": {
+                              "id": "<id>",
+                              "name": "Farmer Two"
+                            },
+                            "crop": {
+                              "id": "<id>",
+                              "name": "Banana"
+                            },
+                            "variety": null,
+                            "grade": "A",
+                            "initial_stock": 40.0,
+                            "remaining_stock": 0.0,
+                            "sold_stock": 40.0,
+                            "arrival_date": "2026-01-15",
+                            "arrival_time": "<time>",
+                            "is_closed": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "variety_id": "<id>",
+            "variety_name": "Nendran",
+            "total_stock": 25.0,
+            "total_stock_got": 25.0,
+            "total_remaining_stock": 25.0,
+            "total_sold_stock": 0.0,
+            "grades": [
+              {
+                "grade": "B",
+                "total_stock": 25.0,
+                "total_stock_got": 25.0,
+                "total_remaining_stock": 25.0,
+                "total_sold_stock": 0.0,
+                "farmers": [
+                  {
+                    "farmer_id": "<id>",
+                    "farmer_name": "Farmer One",
+                    "total_stock": 25.0,
+                    "total_stock_got": 25.0,
+                    "total_remaining_stock": 25.0,
+                    "total_sold_stock": 0.0,
+                    "stock_by_date": [
+                      {
+                        "arrival_date": "2026-01-15",
+                        "total_stock_got_on_date": 25.0,
+                        "remaining_stock_on_date": 25.0,
+                        "sold_stock_on_date": 0.0,
+                        "lots": [
+                          {
+                            "lot_id": "<id>",
+                            "sunvalley": {
+                              "id": "<id>",
+                              "name": "Snapshot SunValley"
+                            },
+                            "farmer": {
+                              "id": "<id>",
+                              "name": "Farmer One"
+                            },
+                            "crop": {
+                              "id": "<id>",
+                              "name": "Banana"
+                            },
+                            "variety": {
+                              "id": "<id>",
+                              "name": "Nendran"
+                            },
+                            "grade": "B",
+                            "initial_stock": 25.0,
+                            "remaining_stock": 25.0,
+                            "sold_stock": 0.0,
+                            "arrival_date": "2026-01-15",
+                            "arrival_time": "<time>",
+                            "is_closed": false
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

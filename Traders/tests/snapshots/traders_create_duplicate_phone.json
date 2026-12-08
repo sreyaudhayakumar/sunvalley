@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "body": {
+    "phone_number": [
+      "trader with this phone number already exists."
+    ]
+  }
+}

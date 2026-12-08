@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "body": {
+    "otp": [
+      "OTP must be a 4 digit number."
+    ]
+  }
+}

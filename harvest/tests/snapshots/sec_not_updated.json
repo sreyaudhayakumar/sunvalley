@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "harvest_id": null,
+      "farmer_id": "<id>",
+      "farmer_name": "Walk-in Farmer",
+      "phone": "+919833000002",
+      "farmer_profile_picture": null,
+      "status": "not_submitted",
+      "harvest_date": "2026-11-08",
+      "crops": [
+        {
+          "crop_id": "<id>",
+          "crop_name": "Banana",
+          "local_name": "Njali poovan",
+          "crop_image": null
+        },
+        {
+          "crop_id": "<id>",
+          "crop_name": "Tomato",
+          "local_name": null,
+          "crop_image": null
+        }
+      ]
+    }
+  ]
+}

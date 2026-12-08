@@ -1,0 +1,39 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "trader_id": "<id>",
+      "trader_name": "Trader One",
+      "phone_number": "9822000100",
+      "company_name": "T1 Co",
+      "address": "",
+      "sales_by_date": [
+        {
+          "date": "<today>",
+          "crops": [
+            {
+              "crop_id": "<id>",
+              "crop_name": "Banana",
+              "total_quantity_sold": 150.0,
+              "total_amount": 7500.0,
+              "farmers_included": [
+                {
+                  "farmer_id": "<id>",
+                  "farmer_name": "Farmer One",
+                  "quantity_contributed": 110.0,
+                  "amount_contributed": 5500.0
+                },
+                {
+                  "farmer_id": "<id>",
+                  "farmer_name": "Farmer Two",
+                  "quantity_contributed": 40.0,
+                  "amount_contributed": 2000.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

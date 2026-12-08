@@ -1,0 +1,41 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "id": "<id>",
+      "name": "Farmer One",
+      "phone_number": "+919822000002",
+      "alternate_phone_number": null,
+      "aadhar_number": null,
+      "pan_number": null,
+      "registered_by_secretary": false,
+      "status": "active",
+      "lock": "mpin",
+      "crop_count": 1
+    },
+    {
+      "id": "<id>",
+      "name": "Farmer Two",
+      "phone_number": "+919822000003",
+      "alternate_phone_number": null,
+      "aadhar_number": null,
+      "pan_number": null,
+      "registered_by_secretary": false,
+      "status": "active",
+      "lock": "mpin",
+      "crop_count": 0
+    },
+    {
+      "id": "<id>",
+      "name": "Registered Farmer",
+      "phone_number": "+919844000050",
+      "alternate_phone_number": null,
+      "aadhar_number": "XXXX-XXXX-1234",
+      "pan_number": "ABCDE1234F",
+      "registered_by_secretary": true,
+      "status": "pending_first_login",
+      "lock": "none",
+      "crop_count": 0
+    }
+  ]
+}

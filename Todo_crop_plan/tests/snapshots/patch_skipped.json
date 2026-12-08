@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<id>",
+    "status": "skipped",
+    "is_closed": true,
+    "message": "Task marked as skipped"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "status": 201,
+  "body": {
+    "id": "<id>",
+    "crop_id": "CRCAT-<code>",
+    "crop_name": "My Nendran",
+    "master_crop": {
+      "id": "<id>",
+      "name": "Banana"
+    },
+    "variety": {
+      "id": "<id>",
+      "name": "Nendran"
+    },
+    "image": null,
+    "color": "#382AFF",
+    "created_by": "<id>",
+    "created": "<datetime>",
+    "updated": "<datetime>",
+    "sunvalley_crop": "<id>",
+    "is_other_crop": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "status": 201,
+  "body": {
+    "id": "<id>",
+    "zone": "<uuid>",
+    "soil_type": "<id>",
+    "soil_type_name": "Laterite",
+    "ph_value": null,
+    "organic_matter": null,
+    "nitrogen": null,
+    "phosphorus": null,
+    "potassium": null,
+    "sand_percentage": null,
+    "silt_percentage": null,
+    "clay_percentage": null,
+    "cec": null,
+    "ec": null,
+    "data_source": null,
+    "created_at": "<datetime>",
+    "updated_at": "<datetime>"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<id>",
+    "crop_id": "CRCAT-<code>",
+    "crop_name": "Banana",
+    "master_crop": {
+      "id": "<id>",
+      "name": "Banana"
+    },
+    "variety": null,
+    "image": null,
+    "color": "#382AFF",
+    "created_by": "<id>",
+    "created": "<datetime>",
+    "updated": "<datetime>",
+    "farmer_id": "<id>",
+    "farmer_name": "Farmer One",
+    "sunvalley_crop": null,
+    "is_other_crop": false
+  }
+}

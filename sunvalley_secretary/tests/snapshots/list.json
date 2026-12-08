@@ -1,0 +1,13 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "id": "<id>",
+      "name": "Snapshot SunValley"
+    },
+    {
+      "id": "<id>",
+      "name": "Other SunValley"
+    }
+  ]
+}

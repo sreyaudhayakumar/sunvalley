@@ -1,0 +1,1997 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 09:37+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: .\KCC_Loan\serializers\loan_serializers.py
+#: .\accounts\serializers\bank_serializers.py
+msgid "Invalid IFSC Code."
+msgstr "गलत IFSC कोड।"
+
+#: .\KCC_Loan\serializers\loan_serializers.py
+msgid "Unable to verify IFSC."
+msgstr "IFSC की जाँच नहीं हो सकी।"
+
+#: .\KCC_Loan\serializers\loan_serializers.py
+msgid "Loan maturity date must be greater than loan issue date."
+msgstr "ऋण परिपक्वता तिथि ऋण जारी होने की तिथि के बाद होनी चाहिए।"
+
+#: .\KCC_Loan\serializers\loan_serializers.py
+msgid "Loan account number already exists for this farmer."
+msgstr "इस किसान के लिए यह ऋण खाता संख्या पहले से मौजूद है।"
+
+#: .\KCC_Loan\serializers\loan_serializers.py
+msgid "Farmer is required."
+msgstr "किसान चुनना ज़रूरी है।"
+
+#: .\KCC_Loan\views\ifsc_views.py
+msgid "Invalid IFSC"
+msgstr "गलत IFSC"
+
+#: .\KCC_Loan\views\ifsc_views.py
+msgid "IFSC Found"
+msgstr "IFSC मिला"
+
+#: .\KCC_Loan\views\loan_views.py
+#: .\sunvalley_deputymanager\services\deputy_common.py
+msgid "Deputy Manager profile not found."
+msgstr "डिप्टी मैनेजर प्रोफ़ाइल नहीं मिली।"
+
+#: .\KCC_Loan\views\loan_views.py
+msgid "Farmer field is required."
+msgstr "किसान फ़ील्ड ज़रूरी है।"
+
+#: .\KCC_Loan\views\loan_views.py
+msgid "Selected user is not a farmer."
+msgstr "चुना गया उपयोगकर्ता किसान नहीं है।"
+
+#: .\KCC_Loan\views\loan_views.py
+msgid "This farmer is not assigned to your SunValley."
+msgstr "यह किसान आपके SunValley में नहीं है।"
+
+#: .\Todo_crop_plan\views.py
+#, python-format
+msgid "status must be one of: %(valid_statuses)s"
+msgstr "status इनमें से एक होना चाहिए: %(valid_statuses)s"
+
+#: .\Todo_crop_plan\views.py
+msgid "postponed_to required"
+msgstr "postponed_to ज़रूरी है"
+
+#: .\Todo_crop_plan\views.py
+#, python-format
+msgid "Task marked as %(new_status)s"
+msgstr "काम %(new_status)s के रूप में दर्ज किया गया"
+
+#: .\Todo_crop_plan\views.py .\crops\services\plan_row_service.py
+msgid "Invalid date format. Use YYYY-MM-DD."
+msgstr "तारीख का प्रारूप गलत है। YYYY-MM-DD इस्तेमाल करें।"
+
+#: .\Traders\serializers\farmer_settlement_serializers.py
+msgid "Paid amount cannot exceed total payable amount."
+msgstr "भुगतान की गई राशि कुल देय राशि से ज़्यादा नहीं हो सकती।"
+
+#: .\Traders\serializers\settlement_serializers.py
+msgid "This field is required."
+msgstr "यह फ़ील्ड आवश्यक है।"
+
+#: .\Traders\serializers\settlement_serializers.py
+msgid "Crop not found for this master crop."
+msgstr "इस मास्टर फसल के लिए फसल नहीं मिली।"
+
+#: .\Traders\serializers\trader_serializers.py
+msgid "Amount must be greater than zero"
+msgstr "राशि शून्य से ज़्यादा होनी चाहिए"
+
+#: .\Traders\serializers\trader_serializers.py
+msgid "Provide either settlement_id or trader_settlement_id, not both."
+msgstr "settlement_id या trader_settlement_id में से केवल एक दें।"
+
+#: .\Traders\services\local_crop.py
+msgid "Send sunvalley_crop (id from your SunValley crop list), or crop."
+msgstr "sunvalley_crop (आपकी SunValley फसल सूची का id) या crop भेजें।"
+
+#: .\Traders\services\local_crop.py
+#, python-format
+msgid "Crop %(list_crop_id)s is not on your SunValley crop list."
+msgstr "फसल %(list_crop_id)s आपकी SunValley फसल सूची में नहीं है।"
+
+#: .\Traders\services\local_crop.py
+#, python-format
+msgid ""
+"%(list_crop_display_name)s is %(list_crop_crop_master_name)s, but crop "
+"%(sent_crop_name)s was sent. Send only sunvalley_crop."
+msgstr ""
+"%(list_crop_display_name)s %(list_crop_crop_master_name)s है, लेकिन फसल "
+"%(sent_crop_name)s भेजी गई। केवल sunvalley_crop भेजें।"
+
+#: .\Traders\services\local_crop.py
+#, python-format
+msgid ""
+"%(list_crop_display_name)s is %(list_crop_crop_master_name)s, but this sale "
+"is for %(master_crop_name)s."
+msgstr ""
+"%(list_crop_display_name)s %(list_crop_crop_master_name)s है, लेकिन यह बिक्री "
+"%(master_crop_name)s की है।"
+
+#: .\Traders\services\local_crop.py
+#, python-format
+msgid ""
+"Variety does not match %(list_crop_display_name)s. Send only sunvalley_crop."
+msgstr "किस्म %(list_crop_display_name)s से मेल नहीं खाती। केवल sunvalley_crop भेजें।"
+
+#: .\Traders\services\local_crop.py
+#, python-format
+msgid "Lot %(lot_id)s is not %(list_crop_display_name)s grade %(grade)s."
+msgstr "लॉट %(lot_id)s, %(list_crop_display_name)s ग्रेड %(grade)s नहीं है।"
+
+#: .\Traders\services\settlement_service.py
+msgid "Manual mode requires farmer_allocations"
+msgstr "मैनुअल मोड के लिए farmer_allocations ज़रूरी है"
+
+#: .\Traders\services\settlement_service.py
+msgid "Invalid variety"
+msgstr "गलत किस्म"
+
+#: .\Traders\services\settlement_service.py
+#, python-format
+msgid "Insufficient stock for grade %(grade)s"
+msgstr "ग्रेड %(grade)s के लिए पर्याप्त स्टॉक नहीं है"
+
+#: .\Traders\services\settlement_service.py
+#, python-format
+msgid "Lot %(lot_id)s insufficient stock"
+msgstr "लॉट %(lot_id)s में पर्याप्त स्टॉक नहीं है"
+
+#: .\Traders\services\settlement_service.py
+msgid "Insufficient stock"
+msgstr "पर्याप्त स्टॉक नहीं है"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "No pending settlements found"
+msgstr "कोई बकाया सेटलमेंट नहीं मिला"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Bank batch created"
+msgstr "बैंक बैच बनाया गया"
+
+#: .\Traders\views\bank_settlement_views.py
+#: .\Traders\views\farmer_settlement_views.py
+#: .\Traders\views\settlement_views.py
+#: .\harvest\views\cancelled_booking_views.py
+#: .\inventory\views\analytics_views.py .\inventory\views\stock_views.py
+#: .\sunvalley_secretary\serializers\sunvalley_serializers.py
+msgid "Only SunValley admin allowed"
+msgstr "केवल SunValley एडमिन को अनुमति है"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "batch_id and file required"
+msgstr "batch_id और फ़ाइल ज़रूरी हैं"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Invalid batch_id"
+msgstr "गलत batch_id"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Bank reconciliation completed"
+msgstr "बैंक मिलान पूरा हुआ"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Excel file required"
+msgstr "Excel फ़ाइल ज़रूरी है"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "farmer_settlement_id required"
+msgstr "farmer_settlement_id ज़रूरी है"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Invalid settlement"
+msgstr "गलत सेटलमेंट"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Already fully paid"
+msgstr "पहले ही पूरा भुगतान हो चुका है"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Invalid amount"
+msgstr "गलत राशि"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Duplicate transaction_id"
+msgstr "transaction_id दोहराया गया है"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Payment added successfully"
+msgstr "भुगतान सफलतापूर्वक जोड़ा गया"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "payment_id required"
+msgstr "payment_id ज़रूरी है"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Invalid payment_id"
+msgstr "गलत payment_id"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Transaction updated"
+msgstr "लेन-देन अपडेट किया गया"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "Invalid farmer settlement id"
+msgstr "गलत किसान सेटलमेंट id"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "Payment updated successfully"
+msgstr "भुगतान सफलतापूर्वक अपडेट किया गया"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "Only admin allowed"
+msgstr "केवल एडमिन को अनुमति है"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "settlement_id required"
+msgstr "settlement_id ज़रूरी है"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "Invalid settlement_id"
+msgstr "गलत settlement_id"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "Provide farmer_id (query) or x-farmer-id (header)"
+msgstr "farmer_id (query) या x-farmer-id (header) दें"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "Farmer not found"
+msgstr "किसान नहीं मिला"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "farmer_id and date required"
+msgstr "farmer_id और तारीख ज़रूरी हैं"
+
+#: .\Traders\views\farmer_settlement_views.py
+#: .\Traders\views\settlement_views.py
+msgid "No settlements found"
+msgstr "कोई सेटलमेंट नहीं मिला"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "All crops fully settled for this date"
+msgstr "इस तारीख की सभी फसलों का पूरा सेटलमेंट हो गया"
+
+#: .\Traders\views\sale_views.py
+msgid "Only SunValley admin can access sales"
+msgstr "केवल SunValley एडमिन बिक्री देख सकता है"
+
+#: .\Traders\views\settlement_views.py
+msgid "date and crop_id required"
+msgstr "तारीख और crop_id ज़रूरी हैं"
+
+#: .\Traders\views\settlement_views.py
+msgid "Invalid crop_id"
+msgstr "गलत crop_id"
+
+#: .\Traders\views\settlement_views.py
+msgid "date required"
+msgstr "तारीख ज़रूरी है"
+
+#: .\Traders\views\trader_views.py
+msgid "Only SunValley admin can access traders"
+msgstr "केवल SunValley एडमिन व्यापारियों को देख सकता है"
+
+#: .\Traders\views\trader_views.py
+msgid "Payment recorded successfully"
+msgstr "भुगतान सफलतापूर्वक दर्ज किया गया"
+
+#: .\Traders\views\trader_views.py
+msgid "No data found"
+msgstr "कोई डेटा नहीं मिला"
+
+#: .\accounts\authentication.py
+msgid "This phone was removed. Please log in again with OTP."
+msgstr "यह फ़ोन हटा दिया गया है। कृपया OTP से फिर से लॉग इन करें।"
+
+#: .\accounts\serializers\bank_serializers.py
+msgid "Invalid bank account number."
+msgstr "गलत बैंक खाता संख्या।"
+
+#: .\accounts\serializers\farmer_serializers.py
+msgid "This farmer code already exists in selected SunValley"
+msgstr "चुने गए SunValley में यह किसान कोड पहले से मौजूद है"
+
+#: .\accounts\serializers\farmer_serializers.py
+msgid "Agristack ID must be exactly 11 digits."
+msgstr "Agristack ID ठीक 11 अंकों का होना चाहिए।"
+
+#: .\accounts\serializers\farmer_serializers.py
+msgid "Pincode must be exactly 6 digits."
+msgstr "पिनकोड ठीक 6 अंकों का होना चाहिए।"
+
+#: .\accounts\serializers\farmer_serializers.py
+msgid "Date of birth cannot be in the future."
+msgstr "जन्म तिथि भविष्य की नहीं हो सकती।"
+
+#: .\accounts\serializers\farmer_serializers.py
+msgid "Selected group does not belong to your SunValley"
+msgstr "चुना गया समूह आपके SunValley का नहीं है"
+
+#: .\accounts\serializers\login_serializers.py
+msgid "A dot can be used only once."
+msgstr "एक बिंदु केवल एक बार इस्तेमाल हो सकता है।"
+
+#: .\accounts\serializers\login_serializers.py
+msgid "MPIN must be 4 to 6 digits."
+msgstr "MPIN 4 से 6 अंकों का होना चाहिए।"
+
+#: .\accounts\serializers\login_serializers.py
+msgid "MPIN is required."
+msgstr "MPIN ज़रूरी है।"
+
+#: .\accounts\serializers\login_serializers.py
+#: .\accounts\views\password_views.py
+msgid "MPINs do not match."
+msgstr "MPIN मेल नहीं खाते।"
+
+#: .\accounts\serializers\login_serializers.py
+msgid "Draw a pattern."
+msgstr "एक पैटर्न बनाएँ।"
+
+#: .\accounts\serializers\otp_serializers.py
+msgid "OTP must be a 4 digit number."
+msgstr "OTP 4 अंकों का नंबर होना चाहिए।"
+
+#: .\accounts\serializers\otp_serializers.py
+#, python-brace-format
+msgid "Enter the {length}-digit OTP."
+msgstr "{length} अंकों का OTP डालें।"
+
+#: .\accounts\serializers\registration_serializers.py
+msgid ""
+"Your SunValley secretary has already registered this number. Please log in with "
+"OTP."
+msgstr "आपके SunValley सचिव ने यह नंबर पहले ही पंजीकृत कर दिया है। कृपया OTP से लॉग इन करें।"
+
+#: .\accounts\serializers\registration_serializers.py
+#: .\accounts\services\registration_service.py
+msgid "User with this phone number already exists and is verified."
+msgstr "इस फ़ोन नंबर वाला उपयोगकर्ता पहले से मौजूद और सत्यापित है।"
+
+#: .\accounts\serializers\registration_serializers.py
+msgid "MPIN and Confirm MPIN do not match."
+msgstr "MPIN और पुष्टि MPIN मेल नहीं खाते।"
+
+#: .\accounts\serializers\registration_serializers.py
+msgid "Organization is required."
+msgstr "संगठन ज़रूरी है।"
+
+#: .\accounts\serializers\registration_serializers.py
+msgid "Invalid organization."
+msgstr "गलत संगठन।"
+
+#: .\accounts\services\authentication_service.py
+msgid "Phone number does not exist."
+msgstr "फ़ोन नंबर मौजूद नहीं है।"
+
+#: .\accounts\services\authentication_service.py
+msgid "Invalid MPIN."
+msgstr "MPIN गलत है।"
+
+#: .\accounts\services\authentication_service.py
+#, python-format
+msgid "Cannot log in as %(user_type)s on the %(apk_type)s APK."
+msgstr "%(apk_type)s ऐप में %(user_type)s के रूप में लॉग इन नहीं कर सकते।"
+
+#: .\accounts\services\authentication_service.py
+msgid "Phone number not found."
+msgstr "फ़ोन नंबर नहीं मिला।"
+
+#: .\accounts\services\authentication_service.py
+msgid "User is not verified. Please verify your account before resetting MPIN."
+msgstr "उपयोगकर्ता सत्यापित नहीं है। MPIN रीसेट करने से पहले खाता सत्यापित करें।"
+
+#: .\accounts\services\authentication_service.py
+#, python-format
+msgid "Cannot reset MPIN for user_type %(user_user_type)s in farmer app."
+msgstr "किसान ऐप में user_type %(user_user_type)s के लिए MPIN रीसेट नहीं हो सकता।"
+
+#: .\accounts\services\authentication_service.py
+#: .\accounts\services\registration_service.py
+msgid "Invalid OTP or phone number."
+msgstr "OTP या फ़ोन नंबर गलत है।"
+
+#: .\accounts\services\authentication_service.py
+msgid "OTP has expired. Please request a new one."
+msgstr "OTP की समय-सीमा खत्म हो गई। कृपया नया OTP माँगें।"
+
+#: .\accounts\services\authentication_service.py
+#: .\accounts\services\otp_service.py
+msgid "User not found."
+msgstr "उपयोगकर्ता नहीं मिला।"
+
+#: .\accounts\services\authentication_service.py
+msgid "Please verify the OTP before resetting your MPIN."
+msgstr "MPIN रीसेट करने से पहले OTP सत्यापित करें।"
+
+#: .\accounts\services\exceptions.py
+msgid "Request could not be completed."
+msgstr "अनुरोध पूरा नहीं हो सका।"
+
+#: .\accounts\services\exceptions.py
+msgid "Failed to send OTP."
+msgstr "OTP भेजा नहीं जा सका।"
+
+#: .\accounts\services\farmer_context.py .\harvest\views\admin_views.py
+msgid "Invalid farmer"
+msgstr "गलत किसान"
+
+#: .\accounts\services\farmer_context.py
+msgid "Admin not linked to SunValley"
+msgstr "एडमिन किसी SunValley से जुड़ा नहीं है"
+
+#: .\accounts\services\farmer_context.py
+msgid "Farmer not in your SunValley"
+msgstr "किसान आपके SunValley में नहीं है"
+
+#: .\accounts\services\farmer_context.py
+msgid "Admin not linked to Organization"
+msgstr "एडमिन किसी संगठन से जुड़ा नहीं है"
+
+#: .\accounts\services\farmer_context.py
+msgid "Farmer not in your Organization"
+msgstr "किसान आपके संगठन में नहीं है"
+
+#: .\accounts\services\farmer_context.py .\farmzone\views\farm_views.py
+#: .\farmzone\views\zone_views.py
+msgid "X-FARMER-ID header is required"
+msgstr "X-FARMER-ID header ज़रूरी है"
+
+#: .\accounts\services\farmer_context.py
+msgid "Invalid user role"
+msgstr "गलत उपयोगकर्ता भूमिका"
+
+#: .\accounts\services\land_tax_ocr.py
+msgid "Unsupported file type. Upload a PDF or Image."
+msgstr "यह फ़ाइल प्रकार समर्थित नहीं है। PDF या फ़ोटो अपलोड करें।"
+
+#: .\accounts\services\otp_service.py
+msgid "Please wait a minute before requesting another OTP."
+msgstr "दूसरा OTP माँगने से पहले एक मिनट रुकें।"
+
+#: .\accounts\services\phone_change_service.py
+msgid "This is already your current phone number."
+msgstr "यह पहले से आपका मौजूदा फ़ोन नंबर है।"
+
+#: .\accounts\services\phone_change_service.py
+msgid "No phone number change request found."
+msgstr "फ़ोन नंबर बदलने का कोई अनुरोध नहीं मिला।"
+
+#: .\accounts\services\phone_change_service.py
+#: .\accounts\services\registration_service.py
+msgid "OTP has expired."
+msgstr "OTP की समय-सीमा खत्म हो गई।"
+
+#: .\accounts\services\phone_change_service.py
+msgid "Invalid OTP."
+msgstr "OTP गलत है।"
+
+#: .\accounts\services\registration_service.py
+#, python-format
+msgid ""
+"This phone number is already registered with a different user type "
+"(%(pending_user_type)s)."
+msgstr ""
+"यह फ़ोन नंबर पहले से किसी दूसरे उपयोगकर्ता प्रकार (%(pending_user_type)s) से पंजीकृत है।"
+
+#: .\accounts\validators.py .\accounts\views\password_views.py
+#: .\accounts\views\registration_views.py
+msgid "Phone number is required."
+msgstr "फ़ोन नंबर ज़रूरी है।"
+
+#: .\accounts\validators.py
+msgid "Enter a valid 10-digit Indian mobile number."
+msgstr "सही 10 अंकों का भारतीय मोबाइल नंबर डालें।"
+
+#: .\accounts\validators.py
+msgid "MPIN must be at least 4 digits."
+msgstr "MPIN कम से कम 4 अंकों का होना चाहिए।"
+
+#: .\accounts\validators.py
+msgid "Enter a valid PAN, e.g. ABCDE1234F."
+msgstr "सही PAN डालें, जैसे ABCDE1234F।"
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Could not send OTP. Please try again."
+msgstr "OTP नहीं भेजा जा सका। कृपया फिर से कोशिश करें।"
+
+#: .\accounts\views\farmer_login_views.py
+msgid "If this number is registered with a SunValley, an OTP has been sent."
+msgstr "अगर यह नंबर किसी SunValley में पंजीकृत है, तो OTP भेज दिया गया है।"
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Too many wrong OTPs. Try again in 15 minutes."
+msgstr "बहुत ज़्यादा गलत OTP। 15 मिनट बाद फिर कोशिश करें।"
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Invalid or expired OTP."
+msgstr "OTP गलत है या उसकी समय-सीमा खत्म हो गई।"
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Phone verified. Enter your MPIN or pattern to continue."
+msgstr "फ़ोन सत्यापित हुआ। आगे बढ़ने के लिए अपना MPIN या पैटर्न डालें।"
+
+#: .\accounts\views\farmer_login_views.py
+msgid "For your safety, verify with OTP before setting a lock."
+msgstr "आपकी सुरक्षा के लिए, लॉक लगाने से पहले OTP से सत्यापित करें।"
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Saved."
+msgstr "सहेजा गया।"
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Too many failed attempts. Try again in 15 minutes, or use Forgot MPIN."
+msgstr "बहुत सारी कोशिशें विफल। 15 मिनट बाद कोशिश करें, या 'MPIN भूल गए' इस्तेमाल करें।"
+
+#: .\accounts\views\farmer_login_views.py
+#, python-format
+msgid "%(field)s is required."
+msgstr "%(field)s ज़रूरी है।"
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Too many failed attempts. Try again in 15 minutes, or log in with OTP."
+msgstr "बहुत सारी कोशिशें विफल। 15 मिनट बाद कोशिश करें, या OTP से लॉग इन करें।"
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Please verify this phone with OTP."
+msgstr "कृपया इस फ़ोन को OTP से सत्यापित करें।"
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Phone removed. It will need OTP next time."
+msgstr "फ़ोन हटा दिया गया। अगली बार OTP चाहिए होगा।"
+
+#: .\accounts\views\language_views.py
+#, python-format
+msgid "Choose one of these languages: %(codes)s."
+msgstr "इनमें से एक भाषा चुनें: %(codes)s."
+
+#: .\accounts\views\language_views.py
+msgid "Language saved."
+msgstr "भाषा सहेजी गई।"
+
+#: .\accounts\views\login_views.py
+msgid "User is not verified. Please verify OTP."
+msgstr "उपयोगकर्ता सत्यापित नहीं है। कृपया OTP सत्यापित करें।"
+
+#: .\accounts\views\login_views.py
+msgid "Login successful"
+msgstr "लॉग इन सफल"
+
+#: .\accounts\views\login_views.py
+msgid "Logged out successfully!"
+msgstr "सफलतापूर्वक लॉग आउट हो गए!"
+
+#: .\accounts\views\login_views.py .\notifications\views.py
+msgid "fcm_token is required"
+msgstr "fcm_token ज़रूरी है"
+
+#: .\accounts\views\login_views.py
+msgid "FCM token updated successfully"
+msgstr "FCM टोकन सफलतापूर्वक अपडेट किया गया"
+
+#: .\accounts\views\password_views.py .\accounts\views\phone_change_views.py
+msgid "OTP sent successfully."
+msgstr "OTP सफलतापूर्वक भेजा गया।"
+
+#: .\accounts\views\password_views.py
+msgid "OTP verified successfully."
+msgstr "OTP सफलतापूर्वक सत्यापित हुआ।"
+
+#: .\accounts\views\password_views.py
+msgid "New MPIN and Confirm MPIN are required."
+msgstr "नया MPIN और पुष्टि MPIN ज़रूरी हैं।"
+
+#: .\accounts\views\password_views.py
+msgid "MPIN reset successfully."
+msgstr "MPIN सफलतापूर्वक रीसेट हुआ।"
+
+#: .\accounts\views\password_views.py
+msgid "OTP resent successfully."
+msgstr "OTP फिर से भेजा गया।"
+
+#: .\accounts\views\phone_change_views.py
+msgid "Phone number updated successfully."
+msgstr "फ़ोन नंबर सफलतापूर्वक अपडेट किया गया।"
+
+#: .\accounts\views\profile_views.py
+#, python-format
+msgid "OCR processing failed: %(exc)s"
+msgstr "OCR प्रोसेसिंग विफल: %(exc)s"
+
+#: .\accounts\views\profile_views.py
+msgid "Profile updated successfully."
+msgstr "प्रोफ़ाइल सफलतापूर्वक अपडेट की गई।"
+
+#: .\accounts\views\registration_views.py
+msgid "OTP resent successfully. Please verify the OTP to complete sign-up."
+msgstr "OTP फिर से भेजा गया। साइन-अप पूरा करने के लिए OTP सत्यापित करें।"
+
+#: .\accounts\views\registration_views.py
+msgid "OTP sent successfully. Please verify the OTP to complete sign-up."
+msgstr "OTP सफलतापूर्वक भेजा गया। साइन-अप पूरा करने के लिए OTP सत्यापित करें।"
+
+#: .\accounts\views\registration_views.py
+msgid "OTP verified successfully. Account created."
+msgstr "OTP सत्यापित हुआ। खाता बन गया।"
+
+#: .\crop_clinic\serializers\alert_serializers.py
+msgid "Issue pattern not found or inactive"
+msgstr "समस्या पैटर्न नहीं मिला या सक्रिय नहीं है"
+
+#: .\crop_clinic\serializers\query_serializers.py
+msgid "At least one of text or media is required."
+msgstr "टेक्स्ट या मीडिया में से कम से कम एक ज़रूरी है।"
+
+#: .\crop_clinic\serializers\query_serializers.py
+msgid "Text description (title or description) is required for AI analysis."
+msgstr "AI विश्लेषण के लिए टेक्स्ट विवरण (शीर्षक या विवरण) ज़रूरी है।"
+
+#: .\crop_clinic\serializers\query_serializers.py
+msgid "Select a farm to choose a zone or sub zone, or send only the crop."
+msgstr "ज़ोन या सब ज़ोन चुनने के लिए एक खेत चुनें, या केवल फसल भेजें।"
+
+#: .\crop_clinic\serializers\query_serializers.py
+msgid "At least one of question, voice, or image is required."
+msgstr "प्रश्न, आवाज़ या फ़ोटो में से कम से कम एक ज़रूरी है।"
+
+#: .\crop_clinic\services\gemini_service.py
+msgid "Issue"
+msgstr "समस्या"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "%(severity)s: %(category)s Detected"
+msgstr "%(severity)s: %(category)s पाया गया"
+
+#: .\crop_clinic\services\gemini_service.py
+msgid "AI-Detected Pattern Alert"
+msgstr "AI द्वारा पहचानी गई समस्या चेतावनी"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Issue: %(issue)s"
+msgstr "समस्या: %(issue)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Crop: %(crop)s"
+msgstr "फसल: %(crop)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Affected farms: %(farms)s"
+msgstr "प्रभावित खेत: %(farms)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Location: %(location)s"
+msgstr "स्थान: %(location)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Severity: %(severity_label)s"
+msgstr "गंभीरता: %(severity_label)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "AI Confidence: %(confidence)s"
+msgstr "AI विश्वास: %(confidence)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Key Symptoms: %(symptoms)s"
+msgstr "मुख्य लक्षण: %(symptoms)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "First reported: %(first_reported)s"
+msgstr "पहली बार बताया गया: %(first_reported)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid ""
+"%(severity)s Alert: %(issue)s detected in %(crop)s across %(farms)s farms."
+msgstr ""
+"%(severity)s चेतावनी: %(farms)s खेतों में %(crop)s फसल में %(issue)s पाया गया।"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Area Alert: %(category)s"
+msgstr "क्षेत्र चेतावनी: %(category)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "%(crop)s Issue"
+msgstr "%(crop)s समस्या"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Important Alert for %(crop)s farmers!"
+msgstr "%(crop)s किसानों के लिए ज़रूरी चेतावनी!"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Issue Detected: %(issue)s"
+msgstr "पाई गई समस्या: %(issue)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Severity: %(severity)s"
+msgstr "गंभीरता: %(severity)s"
+
+#: .\crop_clinic\services\gemini_service.py
+msgid "Key Symptoms to Watch:"
+msgstr "ध्यान देने वाले मुख्य लक्षण:"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Please inspect your %(crop)s crops immediately."
+msgstr "कृपया अपनी %(crop)s फसल की तुरंत जाँच करें।"
+
+#: .\crop_clinic\services\gemini_service.py
+msgid "Contact our experts if you notice similar symptoms."
+msgstr "ऐसे लक्षण दिखें तो हमारे विशेषज्ञों से संपर्क करें।"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid ""
+"Area alert for %(crop)s: %(issue)s. Affected farms: %(farms)s. Severity: "
+"%(severity)s."
+msgstr ""
+"%(crop)s क्षेत्र चेतावनी: %(issue)s। प्रभावित खेत: %(farms)s। गंभीरता: %(severity)s।"
+
+#: .\crop_clinic\services\notification_service.py
+msgid "New Crop Query"
+msgstr "नया फसल प्रश्न"
+
+#: .\crop_clinic\services\notification_service.py
+#: .\notifications\services\labels.py
+msgid "New crop query"
+msgstr "नया फसल प्रश्न"
+
+#: .\crop_clinic\services\notification_service.py
+#: .\notifications\services\harvest_triggers.py
+msgid "Farmer"
+msgstr "किसान"
+
+#: .\crop_clinic\services\notification_service.py
+msgid "New Message from Farmer"
+msgstr "किसान का नया संदेश"
+
+#: .\crop_clinic\services\notification_service.py
+#, python-format
+msgid "Follow-up on %(subject)s"
+msgstr "%(subject)s: आगे का संदेश"
+
+#: .\crop_clinic\services\notification_service.py
+msgid "Reply from Crop Expert"
+msgstr "फसल विशेषज्ञ का जवाब"
+
+#: .\crop_clinic\services\notification_service.py
+#: .\notifications\services\sender_labels.py
+msgid "CropClinic Admin"
+msgstr "क्रॉप क्लिनिक एडमिन"
+
+#: .\crop_clinic\services\notification_service.py
+msgid "You have a new reply on your crop query."
+msgstr "आपके फसल प्रश्न पर नया जवाब आया है।"
+
+#: .\crop_clinic\views\admin_alert_views.py
+msgid "Alert already processed"
+msgstr "चेतावनी पहले ही संभाली जा चुकी है"
+
+#: .\crop_clinic\views\admin_alert_views.py
+msgid "Alert approved and sent"
+msgstr "चेतावनी स्वीकृत करके भेजी गई"
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid "Area alert has already been sent for this issue pattern"
+msgstr "इस समस्या पैटर्न के लिए क्षेत्र चेतावनी पहले ही भेजी जा चुकी है"
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid "Area-wide alert sent successfully"
+msgstr "क्षेत्र चेतावनी सफलतापूर्वक भेजी गई"
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid "Issue pattern dismissed successfully"
+msgstr "समस्या पैटर्न खारिज किया गया"
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid ""
+"None of the chosen queries has a farm with a location, so the area cannot be "
+"found."
+msgstr "चुने गए किसी भी प्रश्न में स्थान वाला खेत नहीं है, इसलिए क्षेत्र नहीं मिल सकता।"
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid "Alert draft cannot be generated for this issue pattern"
+msgstr "इस समस्या पैटर्न के लिए चेतावनी का मसौदा नहीं बन सकता"
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid "AI insights are missing for this pattern"
+msgstr "इस पैटर्न के लिए AI जानकारी उपलब्ध नहीं है"
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid "Notification marked as read"
+msgstr "सूचना पढ़ी गई के रूप में दर्ज"
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid "Action recorded successfully"
+msgstr "कार्रवाई सफलतापूर्वक दर्ज की गई"
+
+#: .\crop_clinic\views\admin_issue_views.py
+#, python-format
+msgid "%(updated_count)s notifications marked as read"
+msgstr "%(updated_count)s सूचनाएँ पढ़ी गई के रूप में दर्ज"
+
+#: .\crop_clinic\views\admin_query_views.py
+#: .\crop_clinic\views\farmer_query_views.py
+#, python-format
+msgid "%(updated)s messages marked as read"
+msgstr "%(updated)s संदेश पढ़े गए के रूप में दर्ज"
+
+#: .\crop_clinic\views\admin_query_views.py
+#: .\crop_clinic\views\farmer_query_views.py
+msgid "Query is closed"
+msgstr "प्रश्न बंद हो गया है"
+
+#: .\crop_clinic\views\admin_query_views.py
+msgid "Not allowed to reply to this farmer"
+msgstr "इस किसान को जवाब देने की अनुमति नहीं है"
+
+#: .\crop_clinic\views\admin_query_views.py
+msgid "Not allowed to reply to this farmer."
+msgstr "इस किसान को जवाब देने की अनुमति नहीं है।"
+
+#: .\crop_clinic\views\admin_query_views.py
+msgid "Admin response added"
+msgstr "एडमिन का जवाब जोड़ा गया"
+
+#: .\crop_clinic\views\ai_query_views.py
+msgid "AI response generated and saved"
+msgstr "AI जवाब बनाकर सहेजा गया"
+
+#: .\crop_clinic\views\ai_query_views.py
+msgid "No chat history found"
+msgstr "कोई चैट इतिहास नहीं मिला"
+
+#: .\crop_clinic\views\farmer_query_views.py
+msgid "You do not own this query"
+msgstr "यह प्रश्न आपका नहीं है"
+
+#: .\crop_clinic\views\farmer_query_views.py
+msgid "Expert query created successfully"
+msgstr "विशेषज्ञ प्रश्न सफलतापूर्वक बनाया गया"
+
+#: .\crop_clinic\views\farmer_query_views.py
+msgid "Farmer follow-up added"
+msgstr "किसान का आगे का संदेश जोड़ा गया"
+
+#: .\crops\models\crop.py
+msgid "Variety does not belong to selected crop"
+msgstr "यह किस्म चुनी गई फसल की नहीं है"
+
+#: .\crops\serializers\farmer_crop_serializers.py
+#, python-format
+msgid ""
+"%(type)s is a type of %(main)s. Register %(main)s, then choose %(type)s when "
+"you book."
+msgstr ""
+"%(type)s, %(main)s का एक प्रकार है। पहले %(main)s पंजीकृत करें, फिर बुकिंग करते समय "
+"%(type)s चुनें।"
+
+#: .\crops\serializers\farmer_crop_serializers.py
+msgid "Choose a crop from your SunValley list, or 'Other' - not both."
+msgstr "अपनी SunValley सूची से एक फसल चुनें, या 'अन्य' - दोनों नहीं।"
+
+#: .\crops\serializers\farmer_crop_serializers.py
+msgid ""
+"Choose a crop from your SunValley list, or pick 'Other' and select from the "
+"master list."
+msgstr "अपनी SunValley सूची से एक फसल चुनें, या 'अन्य' चुनकर मास्टर सूची से चुनें।"
+
+#: .\crops\serializers\farmer_crop_serializers.py
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+msgid "This variety does not belong to the selected crop."
+msgstr "यह किस्म चुनी गई फसल की नहीं है।"
+
+#: .\crops\serializers\plan_serializers.py
+msgid "No action is set for today"
+msgstr "आज के लिए कोई काम तय नहीं है"
+
+#: .\crops\serializers\plan_serializers.py
+msgid "Upload crop_plan file OR select default_plan."
+msgstr "crop_plan फ़ाइल अपलोड करें या default_plan चुनें।"
+
+#: .\crops\serializers\plan_serializers.py
+msgid "You cannot upload file and select default_plan together."
+msgstr "फ़ाइल अपलोड करना और default_plan चुनना एक साथ नहीं हो सकता।"
+
+#: .\crops\services\crop_plan_service.py
+msgid "Crop not found."
+msgstr "फसल नहीं मिली।"
+
+#: .\crops\services\crop_service.py .\harvest\services\booking_service.py
+#: .\harvest\views\farmer_views.py
+msgid "Crop not found"
+msgstr "फसल नहीं मिली"
+
+#: .\crops\services\crop_service.py
+msgid "Not found"
+msgstr "नहीं मिला"
+
+#: .\crops\services\crop_service.py
+msgid ""
+"This crop is on a SunValley crop list, so it cannot be deleted. Remove it from "
+"those lists first."
+msgstr ""
+"यह फसल किसी SunValley फसल सूची में है, इसलिए हटाई नहीं जा सकती। पहले उसे उन सूचियों से "
+"हटाएँ।"
+
+#: .\crops\services\crop_switch.py
+#, python-format
+msgid ""
+"This crop has %(bookings)s harvest booking(s) and %(settlements)s payment "
+"record(s), so it cannot be deleted (old data is kept). Edit it instead, for "
+"example pick the SunValley list crop."
+msgstr ""
+"इस फसल की %(bookings)s कटाई बुकिंग और %(settlements)s भुगतान रिकॉर्ड हैं, इसलिए यह "
+"हटाई नहीं जा सकती (पुराना डेटा रखा जाता है)। इसके बजाय बदलें, जैसे SunValley सूची की फसल "
+"चुनें।"
+
+#: .\crops\services\crop_switch.py
+#, python-format
+msgid ""
+"You already have this crop (%(clash_crop_name)s). Book with that one, or "
+"delete it first if it has no bookings."
+msgstr ""
+"आपके पास यह फसल पहले से है (%(clash_crop_name)s)। उसी से बुक करें, या बुकिंग न हो तो "
+"पहले उसे हटाएँ।"
+
+#: .\crops\services\crop_switch.py
+msgid "This crop is no longer on your SunValley list."
+msgstr "यह फसल अब आपकी SunValley सूची में नहीं है।"
+
+#: .\crops\services\plan_excel.py
+msgid ""
+"Could not read the crop plan file. Upload an Excel file with Day, Stage and "
+"Action columns."
+msgstr ""
+"फसल योजना फ़ाइल पढ़ी नहीं जा सकी। Day, Stage और Action कॉलम वाली Excel फ़ाइल "
+"अपलोड करें।"
+
+#: .\crops\services\plan_row_service.py .\crops\views\plan_views.py
+msgid "user_crop_plan_id is required."
+msgstr "user_crop_plan_id ज़रूरी है।"
+
+#: .\crops\services\plan_row_service.py
+msgid "Provide either row_id, row_number, date, or day."
+msgstr "row_id, row_number, तारीख या दिन में से एक दें।"
+
+#: .\crops\services\plan_row_service.py
+msgid "Invalid row_number."
+msgstr "गलत row_number।"
+
+#: .\crops\services\plan_row_service.py
+msgid "Invalid row_number format."
+msgstr "row_number का प्रारूप गलत है।"
+
+#: .\crops\views\crop_views.py .\harvest\views\admin_views.py
+msgid "Crop deleted successfully"
+msgstr "फसल सफलतापूर्वक हटाई गई"
+
+#: .\crops\views\crop_views.py
+msgid "This crop is not on your SunValley list."
+msgstr "यह फसल आपकी SunValley सूची में नहीं है।"
+
+#: .\crops\views\crop_views.py
+msgid "zone_id parameter is required."
+msgstr "zone_id पैरामीटर ज़रूरी है।"
+
+#: .\crops\views\master_views.py
+msgid "Crop Deleted successfully"
+msgstr "फसल सफलतापूर्वक हटाई गई"
+
+#: .\crops\views\master_views.py
+msgid "crop_master_id is required"
+msgstr "crop_master_id ज़रूरी है"
+
+#: .\crops\views\plan_views.py
+msgid "Crop plan not found"
+msgstr "फसल योजना नहीं मिली"
+
+#: .\crops\views\plan_views.py
+msgid "Crop plan deleted successfully"
+msgstr "फसल योजना सफलतापूर्वक हटाई गई"
+
+#: .\farmzone\serializers\soil_serializers.py .\farmzone\views\soil_views.py
+msgid ""
+"Soil test already exists for this user, zone and crop. Please delete it "
+"before uploading a new one."
+msgstr ""
+"इस उपयोगकर्ता, ज़ोन और फसल के लिए मिट्टी जाँच पहले से है। नई अपलोड करने से पहले उसे हटाएँ।"
+
+#: .\farmzone\views\farm_views.py
+msgid "id query parameter is required"
+msgstr "id query पैरामीटर ज़रूरी है"
+
+#: .\farmzone\views\farm_views.py
+msgid "Farm not found or not owned by you"
+msgstr "खेत नहीं मिला या आपका नहीं है"
+
+#: .\farmzone\views\farm_views.py .\farmzone\views\zone_views.py
+msgid "GeoJSON data is required"
+msgstr "GeoJSON डेटा ज़रूरी है"
+
+#: .\farmzone\views\farm_views.py
+#, python-format
+msgid "unsupported geometry type: %(geometry_geom_type)s"
+msgstr "असमर्थित ज्यामिति प्रकार: %(geometry_geom_type)s"
+
+#: .\farmzone\views\farm_views.py
+#, python-format
+msgid "Unsupported geometry type: %(geometry_geom_type)s"
+msgstr "असमर्थित ज्यामिति प्रकार: %(geometry_geom_type)s"
+
+#: .\farmzone\views\soil_views.py
+msgid "You cannot update this soil test."
+msgstr "आप यह मिट्टी जाँच अपडेट नहीं कर सकते।"
+
+#: .\farmzone\views\soil_views.py
+msgid "You cannot delete this soil test."
+msgstr "आप यह मिट्टी जाँच हटा नहीं सकते।"
+
+#: .\farmzone\views\weather_views.py
+msgid "Farm ID is required"
+msgstr "खेत ID ज़रूरी है"
+
+#: .\farmzone\views\weather_views.py
+msgid "Farm not found"
+msgstr "खेत नहीं मिला"
+
+#: .\farmzone\views\weather_views.py
+msgid "Image fetched"
+msgstr "फ़ोटो मिल गई"
+
+#: .\farmzone\views\zone_views.py
+#, python-format
+msgid "Unsupported geometry type: %(geometry_geom_type)s. Expected Polygon."
+msgstr "असमर्थित ज्यामिति प्रकार: %(geometry_geom_type)s। Polygon अपेक्षित था।"
+
+#: .\farmzone\views\zone_views.py
+msgid "Farm is required"
+msgstr "खेत ज़रूरी है"
+
+#: .\farmzone\views\zone_views.py
+msgid "Invalid farm"
+msgstr "गलत खेत"
+
+#: .\farmzone\views\zone_views.py
+msgid "You cannot add zone to this farm"
+msgstr "आप इस खेत में ज़ोन नहीं जोड़ सकते"
+
+#: .\farmzone\views\zone_views.py
+msgid "zone and boundary are required"
+msgstr "ज़ोन और सीमा ज़रूरी हैं"
+
+#: .\farmzone\views\zone_views.py
+msgid "Invalid zone"
+msgstr "गलत ज़ोन"
+
+#: .\farmzone\views\zone_views.py
+msgid "You cannot add subzone to this zone"
+msgstr "आप इस ज़ोन में सब ज़ोन नहीं जोड़ सकते"
+
+#: .\farmzone\views\zone_views.py
+msgid "SubZone boundary must be fully inside Zone boundary"
+msgstr "सब ज़ोन की सीमा पूरी तरह ज़ोन की सीमा के अंदर होनी चाहिए"
+
+#: .\harvest\serializers.py
+msgid "Selected variety does not belong to crop"
+msgstr "चुनी गई किस्म इस फसल की नहीं है"
+
+#: .\harvest\serializers.py
+msgid "Farmer not mapped to SunValley"
+msgstr "किसान किसी SunValley से जुड़ा नहीं है"
+
+#: .\harvest\serializers.py
+msgid "Harvest already submitted today"
+msgstr "आज की कटाई पहले ही जमा हो चुकी है"
+
+#: .\harvest\serializers.py
+msgid "Only SunValley admins can submit offline harvest"
+msgstr "केवल SunValley एडमिन ऑफ़लाइन कटाई जमा कर सकते हैं"
+
+#: .\harvest\serializers.py
+msgid "Invalid farmer_id"
+msgstr "गलत farmer_id"
+
+#: .\harvest\serializers.py
+msgid "Farmer does not belong to your SunValley"
+msgstr "किसान आपके SunValley का नहीं है"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "%(field)s must be a number"
+msgstr "%(field)s एक संख्या होनी चाहिए"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "%(field)s must be more than 0"
+msgstr "%(field)s 0 से ज़्यादा होना चाहिए"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "%(field)s is too large"
+msgstr "%(field)s बहुत बड़ा है"
+
+#: .\harvest\services\booking_service.py
+msgid "grade is required"
+msgstr "ग्रेड ज़रूरी है"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "grade can be at most %(rules_grade_max_length)s characters"
+msgstr "ग्रेड अधिकतम %(rules_grade_max_length)s अक्षरों का हो सकता है"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "bunch_count is required for %(name)s"
+msgstr "%(name)s के लिए bunch_count ज़रूरी है"
+
+#: .\harvest\services\booking_service.py
+msgid "bunch_count is required for banana"
+msgstr "केले के लिए bunch_count ज़रूरी है"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid ""
+"%(name)s is booked by weight. Send expected_quantity (kg), not bunch_count"
+msgstr "%(name)s वज़न से बुक होता है। bunch_count नहीं, expected_quantity (kg) भेजें"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "expected_quantity is required for %(name)s"
+msgstr "%(name)s के लिए expected_quantity ज़रूरी है"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Send bunch_count (bunches) or expected_quantity (kg) for %(name)s"
+msgstr "%(name)s के लिए bunch_count (गुच्छे) या expected_quantity (kg) भेजें"
+
+#: .\harvest\services\booking_service.py .\harvest\views\farmer_views.py
+msgid "crop is required"
+msgstr "फसल ज़रूरी है"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Crop master %(master_crop_id)s not registered by farmer"
+msgstr "मास्टर फसल %(master_crop_id)s किसान ने पंजीकृत नहीं की"
+
+#: .\harvest\services\booking_service.py .\harvest\views\admin_views.py
+#, python-format
+msgid "Invalid variety %(variety_id)s for selected crop"
+msgstr "चुनी गई फसल के लिए किस्म %(variety_id)s गलत है"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid ""
+"Register %(item_parent_display_name)s first, then book %(item_display_name)s"
+msgstr ""
+"पहले %(item_parent_display_name)s पंजीकृत करें, फिर %(item_display_name)s बुक करें"
+
+#: .\harvest\services\quick_entry_crops.py
+#, python-format
+msgid ""
+"%(crop_name)s is not on your SunValley crop list. Only SunValley list crops can be sold "
+"through SunValley. Add it to the SunValley crop list first. Nothing was saved."
+msgstr "%(crop_name)s आपकी SunValley फसल सूची में नहीं है। केवल SunValley सूची की फसलें ही SunValley के माध्यम से बेची जा सकती हैं। पहले इसे SunValley फसल सूची में जोड़ें। कुछ भी सहेजा नहीं गया।"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Crop %(sunvalley_crop_id)s is not on your SunValley list"
+msgstr "फसल %(sunvalley_crop_id)s आपकी SunValley सूची में नहीं है"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Register %(parent_display_name)s first, then book %(item_display_name)s"
+msgstr "पहले %(parent_display_name)s पंजीकृत करें, फिर %(item_display_name)s बुक करें"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Register %(item_local_name)s first, then book it"
+msgstr "पहले %(item_local_name)s पंजीकृत करें, फिर बुक करें"
+
+#: .\harvest\services\booking_service.py
+msgid "this crop"
+msgstr "यह फसल"
+
+#: .\harvest\services\booking_service.py .\harvest\views\admin_views.py
+msgid "each crop must be an object"
+msgstr "हर फसल एक object होनी चाहिए"
+
+#: .\harvest\services\booking_service.py
+msgid "Farmer is not assigned to any SunValley or Organization"
+msgstr "किसान किसी SunValley या संगठन से जुड़ा नहीं है"
+
+#: .\harvest\services\booking_service.py
+msgid "crops must be non-empty list"
+msgstr "crops खाली नहीं होनी चाहिए"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Crop %(hc_id)s is cancelled"
+msgstr "फसल %(hc_id)s रद्द है"
+
+#: .\harvest\services\booking_service.py .\harvest\views\verify_views.py
+#, python-format
+msgid "Crop %(hc_id)s already verified"
+msgstr "फसल %(hc_id)s पहले ही सत्यापित है"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Editing closed at %(describe_deadline)s"
+msgstr "बदलाव का समय %(describe_deadline)s पर बंद हो गया"
+
+#: .\harvest\services\booking_service.py .\harvest\views\admin_views.py
+msgid "crops list required"
+msgstr "crops सूची ज़रूरी है"
+
+#: .\harvest\services\booking_service.py
+msgid "Duplicate crop in request"
+msgstr "अनुरोध में एक ही फसल दोबारा है"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Invalid harvest_crop_id %(harvest_crop_id)s"
+msgstr "गलत harvest_crop_id %(harvest_crop_id)s"
+
+#: .\harvest\services\booking_service.py
+msgid "sunvalley_crop, crop or harvest_crop_id required"
+msgstr "sunvalley_crop, crop या harvest_crop_id ज़रूरी है"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Crop %(hc_id)s is already cancelled"
+msgstr "फसल %(hc_id)s पहले ही रद्द है"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Crop %(hc_id)s already verified, it cannot be cancelled"
+msgstr "फसल %(hc_id)s पहले ही सत्यापित है, रद्द नहीं हो सकती"
+
+#: .\harvest\services\booking_service.py
+msgid "Verified harvest cannot be cancelled"
+msgstr "सत्यापित कटाई रद्द नहीं हो सकती"
+
+#: .\harvest\services\booking_service.py
+msgid "Nothing to cancel"
+msgstr "रद्द करने को कुछ नहीं है"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Cancelling closed at %(describe_deadline)s"
+msgstr "रद्द करने का समय %(describe_deadline)s पर बंद हो गया"
+
+#: .\harvest\views\admin_views.py .\harvest\views\booking_views.py
+#: .\harvest\views\farmer_views.py .\harvest\views\verify_views.py
+msgid "Harvest not found"
+msgstr "कटाई नहीं मिली"
+
+#: .\harvest\views\admin_views.py
+msgid "Harvest crop not found"
+msgstr "कटाई फसल नहीं मिली"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid "Harvest crop %(harvest_crop_id)s not found"
+msgstr "कटाई फसल %(harvest_crop_id)s नहीं मिली"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid "Crop %(master_crop_id)s not registered by farmer"
+msgstr "फसल %(master_crop_id)s किसान ने पंजीकृत नहीं की"
+
+#: .\harvest\views\admin_views.py
+msgid "Crop already exists in harvest"
+msgstr "फसल पहले से कटाई में है"
+
+#: .\harvest\views\admin_views.py
+msgid "Harvest updated successfully"
+msgstr "कटाई सफलतापूर्वक अपडेट की गई"
+
+#: .\harvest\views\admin_views.py
+msgid "Harvest deleted successfully"
+msgstr "कटाई सफलतापूर्वक हटाई गई"
+
+#: .\harvest\views\admin_views.py
+msgid "farmer_id & harvest_date required"
+msgstr "farmer_id और harvest_date ज़रूरी हैं"
+
+#: .\harvest\views\admin_views.py
+msgid "Harvest saved successfully"
+msgstr "कटाई सफलतापूर्वक सहेजी गई"
+
+#: .\harvest\views\admin_views.py
+msgid "Unauthorized"
+msgstr "अनुमति नहीं है"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid ""
+"%(farmer_name)s is a farmer of %(profile_sunvalley_name)s, not of your SunValley. "
+"Nothing was saved."
+msgstr ""
+"%(farmer_name)s %(profile_sunvalley_name)s का किसान है, आपके SunValley का नहीं। कुछ भी "
+"सहेजा नहीं गया।"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid ""
+"%(harvest_farmer_name)s's harvest on %(harvest_harvest_date)s (harvest "
+"%(harvest_id)s) belongs to %(owner)s, not to your SunValley. Nothing was saved."
+msgstr ""
+"%(harvest_harvest_date)s को %(harvest_farmer_name)s की कटाई (कटाई "
+"%(harvest_id)s) %(owner)s की है, आपके SunValley की नहीं। कुछ भी सहेजा नहीं गया।"
+
+#: .\harvest\views\admin_views.py
+msgid "crop required"
+msgstr "फसल ज़रूरी है"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid "Crop %(master_crop_id)s not registered"
+msgstr "फसल %(master_crop_id)s पंजीकृत नहीं है"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid "Invalid variety %(variety_id)s for Banana"
+msgstr "केले के लिए किस्म %(variety_id)s गलत है"
+
+#: .\harvest\views\admin_views.py .\harvest\views\farmer_views.py
+msgid "Invalid date format. Use YYYY-MM-DD"
+msgstr "तारीख का प्रारूप गलत है। YYYY-MM-DD इस्तेमाल करें"
+
+#: .\harvest\views\admin_views.py
+msgid "harvest_crop_id required"
+msgstr "harvest_crop_id ज़रूरी है"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid ""
+"Crop %(hc_id)s is a booking that is not weighed yet. Use harvest/admin/"
+"verify/ for it."
+msgstr ""
+"फसल %(hc_id)s ऐसी बुकिंग है जिसका अभी वज़न नहीं हुआ। उसके लिए harvest/admin/verify/ "
+"इस्तेमाल करें।"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid "Invalid number for crop %(hc_id)s"
+msgstr "फसल %(hc_id)s के लिए गलत संख्या"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid "Crop %(hc_id)s is already (partly) sold, so it cannot be deleted"
+msgstr "फसल %(hc_id)s पहले ही (आंशिक रूप से) बिक चुकी है, इसलिए हटाई नहीं जा सकती"
+
+#: .\harvest\views\booking_views.py
+#, python-format
+msgid "%(field)s must be YYYY-MM-DD"
+msgstr "%(field)s YYYY-MM-DD प्रारूप में होना चाहिए"
+
+#: .\harvest\views\booking_views.py
+msgid "Booking cancelled"
+msgstr "बुकिंग रद्द की गई"
+
+#: .\harvest\views\booking_views.py
+#, python-format
+msgid "status must be one of %(sale_statuses)s"
+msgstr "status इनमें से एक होना चाहिए: %(sale_statuses)s"
+
+#: .\harvest\views\farmer_list_views.py .\harvest\views\forecast_views.py
+#: .\harvest\views\graph_views.py
+msgid "date query param required (YYYY-MM-DD)"
+msgstr "date query पैरामीटर ज़रूरी है (YYYY-MM-DD)"
+
+#: .\harvest\views\farmer_views.py
+msgid "filter must be 'upcoming' or 'future'"
+msgstr "filter 'upcoming' या 'future' होना चाहिए"
+
+#: .\harvest\views\farmer_views.py
+msgid "No harvest found for this date"
+msgstr "इस तारीख की कोई कटाई नहीं मिली"
+
+#: .\harvest\views\farmer_views.py
+msgid "harvest_date required"
+msgstr "harvest_date ज़रूरी है"
+
+#: .\harvest\views\farmer_views.py
+msgid "Crops added successfully"
+msgstr "फसलें सफलतापूर्वक जोड़ी गईं"
+
+#: .\harvest\views\farmer_views.py
+msgid "Crop updated successfully"
+msgstr "फसल सफलतापूर्वक अपडेट की गई"
+
+#: .\harvest\views\farmer_views.py
+msgid "Crops updated successfully"
+msgstr "फसलें सफलतापूर्वक अपडेट की गईं"
+
+#: .\harvest\views\farmer_views.py
+msgid "Last crop cancelled. Harvest also cancelled"
+msgstr "आखिरी फसल रद्द हुई। कटाई भी रद्द हो गई"
+
+#: .\harvest\views\farmer_views.py
+msgid "Crop cancelled successfully"
+msgstr "फसल सफलतापूर्वक रद्द की गई"
+
+#: .\harvest\views\farmer_views.py
+msgid "Harvest cancelled successfully"
+msgstr "कटाई सफलतापूर्वक रद्द की गई"
+
+#: .\harvest\views\forecast_views.py
+msgid "User is not a SunValley admin"
+msgstr "उपयोगकर्ता SunValley एडमिन नहीं है"
+
+#: .\harvest\views\forecast_views.py
+msgid "Invalid date"
+msgstr "गलत तारीख"
+
+#: .\harvest\views\forecast_views.py
+msgid "Please provide a valid calendar date in YYYY-MM-DD format"
+msgstr "YYYY-MM-DD प्रारूप में सही तारीख दें"
+
+#: .\harvest\views\verify_views.py
+msgid "crops required"
+msgstr "crops ज़रूरी हैं"
+
+#: .\harvest\views\verify_views.py
+#, python-format
+msgid "Crop %(harvest_crop_id)s not found"
+msgstr "फसल %(harvest_crop_id)s नहीं मिली"
+
+#: .\harvest\views\verify_views.py
+#, python-format
+msgid "actual_quantity required for crop %(hc_id)s"
+msgstr "फसल %(hc_id)s के लिए actual_quantity ज़रूरी है"
+
+#: .\harvest\views\verify_views.py
+#, python-format
+msgid "bunch_count required for crop %(hc_id)s"
+msgstr "फसल %(hc_id)s के लिए bunch_count ज़रूरी है"
+
+#: .\harvest\views\verify_views.py
+#, python-format
+msgid "cut_type required for crop %(hc_id)s"
+msgstr "फसल %(hc_id)s के लिए cut_type ज़रूरी है"
+
+#: .\harvest\views\verify_views.py
+#, python-format
+msgid ""
+"Crop %(id)s (%(name)s): send submitted_quantity (kg) when it came loose, or "
+"bunch_count, cut_type and actual_quantity when it came in bunches"
+msgstr ""
+"फसल %(id)s (%(name)s): खुली आई हो तो submitted_quantity (किलो) भेजें, गुच्छों में आई "
+"हो तो bunch_count, cut_type और actual_quantity भेजें"
+
+#: .\harvest\views\verify_views.py
+#, python-format
+msgid "submitted_quantity required for crop %(id)s"
+msgstr "फसल %(id)s के लिए submitted_quantity आवश्यक है"
+
+#: .\harvest\views\verify_views.py
+msgid "Crops verified successfully"
+msgstr "फसलें सफलतापूर्वक सत्यापित हुईं"
+
+#: .\inventory\services\sunvalley_crops.py
+#, python-format
+msgid "Crop %(raw)s is not on your SunValley crop list."
+msgstr "फसल %(raw)s आपकी SunValley फसल सूची में नहीं है।"
+
+#: .\inventory\views\stock_views.py
+#, python-format
+msgid "period must be one of: %(periods)s."
+msgstr "period इनमें से एक होना चाहिए: %(periods)s."
+
+#: .\inventory\views\stock_views.py
+msgid "Dates must be in YYYY-MM-DD format."
+msgstr "तारीखें YYYY-MM-DD प्रारूप में होनी चाहिए."
+
+#: .\inventory\views\stock_views.py
+msgid "date_from must be on or before date_to."
+msgstr "date_from, date_to से पहले या उसी दिन होना चाहिए."
+
+#: .\inventory\views\stock_views.py
+#, python-format
+msgid "Choose a shorter range: at most %(max)s periods."
+msgstr "छोटी अवधि चुनें: अधिकतम %(max)s अवधियाँ."
+
+#: .\inventory\views\trash_views.py
+msgid "Lot not found"
+msgstr "लॉट नहीं मिला"
+
+#: .\inventory\views\trash_views.py
+msgid "Lot moved to trash"
+msgstr "लॉट ट्रैश में भेजा गया"
+
+#: .\inventory\views\trash_views.py
+msgid "Lot restored"
+msgstr "लॉट वापस लाया गया"
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+#, python-format
+msgid "Hi %(name)s"
+msgstr "नमस्ते %(name)s"
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+msgid "Here’s your crop plan update for today"
+msgstr "आज के लिए आपकी फसल योजना की जानकारी"
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+#: .\notifications\management\commands\send_todo_notifications.py
+msgid "Today"
+msgstr "आज"
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+#: .\notifications\management\commands\send_todo_notifications.py
+msgid "Tomorrow"
+msgstr "कल"
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+msgid "Day After"
+msgstr "परसों"
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+#, python-format
+msgid "%(crop)s Needs Attention Today"
+msgstr "%(crop)s पर आज ध्यान दें"
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+#, python-format
+msgid "You have %(count)s crop plan update(s). Tap to view."
+msgstr "आपके लिए %(count)s फसल योजना अपडेट हैं। देखने के लिए टैप करें।"
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+msgid "View Crop Plan"
+msgstr "फसल योजना देखें"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+msgid "Today's Task"
+msgstr "आज का काम"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+msgid "Tomorrow's Task Reminder"
+msgstr "कल के काम की याद"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+#, python-format
+msgid "Farm: %(name)s"
+msgstr "खेत: %(name)s"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+#, python-format
+msgid "Zone: %(name)s"
+msgstr "ज़ोन: %(name)s"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+#, python-format
+msgid "Crop: %(name)s"
+msgstr "फसल: %(name)s"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+#, python-format
+msgid "Date: %(date)s"
+msgstr "तारीख: %(date)s"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+#, python-format
+msgid "Time: %(time)s"
+msgstr "समय: %(time)s"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+#, python-format
+msgid "Note: %(note)s"
+msgstr "नोट: %(note)s"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+msgid "View Task"
+msgstr "काम देखें"
+
+#: .\notifications\services\harvest_triggers.py
+msgid "New Harvest Submitted"
+msgstr "नई फसल कटाई जमा हुई"
+
+#: .\notifications\services\harvest_triggers.py
+#, python-format
+msgid "%(farmer)s submitted harvest for %(date)s."
+msgstr "%(farmer)s ने %(date)s की कटाई जमा की।"
+
+#: .\notifications\services\harvest_triggers.py
+#, python-format
+msgid "%(farmer)s submitted a harvest."
+msgstr "%(farmer)s ने एक कटाई जमा की।"
+
+#: .\notifications\services\harvest_triggers.py
+msgid "Review"
+msgstr "जाँचें"
+
+#: .\notifications\services\harvest_triggers.py
+msgid "Harvest Verified"
+msgstr "कटाई सत्यापित हुई"
+
+#: .\notifications\services\harvest_triggers.py
+#, python-format
+msgid "Your harvest for %(date)s has been verified."
+msgstr "%(date)s की आपकी कटाई सत्यापित हो गई है।"
+
+#: .\notifications\services\harvest_triggers.py
+msgid "Your harvest has been verified."
+msgstr "आपकी कटाई सत्यापित हो गई है।"
+
+#: .\notifications\services\harvest_triggers.py
+msgid "View"
+msgstr "देखें"
+
+#: .\notifications\services\harvest_triggers.py
+msgid "crop"
+msgstr "फसल"
+
+#: .\notifications\services\harvest_triggers.py
+msgid "Payment Received"
+msgstr "भुगतान मिला"
+
+#: .\notifications\services\harvest_triggers.py
+#, python-format
+msgid "₹%(amount)s credited for %(crop)s."
+msgstr "%(crop)s के लिए ₹%(amount)s जमा किए गए।"
+
+#: .\notifications\services\harvest_triggers.py
+#, python-format
+msgid "₹%(amount)s credited to your account."
+msgstr "आपके खाते में ₹%(amount)s जमा किए गए।"
+
+#: .\notifications\services\labels.py
+msgid "New harvest booking"
+msgstr "नई कटाई बुकिंग"
+
+#: .\notifications\services\labels.py
+msgid "New message from farmer"
+msgstr "किसान का नया संदेश"
+
+#: .\notifications\services\labels.py
+msgid "Harvest verified"
+msgstr "कटाई सत्यापित"
+
+#: .\notifications\services\labels.py
+msgid "Payment received"
+msgstr "भुगतान मिला"
+
+#: .\notifications\services\labels.py
+msgid "Reply from crop expert"
+msgstr "फसल विशेषज्ञ का जवाब"
+
+#: .\notifications\services\labels.py
+msgid "Crop plan"
+msgstr "फसल योजना"
+
+#: .\notifications\services\labels.py
+msgid "Task reminder"
+msgstr "काम की याद"
+
+#: .\notifications\services\labels.py
+msgid "Alert"
+msgstr "चेतावनी"
+
+#: .\notifications\services\sender_labels.py
+msgid "Admin"
+msgstr "एडमिन"
+
+#: .\notifications\services\sender_labels.py
+msgid "SunValley Admin"
+msgstr "SunValley एडमिन"
+
+#: .\notifications\services\sender_labels.py
+msgid "Organization Admin"
+msgstr "संगठन एडमिन"
+
+#: .\notifications\services\sender_labels.py
+msgid "Deputy Manager"
+msgstr "डिप्टी मैनेजर"
+
+#: .\notifications\services\sender_labels.py
+msgid "Bank Manager"
+msgstr "बैंक मैनेजर"
+
+#: .\notifications\views.py
+msgid "page and page_size must be numbers."
+msgstr "page और page_size संख्याएँ होनी चाहिए।"
+
+#: .\notifications\views.py
+msgid "User with given phone_number not found."
+msgstr "दिए गए phone_number वाला उपयोगकर्ता नहीं मिला।"
+
+#: .\notifications\views.py
+msgid "Authentication credentials were not provided."
+msgstr "लॉग इन जानकारी नहीं दी गई।"
+
+#: .\notifications\views.py
+msgid "Send the notification id: mark-read/<id>/ or {\"id\": <id>}."
+msgstr "सूचना का id भेजें: mark-read/<id>/ या {\"id\": <id>}।"
+
+#: .\notifications\views.py
+msgid "Notification not found."
+msgstr "सूचना नहीं मिली।"
+
+#: .\notifications\views.py
+msgid "Notification marked as read."
+msgstr "सूचना पढ़ी गई के रूप में दर्ज।"
+
+#: .\notifications\views.py
+#, python-format
+msgid "%(updated)s notifications marked as read."
+msgstr "%(updated)s सूचनाएँ पढ़ी गई के रूप में दर्ज।"
+
+#: .\notifications\views.py
+msgid "fcm_token is too long."
+msgstr "fcm_token बहुत लंबा है।"
+
+#: .\notifications\views.py
+msgid "Push token saved."
+msgstr "पुश टोकन सहेजा गया।"
+
+#: .\notifications\views.py
+msgid "Push token removed."
+msgstr "पुश टोकन हटा दिया गया।"
+
+#: .\notifications\views.py
+msgid "Nothing to remove."
+msgstr "हटाने के लिए कुछ नहीं है।"
+
+#: .\organizations\views\dashboard_views.py
+#: .\organizations\views\farmer_views.py
+#: .\organizations\views\profile_views.py
+msgid "Organization admin profile not found."
+msgstr "संगठन एडमिन प्रोफ़ाइल नहीं मिली।"
+
+#: .\organizations\views\farmer_views.py
+msgid "Farmer not found."
+msgstr "किसान नहीं मिला।"
+
+#: .\organizations\views\farmer_views.py
+msgid "Organization admin profile not found"
+msgstr "संगठन एडमिन प्रोफ़ाइल नहीं मिली"
+
+#: .\sunvalley_deputymanager\services\deputy_common.py
+#: .\sunvalley_deputymanager\views\dashboard_views.py
+msgid "None of the requested sunvalley_ids are assigned to this deputy manager"
+msgstr "माँगे गए sunvalley_ids में से कोई भी इस डिप्टी मैनेजर को नहीं सौंपा गया"
+
+#: .\sunvalley_deputymanager\views\crop_views.py
+#: .\sunvalley_deputymanager\views\farmer_views.py
+#: .\sunvalley_deputymanager\views\harvest_views.py
+#: .\sunvalley_secretary\services\role_service.py
+#, python-format
+msgid "Invalid SunValley id: %(value)s"
+msgstr "गलत SunValley id: %(value)s"
+
+#: .\sunvalley_deputymanager\views\dashboard_views.py
+msgid "Deputy manager profile not found"
+msgstr "डिप्टी मैनेजर प्रोफ़ाइल नहीं मिली"
+
+#: .\sunvalley_deputymanager\views\dashboard_views.py
+msgid "No SunValley assigned to this deputy manager"
+msgstr "इस डिप्टी मैनेजर को कोई SunValley नहीं सौंपा गया"
+
+#: .\sunvalley_deputymanager\views\dashboard_views.py
+#, python-format
+msgid "Invalid group_by. Allowed: %(group_by_choices)s"
+msgstr "गलत group_by। मान्य: %(group_by_choices)s"
+
+#: .\sunvalley_deputymanager\views\dashboard_views.py
+#, python-format
+msgid "Invalid period. Allowed: %(period_choices)s"
+msgstr "गलत अवधि। मान्य: %(period_choices)s"
+
+#: .\sunvalley_deputymanager\views\group_views.py
+msgid "SunValley not assigned to this Deputy Manager"
+msgstr "यह SunValley इस डिप्टी मैनेजर को नहीं सौंपा गया"
+
+#: .\sunvalley_deputymanager\views\harvest_views.py
+msgid "Harvest not found."
+msgstr "कटाई नहीं मिली।"
+
+#: .\sunvalley_deputymanager\views\harvest_views.py
+msgid "Invalid date. Use YYYY-MM-DD"
+msgstr "गलत तारीख। YYYY-MM-DD इस्तेमाल करें"
+
+#: .\sunvalley_deputymanager\views\trader_views.py
+msgid "Trader not found"
+msgstr "व्यापारी नहीं मिला"
+
+#: .\sunvalley_deputymanager\views\trader_views.py
+msgid "sunvalley_id is not assigned to this deputy manager"
+msgstr "यह sunvalley_id इस डिप्टी मैनेजर को नहीं सौंपा गया"
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+msgid "Choose a crop from the master list."
+msgstr "मास्टर सूची से एक फसल चुनें।"
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+msgid ""
+"Farmers already registered this crop, so only the local name and active flag "
+"can change."
+msgstr ""
+"किसान यह फसल पहले ही पंजीकृत कर चुके हैं, इसलिए केवल स्थानीय नाम और सक्रिय स्थिति बदली "
+"जा सकती है।"
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+msgid "Choose a crop from your own SunValley list."
+msgstr "अपनी SunValley सूची से एक फसल चुनें।"
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+msgid "A crop cannot be a type of itself."
+msgstr "कोई फसल खुद का प्रकार नहीं हो सकती।"
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+#, python-format
+msgid ""
+"%(parent_display_name)s is itself a type of %(parent_parent_display_name)s. "
+"Choose the main crop."
+msgstr ""
+"%(parent_display_name)s खुद %(parent_parent_display_name)s का एक प्रकार है। मुख्य "
+"फसल चुनें।"
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+#, python-format
+msgid ""
+"%(parent_display_name)s is %(parent_crop_master_name)s, this crop is "
+"%(master_name)s."
+msgstr ""
+"%(parent_display_name)s %(parent_crop_master_name)s है, यह फसल "
+"%(master_name)s है।"
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+msgid ""
+"A type needs its own variety (e.g. 'Nendran idiv'), so its stock stays "
+"separate."
+msgstr ""
+"किसी प्रकार की अपनी किस्म होनी चाहिए (जैसे 'Nendran idiv'), ताकि उसका स्टॉक अलग "
+"रहे।"
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+#, python-format
+msgid "%(instance_display_name)s has its own types, so it cannot be a type."
+msgstr "%(instance_display_name)s के अपने प्रकार हैं, इसलिए यह प्रकार नहीं हो सकता।"
+
+#: .\sunvalley_secretary\serializers\farmer_serializers.py
+msgid "This phone number is already registered."
+msgstr "यह फ़ोन नंबर पहले से पंजीकृत है।"
+
+#: .\sunvalley_secretary\serializers\farmer_serializers.py
+msgid ""
+"This number has an unfinished sign-up in the farmer app. Ask the farmer to "
+"finish it, or remove the pending sign-up in admin."
+msgstr ""
+"इस नंबर का किसान ऐप में अधूरा साइन-अप है। किसान से उसे पूरा करने को कहें, या एडमिन में वह "
+"साइन-अप हटाएँ।"
+
+#: .\sunvalley_secretary\serializers\farmer_serializers.py
+msgid "This farmer code is already used in your SunValley."
+msgstr "यह किसान कोड आपके SunValley में पहले से इस्तेमाल हो चुका है।"
+
+#: .\sunvalley_secretary\serializers\farmer_serializers.py
+msgid "Must be different from the main number."
+msgstr "मुख्य नंबर से अलग होना चाहिए।"
+
+#: .\sunvalley_secretary\serializers\sunvalley_serializers.py
+msgid "Group code already exists for this SunValley"
+msgstr "इस SunValley के लिए यह समूह कोड पहले से मौजूद है"
+
+#: .\sunvalley_secretary\services\group_service.py
+#: .\sunvalley_secretary\services\role_service.py
+msgid "SunValley not found"
+msgstr "SunValley नहीं मिला"
+
+#: .\sunvalley_secretary\services\group_service.py
+msgid "Group not found"
+msgstr "समूह नहीं मिला"
+
+#: .\sunvalley_secretary\services\role_service.py
+msgid "User not found"
+msgstr "उपयोगकर्ता नहीं मिला"
+
+#: .\sunvalley_secretary\services\role_service.py
+#, python-format
+msgid "SunValley not found: %(missing)s"
+msgstr "SunValley नहीं मिला: %(missing)s"
+
+#: .\sunvalley_secretary\services\role_service.py
+msgid "bank_name is required"
+msgstr "bank_name ज़रूरी है"
+
+#: .\sunvalley_secretary\services\secretary_farmer_service.py
+msgid ""
+"That phone number was just used by another registration. "
+"Please check and retry."
+msgstr ""
+"वह फ़ोन नंबर अभी किसी दूसरे पंजीकरण में इस्तेमाल हुआ। जाँचकर फिर कोशिश करें।"
+
+#: .\sunvalley_secretary\services\secretary_farmer_service.py
+msgid "That phone number is already in use."
+msgstr "वह फ़ोन नंबर पहले से इस्तेमाल में है।"
+
+#: .\sunvalley_secretary\services\sunvalley_crop_service.py
+msgid "This crop is already in your SunValley list."
+msgstr "यह फसल पहले से आपकी SunValley सूची में है।"
+
+#: .\sunvalley_secretary\views\role_views.py
+msgid "user_id and sunvalley_id required"
+msgstr "user_id और sunvalley_id ज़रूरी हैं"
+
+#: .\sunvalley_secretary\views\role_views.py
+msgid "SunValley admin assigned successfully"
+msgstr "SunValley एडमिन सफलतापूर्वक नियुक्त किया गया"
+
+#: .\sunvalley_secretary\views\role_views.py
+msgid "You are not allowed to view deputy managers"
+msgstr "आपको डिप्टी मैनेजर देखने की अनुमति नहीं है"
+
+#: .\sunvalley_secretary\views\role_views.py
+msgid "Deputy Manager not found"
+msgstr "डिप्टी मैनेजर नहीं मिला"
+
+#: .\sunvalley_secretary\views\role_views.py
+msgid "user_id is required"
+msgstr "user_id ज़रूरी है"
+
+#: .\sunvalley_secretary\views\role_views.py
+msgid "Deputy Manager Assigned"
+msgstr "डिप्टी मैनेजर नियुक्त किया गया"
+
+#: .\sunvalley_secretary\views\role_views.py
+msgid "Bank Manager Assigned"
+msgstr "बैंक मैनेजर नियुक्त किया गया"
+
+#: .\sunvalley_secretary\views\secretary_views.py
+msgid ""
+"Farmers have this crop, so it was hidden from new registrations instead of "
+"deleted."
+msgstr "किसानों के पास यह फसल है, इसलिए इसे हटाने के बजाय नए पंजीकरण से छिपा दिया गया।"
+
+#: .\sunvalley_secretary\views\secretary_views.py
+msgid ""
+"Login reset. The farmer must log in with OTP and choose a login method again."
+msgstr ""
+"लॉग इन रीसेट हुआ। किसान को OTP से लॉग इन करके लॉग इन तरीका फिर से चुनना होगा।"
+
+#: .\sunvalley_secretary\views\secretary_views.py
+msgid "booking_cutoff_time must be HH:MM (24 hour), e.g. 06:00"
+msgstr "booking_cutoff_time HH:MM (24 घंटे) प्रारूप में होना चाहिए, जैसे 06:00"
+
+#: .\sunvalley_secretary\views\sunvalley_views.py
+msgid "User not linked to any SunValley"
+msgstr "उपयोगकर्ता किसी SunValley से जुड़ा नहीं है"
+
+#: .\sunvalley_secretary\views\sunvalley_views.py
+msgid "Group deleted successfully"
+msgstr "समूह सफलतापूर्वक हटाया गया"

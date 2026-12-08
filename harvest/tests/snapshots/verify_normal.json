@@ -1,0 +1,21 @@
+{
+  "status": 200,
+  "body": {
+    "message": "Crops verified successfully",
+    "harvest_id": "<id>",
+    "status": "submitted",
+    "crops": [
+      {
+        "harvest_crop_id": "<id>",
+        "crop_name": "Tomato",
+        "type": "normal",
+        "grade": "B",
+        "actual_quantity": 28.5,
+        "cut_loss": 0,
+        "calculated_kg": 28.5,
+        "counted_by": "weight",
+        "local_name": null
+      }
+    ]
+  }
+}

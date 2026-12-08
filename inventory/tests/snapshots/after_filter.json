@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "body": {
+    "total": 125.0,
+    "sold": 80.0,
+    "available": 45.0
+  }
+}

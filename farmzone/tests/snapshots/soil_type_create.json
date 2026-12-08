@@ -1,0 +1,14 @@
+{
+  "status": 201,
+  "body": {
+    "id": "<id>",
+    "name": "Alluvial",
+    "description": null,
+    "texture": null,
+    "ph_min": null,
+    "ph_max": null,
+    "organic_matter_percentage": null,
+    "drainage_rate": null,
+    "water_holding_capacity": null
+  }
+}

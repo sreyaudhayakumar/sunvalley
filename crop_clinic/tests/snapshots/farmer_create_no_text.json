@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "body": {
+    "non_field_errors": [
+      "Text description (title or description) is required for AI analysis."
+    ]
+  }
+}

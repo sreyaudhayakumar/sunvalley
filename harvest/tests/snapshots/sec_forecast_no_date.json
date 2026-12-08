@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "date query param required (YYYY-MM-DD)"
+  }
+}

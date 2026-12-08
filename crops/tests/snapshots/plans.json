@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "id": "<id>",
+      "user": "<id>",
+      "crop_details": {
+        "id": "<id>",
+        "crop_id": "CRCAT-<code>",
+        "crop_name": "Banana",
+        "master_crop": {
+          "id": "<id>",
+          "name": "Banana"
+        },
+        "variety": null,
+        "image": null,
+        "color": "#382AFF",
+        "created_by": "<id>",
+        "created": "<datetime>",
+        "updated": "<datetime>",
+        "sunvalley_crop": null
+      },
+      "zone": "<uuid>",
+      "subzone": null,
+      "crop_plan": null,
+      "default_plan": null,
+      "start_date": "2025-12-31"
+    }
+  ]
+}

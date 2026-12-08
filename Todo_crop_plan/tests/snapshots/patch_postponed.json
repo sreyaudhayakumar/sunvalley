@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<id>",
+    "status": "postponed",
+    "is_closed": false,
+    "message": "Task marked as postponed"
+  }
+}

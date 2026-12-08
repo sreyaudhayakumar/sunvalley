@@ -1,0 +1,16 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<uuid>",
+    "title": "Leaf spot alert",
+    "message": "Check your banana leaves.",
+    "crop_name": "Banana",
+    "severity": "high",
+    "sent_by_name": "Clinic Admin",
+    "total_recipients": 0,
+    "created_at": "<datetime>",
+    "ai_issue_category": "disease",
+    "ai_key_symptoms": [],
+    "recipients_detail": []
+  }
+}

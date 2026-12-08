@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "This phone number is already registered with a different user type (farmer)."
+  }
+}

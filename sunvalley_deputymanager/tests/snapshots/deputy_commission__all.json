@@ -1,0 +1,577 @@
+{
+  "status": 200,
+  "body": {
+    "filters": {
+      "date": null,
+      "month": null,
+      "year": null,
+      "period": null,
+      "start_date": null,
+      "end_date": null,
+      "crop_id": null,
+      "farmer_id": null,
+      "trader_id": null,
+      "variety_id": null,
+      "grade": null,
+      "settlement_id": null,
+      "commission_percentage": null,
+      "min_commission_percentage": null,
+      "max_commission_percentage": null,
+      "min_commission_amount": null,
+      "max_commission_amount": null,
+      "sunvalley_ids": [
+        "<id>"
+      ],
+      "views": [
+        "daily",
+        "monthly",
+        "yearly"
+      ],
+      "top": 50,
+      "compare_years": [
+        2025,
+        2026
+      ]
+    },
+    "summary": {
+      "quantity_sold": 150.0,
+      "gross_sales": 7500.0,
+      "commission_earned": 375.0,
+      "net_to_farmers": 7125.0,
+      "effective_rate": 5.0,
+      "settlements": 1,
+      "farmers": 2,
+      "traders": 1
+    },
+    "timeline": {
+      "daily": [
+        {
+          "period": "20-Jan-2026",
+          "period_start": "<today>",
+          "period_end": "<today>",
+          "quantity_sold": 150.0,
+          "gross_sales": 7500.0,
+          "commission_earned": 375.0,
+          "net_to_farmers": 7125.0,
+          "effective_rate": 5.0,
+          "settlements": 1,
+          "farmers": 2,
+          "traders": 1
+        }
+      ],
+      "monthly": [
+        {
+          "period": "Jan-2026",
+          "period_start": "2026-01-01",
+          "period_end": "2026-01-31",
+          "quantity_sold": 150.0,
+          "gross_sales": 7500.0,
+          "commission_earned": 375.0,
+          "net_to_farmers": 7125.0,
+          "effective_rate": 5.0,
+          "settlements": 1,
+          "farmers": 2,
+          "traders": 1
+        }
+      ],
+      "yearly": [
+        {
+          "period": "2026",
+          "period_start": "2026-01-01",
+          "period_end": "2026-12-31",
+          "quantity_sold": 150.0,
+          "gross_sales": 7500.0,
+          "commission_earned": 375.0,
+          "net_to_farmers": 7125.0,
+          "effective_rate": 5.0,
+          "settlements": 1,
+          "farmers": 2,
+          "traders": 1
+        }
+      ]
+    },
+    "breakdown": {
+      "by_sunvalley": [
+        {
+          "sunvalley": {
+            "id": "<id>",
+            "name": "Snapshot SunValley"
+          },
+          "quantity_sold": 150.0,
+          "gross_sales": 7500.0,
+          "commission_earned": 375.0,
+          "net_to_farmers": 7125.0,
+          "effective_rate": 5.0,
+          "settlements": 1,
+          "farmers": 2,
+          "traders": 1,
+          "share_pct": 100.0
+        }
+      ],
+      "by_crop": [
+        {
+          "crop": {
+            "id": "<id>",
+            "name": "Banana"
+          },
+          "quantity_sold": 150.0,
+          "gross_sales": 7500.0,
+          "commission_earned": 375.0,
+          "net_to_farmers": 7125.0,
+          "effective_rate": 5.0,
+          "settlements": 1,
+          "farmers": 2,
+          "traders": 1,
+          "share_pct": 100.0
+        }
+      ],
+      "by_variety": [
+        {
+          "variety": null,
+          "quantity_sold": 150.0,
+          "gross_sales": 7500.0,
+          "commission_earned": 375.0,
+          "net_to_farmers": 7125.0,
+          "effective_rate": 5.0,
+          "settlements": 1,
+          "farmers": 2,
+          "traders": 1,
+          "share_pct": 100.0
+        }
+      ],
+      "by_grade": [
+        {
+          "grade": "A",
+          "quantity_sold": 150.0,
+          "gross_sales": 7500.0,
+          "commission_earned": 375.0,
+          "net_to_farmers": 7125.0,
+          "effective_rate": 5.0,
+          "settlements": 1,
+          "farmers": 2,
+          "traders": 1,
+          "share_pct": 100.0
+        }
+      ],
+      "by_trader": [
+        {
+          "trader": {
+            "id": "<id>",
+            "name": "Trader One"
+          },
+          "quantity_sold": 150.0,
+          "gross_sales": 7500.0,
+          "commission_earned": 375.0,
+          "net_to_farmers": 7125.0,
+          "effective_rate": 5.0,
+          "settlements": 1,
+          "farmers": 2,
+          "traders": 1,
+          "share_pct": 100.0
+        }
+      ],
+      "by_farmer": [
+        {
+          "farmer": {
+            "id": "<id>",
+            "name": "Farmer One"
+          },
+          "quantity_sold": 110.0,
+          "gross_sales": 5500.0,
+          "commission_earned": 275.0,
+          "net_to_farmers": 5225.0,
+          "effective_rate": 5.0,
+          "settlements": 1,
+          "farmers": 1,
+          "traders": 1,
+          "share_pct": 73.33
+        },
+        {
+          "farmer": {
+            "id": "<id>",
+            "name": "Farmer Two"
+          },
+          "quantity_sold": 40.0,
+          "gross_sales": 2000.0,
+          "commission_earned": 100.0,
+          "net_to_farmers": 1900.0,
+          "effective_rate": 5.0,
+          "settlements": 1,
+          "farmers": 1,
+          "traders": 1,
+          "share_pct": 26.67
+        }
+      ],
+      "by_commission_rate": [
+        {
+          "commission_percentage": 5.0,
+          "quantity_sold": 150.0,
+          "gross_sales": 7500.0,
+          "commission_earned": 375.0,
+          "net_to_farmers": 7125.0,
+          "effective_rate": 5.0,
+          "settlements": 1,
+          "farmers": 2,
+          "traders": 1,
+          "share_pct": 100.0
+        }
+      ]
+    },
+    "comparison": null,
+    "year_over_year": {
+      "years": [
+        2025,
+        2026
+      ],
+      "yearly_totals": [
+        {
+          "year": 2025,
+          "commission_earned": 0.0,
+          "gross_sales": 0.0,
+          "quantity_sold": 0.0,
+          "effective_rate": 0.0
+        },
+        {
+          "year": 2026,
+          "commission_earned": 375.0,
+          "gross_sales": 7500.0,
+          "quantity_sold": 150.0,
+          "effective_rate": 5.0,
+          "change_vs_previous_year": {
+            "current": 375.0,
+            "previous": 0.0,
+            "change": 375.0,
+            "change_pct": null,
+            "trend": "up"
+          }
+        }
+      ],
+      "months": [
+        {
+          "month": 1,
+          "label": "Jan",
+          "years": [
+            {
+              "year": 2025,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            },
+            {
+              "year": 2026,
+              "commission_earned": 375.0,
+              "gross_sales": 7500.0,
+              "quantity_sold": 150.0,
+              "effective_rate": 5.0
+            }
+          ],
+          "change_vs_previous_year": {
+            "current": 375.0,
+            "previous": 0.0,
+            "change": 375.0,
+            "change_pct": null,
+            "trend": "up"
+          }
+        },
+        {
+          "month": 2,
+          "label": "Feb",
+          "years": [
+            {
+              "year": 2025,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            },
+            {
+              "year": 2026,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            }
+          ],
+          "change_vs_previous_year": {
+            "current": 0.0,
+            "previous": 0.0,
+            "change": 0.0,
+            "change_pct": null,
+            "trend": "flat"
+          }
+        },
+        {
+          "month": 3,
+          "label": "Mar",
+          "years": [
+            {
+              "year": 2025,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            },
+            {
+              "year": 2026,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            }
+          ],
+          "change_vs_previous_year": {
+            "current": 0.0,
+            "previous": 0.0,
+            "change": 0.0,
+            "change_pct": null,
+            "trend": "flat"
+          }
+        },
+        {
+          "month": 4,
+          "label": "Apr",
+          "years": [
+            {
+              "year": 2025,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            },
+            {
+              "year": 2026,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            }
+          ],
+          "change_vs_previous_year": {
+            "current": 0.0,
+            "previous": 0.0,
+            "change": 0.0,
+            "change_pct": null,
+            "trend": "flat"
+          }
+        },
+        {
+          "month": 5,
+          "label": "May",
+          "years": [
+            {
+              "year": 2025,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            },
+            {
+              "year": 2026,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            }
+          ],
+          "change_vs_previous_year": {
+            "current": 0.0,
+            "previous": 0.0,
+            "change": 0.0,
+            "change_pct": null,
+            "trend": "flat"
+          }
+        },
+        {
+          "month": 6,
+          "label": "Jun",
+          "years": [
+            {
+              "year": 2025,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            },
+            {
+              "year": 2026,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            }
+          ],
+          "change_vs_previous_year": {
+            "current": 0.0,
+            "previous": 0.0,
+            "change": 0.0,
+            "change_pct": null,
+            "trend": "flat"
+          }
+        },
+        {
+          "month": 7,
+          "label": "Jul",
+          "years": [
+            {
+              "year": 2025,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            },
+            {
+              "year": 2026,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            }
+          ],
+          "change_vs_previous_year": {
+            "current": 0.0,
+            "previous": 0.0,
+            "change": 0.0,
+            "change_pct": null,
+            "trend": "flat"
+          }
+        },
+        {
+          "month": 8,
+          "label": "Aug",
+          "years": [
+            {
+              "year": 2025,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            },
+            {
+              "year": 2026,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            }
+          ],
+          "change_vs_previous_year": {
+            "current": 0.0,
+            "previous": 0.0,
+            "change": 0.0,
+            "change_pct": null,
+            "trend": "flat"
+          }
+        },
+        {
+          "month": 9,
+          "label": "Sep",
+          "years": [
+            {
+              "year": 2025,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            },
+            {
+              "year": 2026,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            }
+          ],
+          "change_vs_previous_year": {
+            "current": 0.0,
+            "previous": 0.0,
+            "change": 0.0,
+            "change_pct": null,
+            "trend": "flat"
+          }
+        },
+        {
+          "month": 10,
+          "label": "Oct",
+          "years": [
+            {
+              "year": 2025,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            },
+            {
+              "year": 2026,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            }
+          ],
+          "change_vs_previous_year": {
+            "current": 0.0,
+            "previous": 0.0,
+            "change": 0.0,
+            "change_pct": null,
+            "trend": "flat"
+          }
+        },
+        {
+          "month": 11,
+          "label": "Nov",
+          "years": [
+            {
+              "year": 2025,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            },
+            {
+              "year": 2026,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            }
+          ],
+          "change_vs_previous_year": {
+            "current": 0.0,
+            "previous": 0.0,
+            "change": 0.0,
+            "change_pct": null,
+            "trend": "flat"
+          }
+        },
+        {
+          "month": 12,
+          "label": "Dec",
+          "years": [
+            {
+              "year": 2025,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            },
+            {
+              "year": 2026,
+              "commission_earned": 0.0,
+              "gross_sales": 0.0,
+              "quantity_sold": 0.0,
+              "effective_rate": 0.0
+            }
+          ],
+          "change_vs_previous_year": {
+            "current": 0.0,
+            "previous": 0.0,
+            "change": 0.0,
+            "change_pct": null,
+            "trend": "flat"
+          }
+        }
+      ]
+    }
+  }
+}

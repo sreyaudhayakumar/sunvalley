@@ -1,0 +1,27 @@
+{
+  "status": 200,
+  "body": {
+    "count": 1,
+    "results": [
+      {
+        "farmer_id": "<id>",
+        "farmer_name": "Ravi",
+        "phone": "+919833000001",
+        "harvest_date": "2026-11-09",
+        "status": "submitted",
+        "crops": [
+          {
+            "crop_id": "<id>",
+            "crop_name": "Banana",
+            "submitted_quantity": null
+          },
+          {
+            "crop_id": "<id>",
+            "crop_name": "Tomato",
+            "submitted_quantity": null
+          }
+        ]
+      }
+    ]
+  }
+}

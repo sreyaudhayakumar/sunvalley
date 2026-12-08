@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "body": {
+    "non_field_errors": [
+      "Phone number does not exist."
+    ]
+  }
+}

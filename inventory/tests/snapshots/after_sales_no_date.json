@@ -1,0 +1,67 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "date": "2026-01-15",
+      "lot": {
+        "id": "<id>",
+        "total": 60.0,
+        "remaining": 0.0,
+        "is_closed": true
+      },
+      "farmer": {
+        "id": "<id>",
+        "name": "Farmer One"
+      },
+      "crop": {
+        "id": "<id>",
+        "name": "Banana"
+      },
+      "grade": "A",
+      "local_name": null,
+      "sunvalley_crop": null,
+      "variety": {
+        "id": null,
+        "name": null
+      },
+      "trader": {
+        "id": "<id>",
+        "name": "Trader One"
+      },
+      "quantity": 60.0,
+      "price_per_kg": 50.0,
+      "total_amount": 3000.0
+    },
+    {
+      "date": "2026-01-15",
+      "lot": {
+        "id": "<id>",
+        "total": 40.0,
+        "remaining": 20.0,
+        "is_closed": false
+      },
+      "farmer": {
+        "id": "<id>",
+        "name": "Farmer Two"
+      },
+      "crop": {
+        "id": "<id>",
+        "name": "Banana"
+      },
+      "grade": "A",
+      "local_name": null,
+      "sunvalley_crop": null,
+      "variety": {
+        "id": null,
+        "name": null
+      },
+      "trader": {
+        "id": "<id>",
+        "name": "Trader One"
+      },
+      "quantity": 20.0,
+      "price_per_kg": 50.0,
+      "total_amount": 1000.0
+    }
+  ]
+}

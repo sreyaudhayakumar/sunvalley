@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "id": "<id>",
+      "title": "Harvest Verified",
+      "message": [
+        "Your harvest for 2026-11-08 has been verified."
+      ],
+      "date": "2026-11-08",
+      "is_read": false,
+      "created_at": "<datetime>",
+      "notification_type": "harvest_verified",
+      "reference_id": "<id>",
+      "payload_type": "announce",
+      "route": "/harvest",
+      "priority": "high",
+      "sender_name": "SunValley Admin",
+      "actions": [
+        {
+          "id": "view_harvest",
+          "title": "View"
+        }
+      ],
+      "push_summary": "Your harvest has been verified.",
+      "notification_id": "<id>",
+      "type": "announce",
+      "description": "Your harvest has been verified.",
+      "query_id": "",
+      "request_id": "<id>",
+      "project": "simplifyagri-farm",
+      "display_title": "Harvest Verified",
+      "type_label": "Harvest verified"
+    }
+  ]
+}

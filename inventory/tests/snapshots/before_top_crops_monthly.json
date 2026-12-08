@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "body": {
+    "filters": {
+      "date": null,
+      "period": "monthly"
+    },
+    "top_crop": null,
+    "all_crops": []
+  }
+}

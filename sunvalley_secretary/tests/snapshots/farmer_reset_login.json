@@ -1,0 +1,6 @@
+{
+  "status": 200,
+  "body": {
+    "message": "Login reset. The farmer must log in with OTP and choose a login method again."
+  }
+}

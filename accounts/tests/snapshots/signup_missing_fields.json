@@ -1,0 +1,20 @@
+{
+  "status": 400,
+  "body": {
+    "name": [
+      "This field is required."
+    ],
+    "phone_number": [
+      "This field is required."
+    ],
+    "user_type": [
+      "This field is required."
+    ],
+    "mpin": [
+      "This field is required."
+    ],
+    "confirm_mpin": [
+      "This field is required."
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "status": 200,
+  "body": {
+    "filters": {
+      "start_date": "<today>",
+      "end_date": "<today>",
+      "crop_id": null,
+      "farmer_id": null,
+      "trader_id": null,
+      "commission_percentage": null,
+      "min_commission_percentage": null,
+      "max_commission_percentage": null,
+      "min_commission_amount": null,
+      "max_commission_amount": null,
+      "sunvalley_ids": [
+        "<id>"
+      ],
+      "ordering": "-settlement_date"
+    },
+    "totals": {
+      "settlements": 1,
+      "gross_sales": 7500.0,
+      "commission_earned": 375.0,
+      "net_to_farmers": 7125.0,
+      "effective_rate": 5.0
+    },
+    "results": [
+      {
+        "settlement_id": "<id>",
+        "settlement_date": "<today>",
+        "mode": "auto",
+        "sunvalley": {
+          "id": "<id>",
+          "name": "Snapshot SunValley"
+        },
+        "crop": {
+          "id": "<id>",
+          "name": "Banana"
+        },
+        "total_sold": 150.0,
+        "avg_price_per_kg": 50.0,
+        "gross_sales": 7500.0,
+        "commission_percentage": 5.0,
+        "commission_earned": 375.0,
+        "net_to_farmers": 7125.0,
+        "trader_billed": 7500.0,
+        "farmer_count": 2
+      }
+    ],
+    "pagination": {
+      "count": 1,
+      "page": 1,
+      "page_size": 20,
+      "total_pages": 1,
+      "has_next": false,
+      "has_previous": false
+    }
+  }
+}

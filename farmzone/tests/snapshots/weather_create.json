@@ -1,0 +1,23 @@
+{
+  "status": 201,
+  "body": {
+    "id": "<id>",
+    "date": "<today>",
+    "temperature_min": null,
+    "temperature_max": null,
+    "temperature_avg": null,
+    "humidity": null,
+    "precipitation": null,
+    "wind_speed": null,
+    "wind_direction": null,
+    "cloud_cover": null,
+    "solar_radiation": null,
+    "evapotranspiration": null,
+    "weather_main": null,
+    "weather_description": null,
+    "data_source": null,
+    "created_at": "<datetime>",
+    "updated_at": "<datetime>",
+    "farm": "<uuid>"
+  }
+}

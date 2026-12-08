@@ -1,0 +1,36 @@
+# --- Secrets (never commit) ---
+.env
+.env.*
+!.env.example
+firebase/*.json
+*.pem
+*.key
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Virtual environment ---
+env/
+venv/
+.venv/
+
+# --- Django ---
+debug.log
+*.log
+db.sqlite3
+media/
+staticfiles/
+# locale/*.mo stays tracked: the server needs the compiled translations
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.claude/
+*.swp
+.DS_Store
+Thumbs.db

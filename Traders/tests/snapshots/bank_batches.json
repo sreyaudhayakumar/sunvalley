@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "count": 1,
+    "results": [
+      {
+        "batch_id": "<id>",
+        "batch_name": "BATCH-<stamp>",
+        "status": "sent",
+        "created_at": "<datetime>",
+        "total_amount": 950.0,
+        "farmers_count": 1,
+        "farmers": [
+          {
+            "item_id": "<id>",
+            "farmer_settlement_id": "<id>",
+            "farmer_id": "<id>",
+            "farmer_name": "Farmer Two",
+            "phone": "+919811000003",
+            "crop_name": "Banana",
+            "bank_name": null,
+            "account_number": null,
+            "ifsc": null,
+            "amount": 950.0
+          }
+        ]
+      }
+    ]
+  }
+}

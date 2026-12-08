@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "body": {
+    "unread_count": 3,
+    "by_type": {
+      "crop_plan": 1,
+      "farmer_payment": 1,
+      "harvest_verified": 1
+    }
+  }
+}

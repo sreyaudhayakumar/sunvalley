@@ -1,0 +1,11 @@
+{
+  "status": 400,
+  "body": {
+    "name": [
+      "This field is required."
+    ],
+    "phone_number": [
+      "This field is required."
+    ]
+  }
+}

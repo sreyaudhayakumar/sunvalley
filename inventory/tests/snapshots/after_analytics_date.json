@@ -1,0 +1,23 @@
+{
+  "status": 200,
+  "body": {
+    "filters": {
+      "date": "2026-01-15",
+      "period": null,
+      "crop_id": null,
+      "variety_id": null,
+      "grade": null
+    },
+    "summary": {
+      "total_traders": 1,
+      "total_yield": 125.0,
+      "total_sold": 80.0,
+      "sold_percentage": 64.0,
+      "stock_balance": 45.0,
+      "total_revenue": 4000.0,
+      "total_commission": 200.0,
+      "total_settled": 0.0,
+      "total_pending": 3800.0
+    }
+  }
+}

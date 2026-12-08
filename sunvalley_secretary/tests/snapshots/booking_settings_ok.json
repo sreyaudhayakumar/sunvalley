@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "body": {
+    "sunvalley_id": "<id>",
+    "booking_cutoff_time": "07:30"
+  }
+}

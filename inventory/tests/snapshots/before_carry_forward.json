@@ -1,0 +1,78 @@
+{
+  "status": 200,
+  "body": {
+    "filter_date": "<today>",
+    "count": 3,
+    "results": [
+      {
+        "lot_id": "<id>",
+        "farmer": {
+          "id": "<id>",
+          "name": "Farmer One"
+        },
+        "crop": {
+          "id": "<id>",
+          "name": "Banana"
+        },
+        "variety": {
+          "id": null,
+          "name": null
+        },
+        "grade": "A",
+        "local_name": null,
+        "sunvalley_crop": null,
+        "total_quantity": 60.0,
+        "remaining_quantity": 60.0,
+        "arrival_date": "2026-01-15",
+        "arrival_time": "<time>",
+        "carry_forward_days": 5
+      },
+      {
+        "lot_id": "<id>",
+        "farmer": {
+          "id": "<id>",
+          "name": "Farmer Two"
+        },
+        "crop": {
+          "id": "<id>",
+          "name": "Banana"
+        },
+        "variety": {
+          "id": null,
+          "name": null
+        },
+        "grade": "A",
+        "local_name": null,
+        "sunvalley_crop": null,
+        "total_quantity": 40.0,
+        "remaining_quantity": 40.0,
+        "arrival_date": "2026-01-15",
+        "arrival_time": "<time>",
+        "carry_forward_days": 5
+      },
+      {
+        "lot_id": "<id>",
+        "farmer": {
+          "id": "<id>",
+          "name": "Farmer One"
+        },
+        "crop": {
+          "id": "<id>",
+          "name": "Banana"
+        },
+        "variety": {
+          "id": "<id>",
+          "name": "Nendran"
+        },
+        "grade": "B",
+        "local_name": "Nendran Vazha",
+        "sunvalley_crop": "<id>",
+        "total_quantity": 25.0,
+        "remaining_quantity": 25.0,
+        "arrival_date": "2026-01-15",
+        "arrival_time": "<time>",
+        "carry_forward_days": 5
+      }
+    ]
+  }
+}

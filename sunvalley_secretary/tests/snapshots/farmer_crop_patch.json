@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<id>",
+    "crop_id": "CRCAT-<code>",
+    "crop_name": "Nendran Vazha",
+    "master_crop": {
+      "id": "<id>",
+      "name": "Banana"
+    },
+    "variety": {
+      "id": "<id>",
+      "name": "Nendran"
+    },
+    "image": null,
+    "color": "#382AFF",
+    "created_by": "<id>",
+    "created": "<datetime>",
+    "updated": "<datetime>",
+    "farmer_id": "<id>",
+    "farmer_name": "Farmer One",
+    "sunvalley_crop": "<id>",
+    "is_other_crop": false
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "body": {
+    "non_field_errors": [
+      "Upload crop_plan file OR select default_plan."
+    ]
+  }
+}

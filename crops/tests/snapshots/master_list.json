@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "id": "<id>",
+      "name": "Banana",
+      "image": null
+    },
+    {
+      "id": "<id>",
+      "name": "Tomato",
+      "image": null
+    }
+  ]
+}

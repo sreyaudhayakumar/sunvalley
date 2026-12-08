@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<id>",
+    "user_id": "<id>",
+    "name": "Deputy",
+    "phone": "+919844000002",
+    "designation": "Deputy Manager",
+    "sunvalley_count": 1,
+    "sunvalleys": [
+      {
+        "sunvalley_id": "<id>",
+        "sunvalley_name": "Snapshot SunValley"
+      }
+    ]
+  }
+}

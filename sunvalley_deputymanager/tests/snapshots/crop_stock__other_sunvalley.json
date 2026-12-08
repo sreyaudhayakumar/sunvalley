@@ -1,0 +1,21 @@
+{
+  "status": 200,
+  "body": {
+    "filters": {
+      "sunvalley_id": "<id>",
+      "crop_id": null,
+      "variety_id": null,
+      "grade": null,
+      "farmer_id": null,
+      "start_date": null,
+      "end_date": null
+    },
+    "summary": {
+      "total_stock_received": 0.0,
+      "total_remaining_stock": 0.0,
+      "total_sold_stock": 0.0
+    },
+    "count": 0,
+    "results": []
+  }
+}

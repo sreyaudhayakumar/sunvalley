@@ -1,0 +1,22 @@
+{
+  "status": 201,
+  "body": {
+    "message": "Farmer follow-up added",
+    "query_status": "in_progress",
+    "last_response_by": "farmer",
+    "is_final": false,
+    "response": {
+      "id": "<uuid>",
+      "sender_id": "<id>",
+      "sender_type": "farmer",
+      "admin_type": null,
+      "response_text": "Still yellow.",
+      "contact_info": null,
+      "is_final": false,
+      "is_read": false,
+      "read_at": null,
+      "created_at": "<datetime>",
+      "media_files": []
+    }
+  }
+}

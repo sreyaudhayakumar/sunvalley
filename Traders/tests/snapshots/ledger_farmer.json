@@ -1,0 +1,27 @@
+{
+  "status": 200,
+  "body": {
+    "summary": {
+      "total_payable": 2850.0,
+      "total_paid": 2850.0,
+      "total_pending": 0.0
+    },
+    "transactions": [
+      {
+        "id": "<id>",
+        "farmer_name": "Farmer One",
+        "crop_name": "Banana",
+        "settlement_date": "2026-01-15",
+        "quantity": "60.00",
+        "amount_payable": "2850.00",
+        "paid_amount": "2850.00",
+        "balance": 0.0,
+        "payment_method": "bank",
+        "bank_transaction_id": "TXN1",
+        "payment_reference": "FULL_DATE_SETTLEMENT",
+        "status": "paid",
+        "is_paid": true
+      }
+    ]
+  }
+}

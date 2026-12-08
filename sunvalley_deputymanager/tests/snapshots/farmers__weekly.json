@@ -1,0 +1,56 @@
+{
+  "status": 200,
+  "body": {
+    "count": 2,
+    "results": {
+      "total_farmers": 2,
+      "registration_counts": {
+        "pending_first_login": 0,
+        "active": 2,
+        "inactive": 0
+      },
+      "filters_applied": {
+        "name": null,
+        "district": null,
+        "sunvalley_id": null,
+        "crop_master": null,
+        "farm_name": null,
+        "registration_status": null
+      },
+      "farmers": [
+        {
+          "farmer_id": "<id>",
+          "farmer_name": "Farmer One",
+          "status": "ACTIVE",
+          "last_active_date": "<today>",
+          "inactive_since": null,
+          "registration_status": "active",
+          "phone": "+919822000002",
+          "profile_image": null,
+          "aadhar_number": null,
+          "sunvalley": {
+            "id": "<id>",
+            "name": "Snapshot SunValley"
+          },
+          "farms": []
+        },
+        {
+          "farmer_id": "<id>",
+          "farmer_name": "Farmer Two",
+          "status": "INACTIVE",
+          "last_active_date": null,
+          "inactive_since": null,
+          "registration_status": "active",
+          "phone": "+919822000003",
+          "profile_image": null,
+          "aadhar_number": null,
+          "sunvalley": {
+            "id": "<id>",
+            "name": "Snapshot SunValley"
+          },
+          "farms": []
+        }
+      ]
+    }
+  }
+}

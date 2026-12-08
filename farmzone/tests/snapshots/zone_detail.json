@@ -1,0 +1,92 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<uuid>",
+    "name": "Zone 1",
+    "farm": "<uuid>",
+    "crops": [
+      "<id>"
+    ],
+    "crop_names": [
+      "Banana"
+    ],
+    "boundary": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            76.3,
+            10.0
+          ],
+          [
+            76.305,
+            10.0
+          ],
+          [
+            76.305,
+            10.01
+          ],
+          [
+            76.3,
+            10.01
+          ],
+          [
+            76.3,
+            10.0
+          ]
+        ]
+      ]
+    },
+    "area_value": "60.63",
+    "area_unit": "hectare",
+    "description": null,
+    "active": true,
+    "soil_data": [],
+    "subzones": [
+      {
+        "id": "<uuid>",
+        "name": "Sub 1",
+        "zone": "<uuid>",
+        "crops": [
+          "<id>"
+        ],
+        "boundary": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                76.3,
+                10.0
+              ],
+              [
+                76.305,
+                10.0
+              ],
+              [
+                76.305,
+                10.005
+              ],
+              [
+                76.3,
+                10.005
+              ],
+              [
+                76.3,
+                10.0
+              ]
+            ]
+          ]
+        },
+        "area_value": "30.32",
+        "area_unit": "hectare",
+        "description": null,
+        "active": true,
+        "created_at": "<datetime>",
+        "updated_at": "<datetime>"
+      }
+    ],
+    "created_at": "<datetime>",
+    "updated_at": "<datetime>",
+    "zone_color": "#382AFF"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "body": {
+    "message": "If this number is registered with a SunValley, an OTP has been sent.",
+    "resend_after_seconds": 60
+  }
+}

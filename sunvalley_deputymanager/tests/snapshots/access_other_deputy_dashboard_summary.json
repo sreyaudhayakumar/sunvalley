@@ -1,0 +1,56 @@
+{
+  "status": 200,
+  "body": {
+    "filters": {
+      "date": null,
+      "period": null,
+      "group_by": "day",
+      "start_date": null,
+      "end_date": null,
+      "crop_id": null,
+      "farmer_id": null,
+      "trader_id": null,
+      "payment_status": null,
+      "min_stock": null,
+      "max_stock": null,
+      "commission_percentage": null,
+      "min_commission_percentage": null,
+      "max_commission_percentage": null,
+      "min_commission_amount": null,
+      "max_commission_amount": null,
+      "sunvalley_ids": [
+        "<id>"
+      ]
+    },
+    "today_summary": {
+      "total_farmers": 0,
+      "total_traders": 0,
+      "active_farmers": 0,
+      "active_traders": 0,
+      "total_crops": 0,
+      "total_lots": 0,
+      "total_stock_received": 0.0,
+      "total_stock_sold": 0.0,
+      "remaining_stock": 0.0,
+      "commission_earned": 0.0,
+      "amount_paid_to_farmers": 0.0,
+      "pending_amount": 0.0
+    },
+    "commission_summary": {
+      "quantity_sold": 0.0,
+      "gross_sales": 0.0,
+      "commission_earned": 0.0,
+      "net_to_farmers": 0.0,
+      "effective_rate": 0.0,
+      "settlements": 0,
+      "farmers": 0,
+      "traders": 0,
+      "by_sunvalley": [],
+      "by_crop": [],
+      "by_commission_rate": []
+    },
+    "date_wise_summary": [],
+    "crop_wise_summary": [],
+    "farmer_wise_details": []
+  }
+}

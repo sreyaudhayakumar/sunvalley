@@ -1,0 +1,284 @@
+{
+  "status": 200,
+  "body": {
+    "filters": {
+      "date": null,
+      "month": null,
+      "year": null,
+      "period": "weekly",
+      "start_date": "2026-01-19",
+      "end_date": "<today>",
+      "sunvalley_ids": [
+        "<id>"
+      ],
+      "crop_id": null,
+      "variety_id": null,
+      "grade": null,
+      "farmer_id": null,
+      "trader_id": null,
+      "search": null,
+      "lot_status": null,
+      "carry_forward": false,
+      "min_quantity": null,
+      "max_quantity": null,
+      "min_available": null,
+      "max_available": null,
+      "group_by": "day",
+      "ordering": "-arrival_date"
+    },
+    "summary": {
+      "lots": 1,
+      "farmers": 1,
+      "stock_received": 120.0,
+      "stock_sold": 50.0,
+      "remaining_stock": 70.0,
+      "available_stock": 70.0,
+      "trashed_stock": 0.0,
+      "sold_pct": 41.67,
+      "sold_value": 2500.0,
+      "avg_price_per_kg": 50.0,
+      "crops": 1
+    },
+    "lot_status_counts": {
+      "unsold": 0,
+      "partially_sold": 1,
+      "sold_out": 0,
+      "trashed": 0,
+      "available": 1,
+      "total": 1
+    },
+    "available_aging": [
+      {
+        "bucket": "0-2 days",
+        "lots": 1,
+        "farmers": 1,
+        "available_stock": 70.0,
+        "share_of_available_pct": 100.0
+      },
+      {
+        "bucket": "3-7 days",
+        "lots": 0,
+        "farmers": 0,
+        "available_stock": 0.0,
+        "share_of_available_pct": 0.0
+      },
+      {
+        "bucket": "8-15 days",
+        "lots": 0,
+        "farmers": 0,
+        "available_stock": 0.0,
+        "share_of_available_pct": 0.0
+      },
+      {
+        "bucket": "16+ days",
+        "lots": 0,
+        "farmers": 0,
+        "available_stock": 0.0,
+        "share_of_available_pct": 0.0
+      }
+    ],
+    "timeline": [
+      {
+        "period": "20-Jan-2026",
+        "period_start": "<today>",
+        "period_end": "<today>",
+        "lots": 1,
+        "farmers": 1,
+        "stock_received": 120.0,
+        "stock_sold": 50.0,
+        "remaining_stock": 70.0,
+        "available_stock": 70.0,
+        "trashed_stock": 0.0,
+        "sold_pct": 41.67,
+        "sold_value": 2500.0,
+        "avg_price_per_kg": 50.0
+      }
+    ],
+    "movement": {
+      "stock_received": 120.0,
+      "stock_sold": 150.0,
+      "sold_value": 7500.0,
+      "net_change": -30.0,
+      "timeline": [
+        {
+          "period": "20-Jan-2026",
+          "period_start": "<today>",
+          "period_end": "<today>",
+          "stock_received": 120.0,
+          "stock_sold": 150.0,
+          "sold_value": 7500.0,
+          "net_change": -30.0
+        }
+      ]
+    },
+    "breakdown": {
+      "by_sunvalley": [
+        {
+          "sunvalley": {
+            "id": "<id>",
+            "name": "Snapshot SunValley"
+          },
+          "lots": 1,
+          "farmers": 1,
+          "stock_received": 120.0,
+          "stock_sold": 50.0,
+          "remaining_stock": 70.0,
+          "available_stock": 70.0,
+          "trashed_stock": 0.0,
+          "sold_pct": 41.67,
+          "sold_value": 2500.0,
+          "avg_price_per_kg": 50.0
+        }
+      ],
+      "by_crop": [
+        {
+          "crop": {
+            "id": "<id>",
+            "name": "Banana"
+          },
+          "lots": 1,
+          "farmers": 1,
+          "stock_received": 120.0,
+          "stock_sold": 50.0,
+          "remaining_stock": 70.0,
+          "available_stock": 70.0,
+          "trashed_stock": 0.0,
+          "sold_pct": 41.67,
+          "sold_value": 2500.0,
+          "avg_price_per_kg": 50.0
+        }
+      ],
+      "by_variety": [
+        {
+          "crop": {
+            "id": "<id>",
+            "name": "Banana"
+          },
+          "variety": null,
+          "lots": 1,
+          "farmers": 1,
+          "stock_received": 120.0,
+          "stock_sold": 50.0,
+          "remaining_stock": 70.0,
+          "available_stock": 70.0,
+          "trashed_stock": 0.0,
+          "sold_pct": 41.67,
+          "sold_value": 2500.0,
+          "avg_price_per_kg": 50.0
+        }
+      ],
+      "by_grade": [
+        {
+          "crop": {
+            "id": "<id>",
+            "name": "Banana"
+          },
+          "grade": "A",
+          "lots": 1,
+          "farmers": 1,
+          "stock_received": 120.0,
+          "stock_sold": 50.0,
+          "remaining_stock": 70.0,
+          "available_stock": 70.0,
+          "trashed_stock": 0.0,
+          "sold_pct": 41.67,
+          "sold_value": 2500.0,
+          "avg_price_per_kg": 50.0
+        }
+      ],
+      "by_farmer": [
+        {
+          "farmer": {
+            "id": "<id>",
+            "name": "Farmer One",
+            "phone": "+919822000002"
+          },
+          "lots": 1,
+          "farmers": 1,
+          "stock_received": 120.0,
+          "stock_sold": 50.0,
+          "remaining_stock": 70.0,
+          "available_stock": 70.0,
+          "trashed_stock": 0.0,
+          "sold_pct": 41.67,
+          "sold_value": 2500.0,
+          "avg_price_per_kg": 50.0
+        }
+      ]
+    },
+    "list_totals": {
+      "lots": 1,
+      "farmers": 1,
+      "stock_received": 120.0,
+      "stock_sold": 50.0,
+      "remaining_stock": 70.0,
+      "available_stock": 70.0,
+      "trashed_stock": 0.0,
+      "sold_pct": 41.67,
+      "sold_value": 2500.0,
+      "avg_price_per_kg": 50.0
+    },
+    "lots": [
+      {
+        "lot_id": "<id>",
+        "arrival_date": "<today>",
+        "arrival_time": "<time>",
+        "age_days": 0,
+        "sunvalley": {
+          "id": "<id>",
+          "name": "Snapshot SunValley"
+        },
+        "farmer": {
+          "id": "<id>",
+          "name": "Farmer One",
+          "phone": "+919822000002"
+        },
+        "crop": {
+          "id": "<id>",
+          "name": "Banana"
+        },
+        "variety": null,
+        "grade": "A",
+        "harvest_crop_id": "<id>",
+        "harvest_id": "<id>",
+        "total_quantity": 120.0,
+        "sold_quantity": 50.0,
+        "remaining_quantity": 70.0,
+        "available_quantity": 70.0,
+        "trashed_quantity": 0.0,
+        "sold_pct": 41.67,
+        "status": "partially_sold",
+        "is_closed": false,
+        "closed_at": null,
+        "is_trashed": false,
+        "trashed_at": null,
+        "sold_value": 2500.0,
+        "avg_price_per_kg": 50.0,
+        "traders_count": 1,
+        "last_sale_date": "<today>",
+        "sales": [
+          {
+            "allocation_id": "<id>",
+            "settlement_id": "<id>",
+            "sale_date": "<today>",
+            "trader": {
+              "id": "<id>",
+              "name": "Trader One"
+            },
+            "quantity": 50.0,
+            "price_per_kg": 50.0,
+            "amount": 2500.0
+          }
+        ]
+      }
+    ],
+    "pagination": {
+      "count": 1,
+      "page": 1,
+      "page_size": 20,
+      "total_pages": 1,
+      "has_next": false,
+      "has_previous": false
+    }
+  }
+}

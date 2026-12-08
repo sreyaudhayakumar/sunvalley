@@ -1,0 +1,18 @@
+{
+  "status": 200,
+  "body": {
+    "total_sales_amount": 6000.0,
+    "total_commission": 300.0,
+    "total_payable": 5700.0,
+    "total_received": 800.0,
+    "total_pending": 4900.0,
+    "received_by_method": {
+      "upi": 0.0,
+      "cash": 800.0,
+      "bank": 0.0,
+      "other": 0.0
+    },
+    "unsold_quantity": 282.5,
+    "settlement_count": 1
+  }
+}

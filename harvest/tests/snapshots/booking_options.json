@@ -1,0 +1,74 @@
+{
+  "status": 200,
+  "body": {
+    "sunvalley": {
+      "id": "<id>",
+      "name": "Harvest SunValley"
+    },
+    "server_time": "<datetime>",
+    "cutoff_time": "06:00",
+    "rule": "Book the next harvest day or any later date. Book, edit or cancel until 06:00 AM on the harvest day itself.",
+    "days": [
+      {
+        "label": "today",
+        "date": "<today>",
+        "open": false,
+        "closes_at": "<datetime>",
+        "message": "Booking for <today> closed at 07 Nov 2026 06:00 AM"
+      },
+      {
+        "label": "tomorrow",
+        "date": "2026-11-08",
+        "open": true,
+        "closes_at": "<datetime>",
+        "message": null
+      }
+    ],
+    "earliest_future_date": "2026-11-08",
+    "booking_date": "2026-11-08",
+    "booking_closes_at": "<datetime>",
+    "grades": [
+      "A",
+      "B",
+      "C"
+    ],
+    "crops": [
+      {
+        "farmer_crop_id": "<id>",
+        "sunvalley_crop": "<id>",
+        "crop": "<id>",
+        "crop_variety": "<id>",
+        "display_name": "Njali poovan",
+        "local_name": "Njali poovan",
+        "crop_name": "Banana",
+        "variety_name": "Njali poovan",
+        "crop_image": null,
+        "type": "banana",
+        "quantity_field": "bunch_count",
+        "quantity_mode": "bunch",
+        "quantity_fields": [
+          "bunch_count"
+        ],
+        "types": []
+      },
+      {
+        "farmer_crop_id": "<id>",
+        "sunvalley_crop": null,
+        "crop": "<id>",
+        "crop_variety": null,
+        "display_name": "Tomato",
+        "local_name": null,
+        "crop_name": "Tomato",
+        "variety_name": null,
+        "crop_image": null,
+        "type": "normal",
+        "quantity_field": "expected_quantity",
+        "quantity_mode": "weight",
+        "quantity_fields": [
+          "expected_quantity"
+        ],
+        "types": []
+      }
+    ]
+  }
+}

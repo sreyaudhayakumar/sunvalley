@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "from must be YYYY-MM-DD"
+  }
+}

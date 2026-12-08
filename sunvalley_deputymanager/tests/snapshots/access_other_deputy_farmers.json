@@ -1,0 +1,23 @@
+{
+  "status": 200,
+  "body": {
+    "count": 0,
+    "results": {
+      "total_farmers": 0,
+      "registration_counts": {
+        "pending_first_login": 0,
+        "active": 0,
+        "inactive": 0
+      },
+      "filters_applied": {
+        "name": null,
+        "district": null,
+        "sunvalley_id": null,
+        "crop_master": null,
+        "farm_name": null,
+        "registration_status": null
+      },
+      "farmers": []
+    }
+  }
+}

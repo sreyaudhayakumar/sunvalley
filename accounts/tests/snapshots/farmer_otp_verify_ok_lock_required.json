@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "body": {
+    "message": "Phone verified. Enter your MPIN or pattern to continue.",
+    "lock_required": "mpin",
+    "device_token": "<token>",
+    "user_id": "<id>"
+  }
+}

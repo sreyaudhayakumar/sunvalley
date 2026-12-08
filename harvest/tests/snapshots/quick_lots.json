@@ -1,0 +1,57 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "lot": {
+        "id": "<id>",
+        "total": 220.0,
+        "remaining": 220.0,
+        "is_closed": false,
+        "closed_at": null
+      },
+      "farmer": {
+        "id": "<id>",
+        "name": "Walk-in Farmer"
+      },
+      "crop": {
+        "id": "<id>",
+        "name": "Banana"
+      },
+      "grade": "A",
+      "local_name": "Njali poovan",
+      "sunvalley_crop": "<id>",
+      "variety": {
+        "id": "<id>",
+        "name": "Njali poovan"
+      },
+      "arrival_date": "<today>",
+      "arrival_time": "<time>"
+    },
+    {
+      "lot": {
+        "id": "<id>",
+        "total": 40.0,
+        "remaining": 40.0,
+        "is_closed": false,
+        "closed_at": null
+      },
+      "farmer": {
+        "id": "<id>",
+        "name": "Walk-in Farmer"
+      },
+      "crop": {
+        "id": "<id>",
+        "name": "Tomato"
+      },
+      "grade": "B",
+      "local_name": null,
+      "sunvalley_crop": "<id>",
+      "variety": {
+        "id": null,
+        "name": null
+      },
+      "arrival_date": "<today>",
+      "arrival_time": "<time>"
+    }
+  ]
+}

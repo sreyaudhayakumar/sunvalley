@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "booking_cutoff_time must be HH:MM (24 hour), e.g. 06:00"
+  }
+}

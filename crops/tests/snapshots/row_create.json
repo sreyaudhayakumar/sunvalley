@@ -1,0 +1,16 @@
+{
+  "status": 201,
+  "body": {
+    "row_number": 4,
+    "user_crop_plan": "<id>",
+    "date": "2026-01-25",
+    "day": 15,
+    "stage": "Vegetative",
+    "action": "Irrigate",
+    "created": "<datetime>",
+    "updated": "<datetime>",
+    "user": "<id>",
+    "zone": "<uuid>",
+    "crop": "Banana"
+  }
+}

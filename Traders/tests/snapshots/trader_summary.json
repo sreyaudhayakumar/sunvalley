@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "body": {
+    "sunvalley_id": "<id>",
+    "sunvalley_name": "Snapshot SunValley",
+    "count": 1,
+    "results": [
+      {
+        "trader_id": "<id>",
+        "trader_name": "Trader One",
+        "phone_number": "9811000100",
+        "company_name": "T1 Co",
+        "sunvalleys": [
+          {
+            "id": "<id>",
+            "name": "Snapshot SunValley"
+          }
+        ],
+        "total_quantity": 80.0,
+        "total_purchased": 4000.0,
+        "total_commission": 200.0
+      }
+    ]
+  }
+}

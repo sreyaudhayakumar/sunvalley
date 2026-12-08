@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "body": {
+    "non_field_errors": [
+      "Cannot log in as farmer on the sunvalley_admin APK."
+    ]
+  }
+}

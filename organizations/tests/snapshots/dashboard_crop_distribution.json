@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "total_crop_records": 1,
+    "crop_distribution": [
+      {
+        "crop_master_id": "<id>",
+        "crop_name": "Banana",
+        "farmer_count": 1,
+        "percentage": 100.0
+      }
+    ]
+  }
+}

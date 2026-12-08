@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "cut_type required for crop <id>"
+  }
+}

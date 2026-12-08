@@ -1,0 +1,12 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "trader_id": "<id>",
+      "trader_name": "Trader One",
+      "quantity": 60.0,
+      "price": 50.0,
+      "date": "2026-01-15"
+    }
+  ]
+}

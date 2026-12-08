@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "farmer_id & harvest_date required"
+  }
+}

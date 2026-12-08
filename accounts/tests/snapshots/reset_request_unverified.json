@@ -1,0 +1,6 @@
+{
+  "status": 403,
+  "body": {
+    "error": "User is not verified. Please verify your account before resetting MPIN."
+  }
+}

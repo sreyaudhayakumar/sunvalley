@@ -1,0 +1,51 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<uuid>",
+    "name": "Hill Farm 2",
+    "description": null,
+    "boundary": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              76.4,
+              10.1
+            ],
+            [
+              76.404,
+              10.1
+            ],
+            [
+              76.404,
+              10.104
+            ],
+            [
+              76.4,
+              10.104
+            ],
+            [
+              76.4,
+              10.1
+            ]
+          ]
+        ]
+      ]
+    },
+    "area_value": "19.40",
+    "area_unit": "hectare",
+    "address": "Palakkad",
+    "owner": "<id>",
+    "elevation": null,
+    "zones": [],
+    "ownership_type": "owned",
+    "lease_cost": null,
+    "lease_duration_value": null,
+    "lease_duration_unit": null,
+    "lease_duration_display": null,
+    "weather": [],
+    "created_at": "<datetime>",
+    "updated_at": "<datetime>"
+  }
+}

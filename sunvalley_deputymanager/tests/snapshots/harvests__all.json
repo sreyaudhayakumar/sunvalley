@@ -1,0 +1,42 @@
+{
+  "status": 200,
+  "body": {
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+      {
+        "id": "<id>",
+        "harvest_date": "<today>",
+        "status": "submitted",
+        "farmer_name": "Farmer One",
+        "sunvalley_name": "Snapshot SunValley",
+        "crops": [
+          {
+            "id": "<id>",
+            "crop_id": "<id>",
+            "crop_name": "Banana",
+            "grade": "A",
+            "expected_quantity": null,
+            "submitted_quantity": "120.00",
+            "remaining_quantity": 70.0,
+            "crop_variety": null,
+            "crop_image": null,
+            "type": "banana",
+            "bunch_count": "0.00",
+            "cut_type": "0",
+            "cut_loss": null,
+            "calculated_kg": 120.0,
+            "amount_payable": 2375.0,
+            "paid_amount": 454.55,
+            "balance": 1920.45,
+            "status": "partial",
+            "is_paid": false,
+            "payment_reference": ""
+          }
+        ],
+        "total_quantity": 120.0
+      }
+    ]
+  }
+}

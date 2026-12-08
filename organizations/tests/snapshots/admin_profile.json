@@ -1,0 +1,16 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<id>",
+    "organization": {
+      "id": "<id>",
+      "name": "Snapshot Org"
+    },
+    "admin": {
+      "id": "<id>",
+      "name": "Org Admin",
+      "phone_number": "+919822000020",
+      "email": null
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": 400,
+  "body": {
+    "user_crop_plan": [
+      "This field is required."
+    ],
+    "date": [
+      "This field is required."
+    ],
+    "day": [
+      "This field is required."
+    ],
+    "stage": [
+      "This field is required."
+    ]
+  }
+}

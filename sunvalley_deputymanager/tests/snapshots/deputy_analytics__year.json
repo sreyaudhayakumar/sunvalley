@@ -1,0 +1,242 @@
+{
+  "status": 200,
+  "body": {
+    "filters": {
+      "date": null,
+      "month": null,
+      "year": "2026",
+      "period": null,
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "sunvalley_ids": [
+        "<id>"
+      ],
+      "crop_id": null,
+      "farmer_id": null,
+      "trader_id": null,
+      "top": 10
+    },
+    "summary": {
+      "farmers_delivered": 2,
+      "total_lots_received": 4,
+      "crops_received": 1,
+      "total_stock_received": 245.0,
+      "total_quantity_sold": 150.0,
+      "remaining_stock": 95.0,
+      "total_sales_value": 7500.0,
+      "commission_earned": 375.0,
+      "net_to_farmers": 7125.0,
+      "effective_commission_rate": 5.0,
+      "farmer_amount_payable": 7125.0,
+      "amount_paid_to_farmers": 1000.0,
+      "pending_to_farmers": 6125.0,
+      "trader_billed": 7500.0,
+      "traders_purchased_from": 1,
+      "farmers_with_no_delivery": 0
+    },
+    "farmers": {
+      "top_by_quantity": [
+        {
+          "farmer_id": "<id>",
+          "farmer_name": "Farmer One",
+          "quantity": 205.0,
+          "lot_count": 3,
+          "crop_count": 1,
+          "crops": [
+            {
+              "crop_id": "<id>",
+              "crop_name": "Banana",
+              "quantity": 205.0,
+              "lot_count": 3
+            }
+          ]
+        },
+        {
+          "farmer_id": "<id>",
+          "farmer_name": "Farmer Two",
+          "quantity": 40.0,
+          "lot_count": 1,
+          "crop_count": 1,
+          "crops": [
+            {
+              "crop_id": "<id>",
+              "crop_name": "Banana",
+              "quantity": 40.0,
+              "lot_count": 1
+            }
+          ]
+        }
+      ],
+      "lowest_by_quantity": [
+        {
+          "farmer_id": "<id>",
+          "farmer_name": "Farmer Two",
+          "quantity": 40.0,
+          "lot_count": 1,
+          "crop_count": 1,
+          "crops": [
+            {
+              "crop_id": "<id>",
+              "crop_name": "Banana",
+              "quantity": 40.0,
+              "lot_count": 1
+            }
+          ]
+        },
+        {
+          "farmer_id": "<id>",
+          "farmer_name": "Farmer One",
+          "quantity": 205.0,
+          "lot_count": 3,
+          "crop_count": 1,
+          "crops": [
+            {
+              "crop_id": "<id>",
+              "crop_name": "Banana",
+              "quantity": 205.0,
+              "lot_count": 3
+            }
+          ]
+        }
+      ],
+      "top_by_sales_value": [
+        {
+          "farmer_id": "<id>",
+          "farmer_name": "Farmer One",
+          "quantity": 110.0,
+          "sales_value": 5500.0,
+          "commission_earned": 275.0,
+          "allocation_count": 2
+        },
+        {
+          "farmer_id": "<id>",
+          "farmer_name": "Farmer Two",
+          "quantity": 40.0,
+          "sales_value": 2000.0,
+          "commission_earned": 100.0,
+          "allocation_count": 1
+        }
+      ],
+      "no_delivery": []
+    },
+    "crops": {
+      "most_received": [
+        {
+          "crop_id": "<id>",
+          "crop_name": "Banana",
+          "quantity": 245.0,
+          "lot_count": 4,
+          "remaining_quantity": 95.0,
+          "available_quantity": 95.0,
+          "trashed_quantity": 0.0,
+          "sold_quantity": 150.0,
+          "sold_pct": 61.22
+        }
+      ],
+      "least_received": [
+        {
+          "crop_id": "<id>",
+          "crop_name": "Banana",
+          "quantity": 245.0,
+          "lot_count": 4,
+          "remaining_quantity": 95.0,
+          "available_quantity": 95.0,
+          "trashed_quantity": 0.0,
+          "sold_quantity": 150.0,
+          "sold_pct": 61.22
+        }
+      ],
+      "most_sold": [
+        {
+          "crop_id": "<id>",
+          "crop_name": "Banana",
+          "quantity": 150.0,
+          "sales_value": 7500.0,
+          "commission_earned": 375.0,
+          "allocation_count": 3
+        }
+      ],
+      "least_sold": [
+        {
+          "crop_id": "<id>",
+          "crop_name": "Banana",
+          "quantity": 150.0,
+          "sales_value": 7500.0,
+          "commission_earned": 375.0,
+          "allocation_count": 3
+        }
+      ],
+      "top_sales_value": [
+        {
+          "crop_id": "<id>",
+          "crop_name": "Banana",
+          "quantity": 150.0,
+          "sales_value": 7500.0,
+          "commission_earned": 375.0,
+          "allocation_count": 3
+        }
+      ],
+      "top_commission": [
+        {
+          "crop_id": "<id>",
+          "crop_name": "Banana",
+          "quantity": 150.0,
+          "sales_value": 7500.0,
+          "commission_earned": 375.0,
+          "allocation_count": 3
+        }
+      ],
+      "stock_remaining": [
+        {
+          "crop_id": "<id>",
+          "crop_name": "Banana",
+          "quantity": 245.0,
+          "lot_count": 4,
+          "remaining_quantity": 95.0,
+          "available_quantity": 95.0,
+          "trashed_quantity": 0.0,
+          "sold_quantity": 150.0,
+          "sold_pct": 61.22
+        }
+      ]
+    },
+    "traders": {
+      "top_by_quantity": [
+        {
+          "trader_id": "<id>",
+          "trader_name": "Trader One",
+          "quantity": 150.0,
+          "commission_earned": 375.0,
+          "allocation_count": 3,
+          "purchase_value": 7500.0
+        }
+      ],
+      "lowest_by_quantity": [
+        {
+          "trader_id": "<id>",
+          "trader_name": "Trader One",
+          "quantity": 150.0,
+          "commission_earned": 375.0,
+          "allocation_count": 3,
+          "purchase_value": 7500.0
+        }
+      ],
+      "top_by_purchase_value": [
+        {
+          "trader_id": "<id>",
+          "trader_name": "Trader One",
+          "quantity": 150.0,
+          "commission_earned": 375.0,
+          "allocation_count": 3,
+          "purchase_value": 7500.0
+        }
+      ]
+    },
+    "data_checks": {
+      "lots_with_zero_quantity": 0,
+      "traders_billed_vs_sold_mismatch": 0,
+      "billed_minus_sold_total": 0.0,
+      "mismatched_traders": []
+    }
+  }
+}

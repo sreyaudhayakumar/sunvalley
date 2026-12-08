@@ -1,0 +1,20 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "id": "<id>",
+      "name": "Trader One",
+      "phone_number": "9822000100",
+      "email": null,
+      "company_name": "T1 Co",
+      "address": "",
+      "sunvalleys": [
+        {
+          "id": "<id>",
+          "name": "Snapshot SunValley"
+        }
+      ],
+      "created_at": "<datetime>"
+    }
+  ]
+}

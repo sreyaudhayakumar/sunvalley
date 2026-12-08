@@ -1,0 +1,6 @@
+{
+  "status": 403,
+  "body": {
+    "error": "None of the requested sunvalley_ids are assigned to this deputy manager"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "status": 405,
+  "body": {
+    "detail": "Method \"GET\" not allowed."
+  }
+}

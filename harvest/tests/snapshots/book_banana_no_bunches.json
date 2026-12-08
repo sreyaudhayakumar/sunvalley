@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "bunch_count is required for banana"
+  }
+}

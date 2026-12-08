@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": [
+    "Insufficient stock for grade A"
+  ]
+}

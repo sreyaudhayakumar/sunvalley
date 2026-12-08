@@ -1,0 +1,16 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "id": "<id>",
+      "name": "Laterite",
+      "description": null,
+      "texture": null,
+      "ph_min": null,
+      "ph_max": null,
+      "organic_matter_percentage": null,
+      "drainage_rate": null,
+      "water_holding_capacity": null
+    }
+  ]
+}

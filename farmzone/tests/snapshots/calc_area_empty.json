@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "error": "GeoJSON data is required"
+  }
+}

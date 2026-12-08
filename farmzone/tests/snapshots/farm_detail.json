@@ -1,0 +1,141 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<uuid>",
+    "name": "Riverside Farm",
+    "description": null,
+    "boundary": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              76.3,
+              10.0
+            ],
+            [
+              76.31,
+              10.0
+            ],
+            [
+              76.31,
+              10.01
+            ],
+            [
+              76.3,
+              10.01
+            ],
+            [
+              76.3,
+              10.0
+            ]
+          ]
+        ]
+      ]
+    },
+    "area_value": "121.27",
+    "area_unit": "hectare",
+    "address": "Thrissur",
+    "owner": "<id>",
+    "elevation": null,
+    "zones": [
+      {
+        "id": "<uuid>",
+        "name": "Zone 1",
+        "farm": "<uuid>",
+        "crops": [
+          "<id>"
+        ],
+        "crop_names": [
+          "Banana"
+        ],
+        "boundary": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                76.3,
+                10.0
+              ],
+              [
+                76.305,
+                10.0
+              ],
+              [
+                76.305,
+                10.01
+              ],
+              [
+                76.3,
+                10.01
+              ],
+              [
+                76.3,
+                10.0
+              ]
+            ]
+          ]
+        },
+        "area_value": "60.63",
+        "area_unit": "hectare",
+        "description": null,
+        "active": true,
+        "soil_data": [],
+        "subzones": [
+          {
+            "id": "<uuid>",
+            "name": "Sub 1",
+            "zone": "<uuid>",
+            "crops": [
+              "<id>"
+            ],
+            "boundary": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    76.3,
+                    10.0
+                  ],
+                  [
+                    76.305,
+                    10.0
+                  ],
+                  [
+                    76.305,
+                    10.005
+                  ],
+                  [
+                    76.3,
+                    10.005
+                  ],
+                  [
+                    76.3,
+                    10.0
+                  ]
+                ]
+              ]
+            },
+            "area_value": "30.32",
+            "area_unit": "hectare",
+            "description": null,
+            "active": true,
+            "created_at": "<datetime>",
+            "updated_at": "<datetime>"
+          }
+        ],
+        "created_at": "<datetime>",
+        "updated_at": "<datetime>",
+        "zone_color": "#382AFF"
+      }
+    ],
+    "ownership_type": "owned",
+    "lease_cost": null,
+    "lease_duration_value": null,
+    "lease_duration_unit": null,
+    "lease_duration_display": null,
+    "weather": [],
+    "created_at": "<datetime>",
+    "updated_at": "<datetime>"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "status": 200,
+  "body": {
+    "count": 2,
+    "totals": {
+      "quantity_sold": 150.0,
+      "gross_amount": 6000.0,
+      "commission_amount": 300.0,
+      "amount_payable": 5700.0,
+      "paid_amount": 800.0,
+      "balance": 4900.0,
+      "unsold_quantity": 282.5
+    },
+    "results": [
+      {
+        "lot_id": "<id>",
+        "arrival_date": "2026-11-08",
+        "grade": "A",
+        "sunvalley_weight": 432.5,
+        "remaining_quantity": 282.5,
+        "crop_id": "<id>",
+        "crop_name": "Banana",
+        "variety_id": "<id>",
+        "crop_variety": "Njali poovan",
+        "local_name": "Njali poovan",
+        "crop_image": null,
+        "type": "banana",
+        "harvest_id": "<id>",
+        "harvest_crop_id": "<id>",
+        "booked_grade": "A",
+        "booked_quantity": null,
+        "bunch_count": 65.0,
+        "gross_weight": 530.0,
+        "cut_type": "1.5",
+        "line_type": "sale",
+        "allocation_id": "<id>",
+        "farmer_settlement_id": "<id>",
+        "settlement_id": "<id>",
+        "date": "2026-11-08",
+        "quantity_sold": 150.0,
+        "price_per_kg": 40.0,
+        "gross_amount": 6000.0,
+        "commission_percentage": 5.0,
+        "commission_amount": 300.0,
+        "amount_payable": 5700.0,
+        "paid_amount": 800.0,
+        "balance": 4900.0,
+        "status": "partial",
+        "payment_methods": [
+          "cash"
+        ],
+        "payments": [
+          {
+            "payment_id": "<id>",
+            "payment_method": "cash",
+            "paid_date": "2026-11-08",
+            "payment_reference": "",
+            "bank_transaction_id": "",
+            "amount": 800.0
+          }
+        ]
+      },
+      {
+        "lot_id": "<id>",
+        "arrival_date": "2026-11-08",
+        "grade": "A",
+        "sunvalley_weight": 432.5,
+        "remaining_quantity": 282.5,
+        "crop_id": "<id>",
+        "crop_name": "Banana",
+        "variety_id": "<id>",
+        "crop_variety": "Njali poovan",
+        "local_name": "Njali poovan",
+        "crop_image": null,
+        "type": "banana",
+        "harvest_id": "<id>",
+        "harvest_crop_id": "<id>",
+        "booked_grade": "A",
+        "booked_quantity": null,
+        "bunch_count": 65.0,
+        "gross_weight": 530.0,
+        "cut_type": "1.5",
+        "line_type": "unsold",
+        "allocation_id": null,
+        "farmer_settlement_id": null,
+        "settlement_id": null,
+        "date": null,
+        "quantity_sold": 0.0,
+        "price_per_kg": null,
+        "gross_amount": 0.0,
+        "commission_percentage": null,
+        "commission_amount": 0.0,
+        "amount_payable": 0.0,
+        "paid_amount": 0.0,
+        "balance": 0.0,
+        "status": "not_sold",
+        "payment_methods": [],
+        "payments": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "status": 200,
+  "body": {
+    "total_farms": 1,
+    "farms": [
+      {
+        "id": "<uuid>",
+        "name": "Riverside Farm",
+        "boundary": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  76.3,
+                  10.0
+                ],
+                [
+                  76.31,
+                  10.0
+                ],
+                [
+                  76.31,
+                  10.01
+                ],
+                [
+                  76.3,
+                  10.01
+                ],
+                [
+                  76.3,
+                  10.0
+                ]
+              ]
+            ]
+          ]
+        },
+        "center": {
+          "latitude": 10.004999999999999,
+          "longitude": 76.305
+        },
+        "area_value": "121.27",
+        "area_unit": "hectare",
+        "farmer": {
+          "id": "<id>",
+          "name": "Farmer One",
+          "profile_picture": null
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "status": 200,
+  "body": {
+    "count": 2,
+    "results": [
+      {
+        "stock_date": "2026-01-15",
+        "crop": {
+          "id": "<id>",
+          "name": "Banana"
+        },
+        "variety": null,
+        "grade": "A",
+        "local_name": null,
+        "sunvalley_crop": null,
+        "total_stock": 100.0,
+        "received_stock": 100.0,
+        "sold_stock": 0.0,
+        "trashed_stock": 0.0,
+        "available_stock": 100.0,
+        "lot_count": 2,
+        "farmers": [
+          {
+            "farmer_id": "<id>",
+            "farmer_name": "Farmer One",
+            "quantity": 60.0,
+            "received": 60.0,
+            "sold": 0.0,
+            "trashed": 0.0,
+            "available": 60.0,
+            "lot_ids": [
+              "<id>"
+            ]
+          },
+          {
+            "farmer_id": "<id>",
+            "farmer_name": "Farmer Two",
+            "quantity": 40.0,
+            "received": 40.0,
+            "sold": 0.0,
+            "trashed": 0.0,
+            "available": 40.0,
+            "lot_ids": [
+              "<id>"
+            ]
+          }
+        ]
+      },
+      {
+        "stock_date": "2026-01-15",
+        "crop": {
+          "id": "<id>",
+          "name": "Banana"
+        },
+        "variety": {
+          "id": "<id>",
+          "name": "Nendran"
+        },
+        "grade": "B",
+        "local_name": "Nendran Vazha",
+        "sunvalley_crop": "<id>",
+        "total_stock": 25.0,
+        "received_stock": 25.0,
+        "sold_stock": 0.0,
+        "trashed_stock": 0.0,
+        "available_stock": 25.0,
+        "lot_count": 1,
+        "farmers": [
+          {
+            "farmer_id": "<id>",
+            "farmer_name": "Farmer One",
+            "quantity": 25.0,
+            "received": 25.0,
+            "sold": 0.0,
+            "trashed": 0.0,
+            "available": 25.0,
+            "lot_ids": [
+              "<id>"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

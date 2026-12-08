@@ -1,0 +1,6 @@
+{
+  "status": 200,
+  "body": {
+    "message": "Farmers have this crop, so it was hidden from new registrations instead of deleted."
+  }
+}

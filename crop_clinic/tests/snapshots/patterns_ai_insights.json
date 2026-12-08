@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "common_symptoms": {},
+    "issue_categories": {
+      "disease": {
+        "count": 1,
+        "affected_farms": 0,
+        "avg_confidence": 0.0
+      }
+    },
+    "total_patterns_analyzed": 1
+  }
+}

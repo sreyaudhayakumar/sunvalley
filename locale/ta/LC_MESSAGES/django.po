@@ -1,0 +1,2028 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 09:37+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ta\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: .\KCC_Loan\serializers\loan_serializers.py
+#: .\accounts\serializers\bank_serializers.py
+msgid "Invalid IFSC Code."
+msgstr "தவறான IFSC குறியீடு."
+
+#: .\KCC_Loan\serializers\loan_serializers.py
+msgid "Unable to verify IFSC."
+msgstr "IFSC-ஐ சரிபார்க்க முடியவில்லை."
+
+#: .\KCC_Loan\serializers\loan_serializers.py
+msgid "Loan maturity date must be greater than loan issue date."
+msgstr "கடன் முதிர்வு தேதி கடன் வழங்கிய தேதிக்குப் பின் இருக்க வேண்டும்."
+
+#: .\KCC_Loan\serializers\loan_serializers.py
+msgid "Loan account number already exists for this farmer."
+msgstr "இந்த விவசாயிக்கு இந்தக் கடன் கணக்கு எண் ஏற்கனவே உள்ளது."
+
+#: .\KCC_Loan\serializers\loan_serializers.py
+msgid "Farmer is required."
+msgstr "விவசாயியைத் தேர்ந்தெடுக்க வேண்டும்."
+
+#: .\KCC_Loan\views\ifsc_views.py
+msgid "Invalid IFSC"
+msgstr "தவறான IFSC"
+
+#: .\KCC_Loan\views\ifsc_views.py
+msgid "IFSC Found"
+msgstr "IFSC கிடைத்தது"
+
+#: .\KCC_Loan\views\loan_views.py
+#: .\sunvalley_deputymanager\services\deputy_common.py
+msgid "Deputy Manager profile not found."
+msgstr "துணை மேலாளர் சுயவிவரம் கிடைக்கவில்லை."
+
+#: .\KCC_Loan\views\loan_views.py
+msgid "Farmer field is required."
+msgstr "விவசாயி புலம் தேவை."
+
+#: .\KCC_Loan\views\loan_views.py
+msgid "Selected user is not a farmer."
+msgstr "தேர்ந்தெடுத்த பயனர் விவசாயி அல்ல."
+
+#: .\KCC_Loan\views\loan_views.py
+msgid "This farmer is not assigned to your SunValley."
+msgstr "இந்த விவசாயி உங்கள் SunValley-ல் இல்லை."
+
+#: .\Todo_crop_plan\views.py
+#, python-format
+msgid "status must be one of: %(valid_statuses)s"
+msgstr "status இவற்றில் ஒன்றாக இருக்க வேண்டும்: %(valid_statuses)s"
+
+#: .\Todo_crop_plan\views.py
+msgid "postponed_to required"
+msgstr "postponed_to தேவை"
+
+#: .\Todo_crop_plan\views.py
+#, python-format
+msgid "Task marked as %(new_status)s"
+msgstr "வேலை %(new_status)s எனக் குறிக்கப்பட்டது"
+
+#: .\Todo_crop_plan\views.py .\crops\services\plan_row_service.py
+msgid "Invalid date format. Use YYYY-MM-DD."
+msgstr "தேதி வடிவம் தவறு. YYYY-MM-DD பயன்படுத்தவும்."
+
+#: .\Traders\serializers\farmer_settlement_serializers.py
+msgid "Paid amount cannot exceed total payable amount."
+msgstr "செலுத்திய தொகை மொத்தச் செலுத்த வேண்டிய தொகையை விட அதிகமாக இருக்கக்கூடாது."
+
+#: .\Traders\serializers\settlement_serializers.py
+msgid "This field is required."
+msgstr "இந்தப் புலம் தேவை."
+
+#: .\Traders\serializers\settlement_serializers.py
+msgid "Crop not found for this master crop."
+msgstr "இந்த முதன்மைப் பயிருக்குப் பயிர் கிடைக்கவில்லை."
+
+#: .\Traders\serializers\trader_serializers.py
+msgid "Amount must be greater than zero"
+msgstr "தொகை பூஜ்ஜியத்தை விட அதிகமாக இருக்க வேண்டும்"
+
+#: .\Traders\serializers\trader_serializers.py
+msgid "Provide either settlement_id or trader_settlement_id, not both."
+msgstr "settlement_id அல்லது trader_settlement_id இரண்டில் ஒன்றை மட்டும் தரவும்."
+
+#: .\Traders\services\local_crop.py
+msgid "Send sunvalley_crop (id from your SunValley crop list), or crop."
+msgstr "sunvalley_crop (உங்கள் SunValley பயிர் பட்டியலின் id) அல்லது crop அனுப்பவும்."
+
+#: .\Traders\services\local_crop.py
+#, python-format
+msgid "Crop %(list_crop_id)s is not on your SunValley crop list."
+msgstr "பயிர் %(list_crop_id)s உங்கள் SunValley பயிர் பட்டியலில் இல்லை."
+
+#: .\Traders\services\local_crop.py
+#, python-format
+msgid ""
+"%(list_crop_display_name)s is %(list_crop_crop_master_name)s, but crop "
+"%(sent_crop_name)s was sent. Send only sunvalley_crop."
+msgstr ""
+"%(list_crop_display_name)s என்பது %(list_crop_crop_master_name)s, ஆனால் "
+"அனுப்பியது %(sent_crop_name)s பயிர். sunvalley_crop மட்டும் அனுப்பவும்."
+
+#: .\Traders\services\local_crop.py
+#, python-format
+msgid ""
+"%(list_crop_display_name)s is %(list_crop_crop_master_name)s, but this sale "
+"is for %(master_crop_name)s."
+msgstr ""
+"%(list_crop_display_name)s என்பது %(list_crop_crop_master_name)s, ஆனால் இந்த "
+"விற்பனை %(master_crop_name)s-க்கானது."
+
+#: .\Traders\services\local_crop.py
+#, python-format
+msgid ""
+"Variety does not match %(list_crop_display_name)s. Send only sunvalley_crop."
+msgstr ""
+"ரகம் %(list_crop_display_name)s உடன் பொருந்தவில்லை. sunvalley_crop மட்டும் அனுப்பவும்."
+
+#: .\Traders\services\local_crop.py
+#, python-format
+msgid "Lot %(lot_id)s is not %(list_crop_display_name)s grade %(grade)s."
+msgstr "லாட் %(lot_id)s, %(list_crop_display_name)s கிரேடு %(grade)s அல்ல."
+
+#: .\Traders\services\settlement_service.py
+msgid "Manual mode requires farmer_allocations"
+msgstr "கைமுறை முறைக்கு farmer_allocations தேவை"
+
+#: .\Traders\services\settlement_service.py
+msgid "Invalid variety"
+msgstr "தவறான ரகம்"
+
+#: .\Traders\services\settlement_service.py
+#, python-format
+msgid "Insufficient stock for grade %(grade)s"
+msgstr "கிரேடு %(grade)s-க்குப் போதுமான இருப்பு இல்லை"
+
+#: .\Traders\services\settlement_service.py
+#, python-format
+msgid "Lot %(lot_id)s insufficient stock"
+msgstr "லாட் %(lot_id)s-ல் போதுமான இருப்பு இல்லை"
+
+#: .\Traders\services\settlement_service.py
+msgid "Insufficient stock"
+msgstr "போதுமான இருப்பு இல்லை"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "No pending settlements found"
+msgstr "நிலுவையிலுள்ள தீர்வுகள் எதுவும் இல்லை"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Bank batch created"
+msgstr "வங்கித் தொகுப்பு உருவாக்கப்பட்டது"
+
+#: .\Traders\views\bank_settlement_views.py
+#: .\Traders\views\farmer_settlement_views.py
+#: .\Traders\views\settlement_views.py
+#: .\harvest\views\cancelled_booking_views.py
+#: .\inventory\views\analytics_views.py .\inventory\views\stock_views.py
+#: .\sunvalley_secretary\serializers\sunvalley_serializers.py
+msgid "Only SunValley admin allowed"
+msgstr "SunValley நிர்வாகிக்கு மட்டுமே அனுமதி"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "batch_id and file required"
+msgstr "batch_id மற்றும் கோப்பு தேவை"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Invalid batch_id"
+msgstr "தவறான batch_id"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Bank reconciliation completed"
+msgstr "வங்கி ஒத்திசைவு முடிந்தது"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Excel file required"
+msgstr "Excel கோப்பு தேவை"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "farmer_settlement_id required"
+msgstr "farmer_settlement_id தேவை"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Invalid settlement"
+msgstr "தவறான தீர்வு"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Already fully paid"
+msgstr "ஏற்கனவே முழுவதும் செலுத்தப்பட்டது"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Invalid amount"
+msgstr "தவறான தொகை"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Duplicate transaction_id"
+msgstr "transaction_id மீண்டும் வந்துள்ளது"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Payment added successfully"
+msgstr "பணம் வெற்றிகரமாகச் சேர்க்கப்பட்டது"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "payment_id required"
+msgstr "payment_id தேவை"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Invalid payment_id"
+msgstr "தவறான payment_id"
+
+#: .\Traders\views\bank_settlement_views.py
+msgid "Transaction updated"
+msgstr "பரிவர்த்தனை புதுப்பிக்கப்பட்டது"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "Invalid farmer settlement id"
+msgstr "தவறான விவசாயி தீர்வு id"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "Payment updated successfully"
+msgstr "பணம் வெற்றிகரமாகப் புதுப்பிக்கப்பட்டது"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "Only admin allowed"
+msgstr "நிர்வாகிக்கு மட்டுமே அனுமதி"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "settlement_id required"
+msgstr "settlement_id தேவை"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "Invalid settlement_id"
+msgstr "தவறான settlement_id"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "Provide farmer_id (query) or x-farmer-id (header)"
+msgstr "farmer_id (query) அல்லது x-farmer-id (header) தரவும்"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "Farmer not found"
+msgstr "விவசாயி கிடைக்கவில்லை"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "farmer_id and date required"
+msgstr "farmer_id மற்றும் தேதி தேவை"
+
+#: .\Traders\views\farmer_settlement_views.py
+#: .\Traders\views\settlement_views.py
+msgid "No settlements found"
+msgstr "தீர்வுகள் எதுவும் கிடைக்கவில்லை"
+
+#: .\Traders\views\farmer_settlement_views.py
+msgid "All crops fully settled for this date"
+msgstr "இந்தத் தேதியின் அனைத்துப் பயிர்களும் முழுமையாகத் தீர்க்கப்பட்டன"
+
+#: .\Traders\views\sale_views.py
+msgid "Only SunValley admin can access sales"
+msgstr "SunValley நிர்வாகி மட்டுமே விற்பனையைப் பார்க்க முடியும்"
+
+#: .\Traders\views\settlement_views.py
+msgid "date and crop_id required"
+msgstr "தேதி மற்றும் crop_id தேவை"
+
+#: .\Traders\views\settlement_views.py
+msgid "Invalid crop_id"
+msgstr "தவறான crop_id"
+
+#: .\Traders\views\settlement_views.py
+msgid "date required"
+msgstr "தேதி தேவை"
+
+#: .\Traders\views\trader_views.py
+msgid "Only SunValley admin can access traders"
+msgstr "SunValley நிர்வாகி மட்டுமே வியாபாரிகளைப் பார்க்க முடியும்"
+
+#: .\Traders\views\trader_views.py
+msgid "Payment recorded successfully"
+msgstr "பணம் வெற்றிகரமாகப் பதிவு செய்யப்பட்டது"
+
+#: .\Traders\views\trader_views.py
+msgid "No data found"
+msgstr "தரவு எதுவும் கிடைக்கவில்லை"
+
+#: .\accounts\authentication.py
+msgid "This phone was removed. Please log in again with OTP."
+msgstr "இந்த ஃபோன் நீக்கப்பட்டது. OTP மூலம் மீண்டும் உள்நுழையவும்."
+
+#: .\accounts\serializers\bank_serializers.py
+msgid "Invalid bank account number."
+msgstr "தவறான வங்கிக் கணக்கு எண்."
+
+#: .\accounts\serializers\farmer_serializers.py
+msgid "This farmer code already exists in selected SunValley"
+msgstr "தேர்ந்தெடுத்த SunValley-இல் இந்த விவசாயி குறியீடு ஏற்கனவே உள்ளது"
+
+#: .\accounts\serializers\farmer_serializers.py
+msgid "Agristack ID must be exactly 11 digits."
+msgstr "Agristack ID சரியாக 11 இலக்கங்கள் இருக்க வேண்டும்."
+
+#: .\accounts\serializers\farmer_serializers.py
+msgid "Pincode must be exactly 6 digits."
+msgstr "பின்கோடு சரியாக 6 இலக்கங்கள் இருக்க வேண்டும்."
+
+#: .\accounts\serializers\farmer_serializers.py
+msgid "Date of birth cannot be in the future."
+msgstr "பிறந்த தேதி எதிர்காலத்தில் இருக்கக்கூடாது."
+
+#: .\accounts\serializers\farmer_serializers.py
+msgid "Selected group does not belong to your SunValley"
+msgstr "தேர்ந்தெடுத்த குழு உங்கள் SunValley-க்குச் சொந்தமானது அல்ல"
+
+#: .\accounts\serializers\login_serializers.py
+msgid "A dot can be used only once."
+msgstr "ஒரு புள்ளியை ஒரு முறை மட்டுமே பயன்படுத்தலாம்."
+
+#: .\accounts\serializers\login_serializers.py
+msgid "MPIN must be 4 to 6 digits."
+msgstr "MPIN 4 முதல் 6 இலக்கங்கள் இருக்க வேண்டும்."
+
+#: .\accounts\serializers\login_serializers.py
+msgid "MPIN is required."
+msgstr "MPIN தேவை."
+
+#: .\accounts\serializers\login_serializers.py
+#: .\accounts\views\password_views.py
+msgid "MPINs do not match."
+msgstr "MPIN-கள் பொருந்தவில்லை."
+
+#: .\accounts\serializers\login_serializers.py
+msgid "Draw a pattern."
+msgstr "ஒரு பேட்டர்னை வரையவும்."
+
+#: .\accounts\serializers\otp_serializers.py
+msgid "OTP must be a 4 digit number."
+msgstr "OTP 4 இலக்க எண்ணாக இருக்க வேண்டும்."
+
+#: .\accounts\serializers\otp_serializers.py
+#, python-brace-format
+msgid "Enter the {length}-digit OTP."
+msgstr "{length} இலக்க OTP-ஐ உள்ளிடவும்."
+
+#: .\accounts\serializers\registration_serializers.py
+msgid ""
+"Your SunValley secretary has already registered this number. Please log in with "
+"OTP."
+msgstr ""
+"உங்கள் SunValley செயலாளர் இந்த எண்ணை ஏற்கனவே பதிவு செய்துள்ளார். OTP மூலம் உள்நுழையவும்."
+
+#: .\accounts\serializers\registration_serializers.py
+#: .\accounts\services\registration_service.py
+msgid "User with this phone number already exists and is verified."
+msgstr "இந்தத் தொலைபேசி எண்ணுடன் பயனர் ஏற்கனவே உள்ளார், சரிபார்க்கப்பட்டுள்ளார்."
+
+#: .\accounts\serializers\registration_serializers.py
+msgid "MPIN and Confirm MPIN do not match."
+msgstr "MPIN மற்றும் உறுதிப்படுத்தும் MPIN பொருந்தவில்லை."
+
+#: .\accounts\serializers\registration_serializers.py
+msgid "Organization is required."
+msgstr "நிறுவனம் தேவை."
+
+#: .\accounts\serializers\registration_serializers.py
+msgid "Invalid organization."
+msgstr "தவறான நிறுவனம்."
+
+#: .\accounts\services\authentication_service.py
+msgid "Phone number does not exist."
+msgstr "தொலைபேசி எண் இல்லை."
+
+#: .\accounts\services\authentication_service.py
+msgid "Invalid MPIN."
+msgstr "MPIN தவறானது."
+
+#: .\accounts\services\authentication_service.py
+#, python-format
+msgid "Cannot log in as %(user_type)s on the %(apk_type)s APK."
+msgstr "%(apk_type)s செயலியில் %(user_type)s ஆக உள்நுழைய முடியாது."
+
+#: .\accounts\services\authentication_service.py
+msgid "Phone number not found."
+msgstr "தொலைபேசி எண் கிடைக்கவில்லை."
+
+#: .\accounts\services\authentication_service.py
+msgid "User is not verified. Please verify your account before resetting MPIN."
+msgstr "பயனர் சரிபார்க்கப்படவில்லை. MPIN-ஐ மீட்டமைக்கும் முன் கணக்கைச் சரிபார்க்கவும்."
+
+#: .\accounts\services\authentication_service.py
+#, python-format
+msgid "Cannot reset MPIN for user_type %(user_user_type)s in farmer app."
+msgstr ""
+"விவசாயி செயலியில் user_type %(user_user_type)s-க்கு MPIN-ஐ மீட்டமைக்க முடியாது."
+
+#: .\accounts\services\authentication_service.py
+#: .\accounts\services\registration_service.py
+msgid "Invalid OTP or phone number."
+msgstr "OTP அல்லது தொலைபேசி எண் தவறு."
+
+#: .\accounts\services\authentication_service.py
+msgid "OTP has expired. Please request a new one."
+msgstr "OTP காலாவதியானது. புதியதைக் கேட்கவும்."
+
+#: .\accounts\services\authentication_service.py
+#: .\accounts\services\otp_service.py
+msgid "User not found."
+msgstr "பயனர் கிடைக்கவில்லை."
+
+#: .\accounts\services\authentication_service.py
+msgid "Please verify the OTP before resetting your MPIN."
+msgstr "MPIN-ஐ மீட்டமைக்கும் முன் OTP-ஐச் சரிபார்க்கவும்."
+
+#: .\accounts\services\exceptions.py
+msgid "Request could not be completed."
+msgstr "கோரிக்கையை முடிக்க முடியவில்லை."
+
+#: .\accounts\services\exceptions.py
+msgid "Failed to send OTP."
+msgstr "OTP அனுப்ப முடியவில்லை."
+
+#: .\accounts\services\farmer_context.py .\harvest\views\admin_views.py
+msgid "Invalid farmer"
+msgstr "தவறான விவசாயி"
+
+#: .\accounts\services\farmer_context.py
+msgid "Admin not linked to SunValley"
+msgstr "நிர்வாகி எந்த SunValley-உடனும் இணைக்கப்படவில்லை"
+
+#: .\accounts\services\farmer_context.py
+msgid "Farmer not in your SunValley"
+msgstr "விவசாயி உங்கள் SunValley-ல் இல்லை"
+
+#: .\accounts\services\farmer_context.py
+msgid "Admin not linked to Organization"
+msgstr "நிர்வாகி எந்த நிறுவனத்துடனும் இணைக்கப்படவில்லை"
+
+#: .\accounts\services\farmer_context.py
+msgid "Farmer not in your Organization"
+msgstr "விவசாயி உங்கள் நிறுவனத்தில் இல்லை"
+
+#: .\accounts\services\farmer_context.py .\farmzone\views\farm_views.py
+#: .\farmzone\views\zone_views.py
+msgid "X-FARMER-ID header is required"
+msgstr "X-FARMER-ID header தேவை"
+
+#: .\accounts\services\farmer_context.py
+msgid "Invalid user role"
+msgstr "தவறான பயனர் பங்கு"
+
+#: .\accounts\services\land_tax_ocr.py
+msgid "Unsupported file type. Upload a PDF or Image."
+msgstr "இந்தக் கோப்பு வகை ஆதரிக்கப்படவில்லை. PDF அல்லது படத்தைப் பதிவேற்றவும்."
+
+#: .\accounts\services\otp_service.py
+msgid "Please wait a minute before requesting another OTP."
+msgstr "இன்னொரு OTP கேட்கும் முன் ஒரு நிமிடம் காத்திருக்கவும்."
+
+#: .\accounts\services\phone_change_service.py
+msgid "This is already your current phone number."
+msgstr "இது ஏற்கனவே உங்கள் தற்போதைய தொலைபேசி எண்."
+
+#: .\accounts\services\phone_change_service.py
+msgid "No phone number change request found."
+msgstr "தொலைபேசி எண் மாற்றக் கோரிக்கை எதுவும் இல்லை."
+
+#: .\accounts\services\phone_change_service.py
+#: .\accounts\services\registration_service.py
+msgid "OTP has expired."
+msgstr "OTP காலாவதியானது."
+
+#: .\accounts\services\phone_change_service.py
+msgid "Invalid OTP."
+msgstr "OTP தவறு."
+
+#: .\accounts\services\registration_service.py
+#, python-format
+msgid ""
+"This phone number is already registered with a different user type "
+"(%(pending_user_type)s)."
+msgstr ""
+"இந்தத் தொலைபேசி எண் வேறு பயனர் வகையில் (%(pending_user_type)s) ஏற்கனவே பதிவு "
+"செய்யப்பட்டுள்ளது."
+
+#: .\accounts\validators.py .\accounts\views\password_views.py
+#: .\accounts\views\registration_views.py
+msgid "Phone number is required."
+msgstr "தொலைபேசி எண் தேவை."
+
+#: .\accounts\validators.py
+msgid "Enter a valid 10-digit Indian mobile number."
+msgstr "சரியான 10 இலக்க இந்திய மொபைல் எண்ணை உள்ளிடவும்."
+
+#: .\accounts\validators.py
+msgid "MPIN must be at least 4 digits."
+msgstr "MPIN குறைந்தது 4 இலக்கங்கள் இருக்க வேண்டும்."
+
+#: .\accounts\validators.py
+msgid "Enter a valid PAN, e.g. ABCDE1234F."
+msgstr "சரியான PAN-ஐ உள்ளிடவும், எ.கா. ABCDE1234F."
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Could not send OTP. Please try again."
+msgstr "OTP அனுப்ப முடியவில்லை. மீண்டும் முயற்சிக்கவும்."
+
+#: .\accounts\views\farmer_login_views.py
+msgid "If this number is registered with a SunValley, an OTP has been sent."
+msgstr "இந்த எண் ஒரு SunValley-ல் பதிவு செய்யப்பட்டிருந்தால், OTP அனுப்பப்பட்டுள்ளது."
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Too many wrong OTPs. Try again in 15 minutes."
+msgstr "தவறான OTP-கள் அதிகம். 15 நிமிடங்களுக்குப் பின் முயற்சிக்கவும்."
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Invalid or expired OTP."
+msgstr "OTP தவறு அல்லது காலாவதியானது."
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Phone verified. Enter your MPIN or pattern to continue."
+msgstr "ஃபோன் சரிபார்க்கப்பட்டது. தொடர உங்கள் MPIN அல்லது பேட்டர்னை உள்ளிடவும்."
+
+#: .\accounts\views\farmer_login_views.py
+msgid "For your safety, verify with OTP before setting a lock."
+msgstr "உங்கள் பாதுகாப்புக்காக, லாக் அமைக்கும் முன் OTP மூலம் சரிபார்க்கவும்."
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Saved."
+msgstr "சேமிக்கப்பட்டது."
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Too many failed attempts. Try again in 15 minutes, or use Forgot MPIN."
+msgstr ""
+"பல முயற்சிகள் தோல்வி. 15 நிமிடங்களுக்குப் பின் முயற்சிக்கவும், அல்லது 'MPIN "
+"மறந்துவிட்டது' பயன்படுத்தவும்."
+
+#: .\accounts\views\farmer_login_views.py
+#, python-format
+msgid "%(field)s is required."
+msgstr "%(field)s தேவை."
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Too many failed attempts. Try again in 15 minutes, or log in with OTP."
+msgstr ""
+"பல முயற்சிகள் தோல்வி. 15 நிமிடங்களுக்குப் பின் முயற்சிக்கவும், அல்லது OTP மூலம் "
+"உள்நுழையவும்."
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Please verify this phone with OTP."
+msgstr "இந்த ஃபோனை OTP மூலம் சரிபார்க்கவும்."
+
+#: .\accounts\views\farmer_login_views.py
+msgid "Phone removed. It will need OTP next time."
+msgstr "ஃபோன் நீக்கப்பட்டது. அடுத்த முறை OTP தேவைப்படும்."
+
+#: .\accounts\views\language_views.py
+#, python-format
+msgid "Choose one of these languages: %(codes)s."
+msgstr "இந்த மொழிகளில் ஒன்றைத் தேர்ந்தெடுக்கவும்: %(codes)s."
+
+#: .\accounts\views\language_views.py
+msgid "Language saved."
+msgstr "மொழி சேமிக்கப்பட்டது."
+
+#: .\accounts\views\login_views.py
+msgid "User is not verified. Please verify OTP."
+msgstr "பயனர் சரிபார்க்கப்படவில்லை. OTP-ஐச் சரிபார்க்கவும்."
+
+#: .\accounts\views\login_views.py
+msgid "Login successful"
+msgstr "உள்நுழைவு வெற்றி"
+
+#: .\accounts\views\login_views.py
+msgid "Logged out successfully!"
+msgstr "வெற்றிகரமாக வெளியேறினீர்கள்!"
+
+#: .\accounts\views\login_views.py .\notifications\views.py
+msgid "fcm_token is required"
+msgstr "fcm_token தேவை"
+
+#: .\accounts\views\login_views.py
+msgid "FCM token updated successfully"
+msgstr "FCM டோக்கன் வெற்றிகரமாகப் புதுப்பிக்கப்பட்டது"
+
+#: .\accounts\views\password_views.py .\accounts\views\phone_change_views.py
+msgid "OTP sent successfully."
+msgstr "OTP வெற்றிகரமாக அனுப்பப்பட்டது."
+
+#: .\accounts\views\password_views.py
+msgid "OTP verified successfully."
+msgstr "OTP வெற்றிகரமாகச் சரிபார்க்கப்பட்டது."
+
+#: .\accounts\views\password_views.py
+msgid "New MPIN and Confirm MPIN are required."
+msgstr "புதிய MPIN மற்றும் உறுதிப்படுத்தும் MPIN தேவை."
+
+#: .\accounts\views\password_views.py
+msgid "MPIN reset successfully."
+msgstr "MPIN வெற்றிகரமாக மீட்டமைக்கப்பட்டது."
+
+#: .\accounts\views\password_views.py
+msgid "OTP resent successfully."
+msgstr "OTP மீண்டும் அனுப்பப்பட்டது."
+
+#: .\accounts\views\phone_change_views.py
+msgid "Phone number updated successfully."
+msgstr "தொலைபேசி எண் வெற்றிகரமாகப் புதுப்பிக்கப்பட்டது."
+
+#: .\accounts\views\profile_views.py
+#, python-format
+msgid "OCR processing failed: %(exc)s"
+msgstr "OCR செயலாக்கம் தோல்வியடைந்தது: %(exc)s"
+
+#: .\accounts\views\profile_views.py
+msgid "Profile updated successfully."
+msgstr "சுயவிவரம் வெற்றிகரமாகப் புதுப்பிக்கப்பட்டது."
+
+#: .\accounts\views\registration_views.py
+msgid "OTP resent successfully. Please verify the OTP to complete sign-up."
+msgstr "OTP மீண்டும் அனுப்பப்பட்டது. பதிவை முடிக்க OTP-ஐச் சரிபார்க்கவும்."
+
+#: .\accounts\views\registration_views.py
+msgid "OTP sent successfully. Please verify the OTP to complete sign-up."
+msgstr "OTP வெற்றிகரமாக அனுப்பப்பட்டது. பதிவை முடிக்க OTP-ஐச் சரிபார்க்கவும்."
+
+#: .\accounts\views\registration_views.py
+msgid "OTP verified successfully. Account created."
+msgstr "OTP சரிபார்க்கப்பட்டது. கணக்கு உருவாக்கப்பட்டது."
+
+#: .\crop_clinic\serializers\alert_serializers.py
+msgid "Issue pattern not found or inactive"
+msgstr "பிரச்சினை முறை கிடைக்கவில்லை அல்லது செயலில் இல்லை"
+
+#: .\crop_clinic\serializers\query_serializers.py
+msgid "At least one of text or media is required."
+msgstr "உரை அல்லது மீடியாவில் குறைந்தது ஒன்று தேவை."
+
+#: .\crop_clinic\serializers\query_serializers.py
+msgid "Text description (title or description) is required for AI analysis."
+msgstr "AI பகுப்பாய்வுக்கு உரை விவரம் (தலைப்பு அல்லது விளக்கம்) தேவை."
+
+#: .\crop_clinic\serializers\query_serializers.py
+msgid "Select a farm to choose a zone or sub zone, or send only the crop."
+msgstr ""
+"மண்டலம் அல்லது துணை மண்டலத்தைத் தேர்ந்தெடுக்க ஒரு பண்ணையைத் தேர்ந்தெடுக்கவும், அல்லது பயிரை "
+"மட்டும் அனுப்பவும்."
+
+#: .\crop_clinic\serializers\query_serializers.py
+msgid "At least one of question, voice, or image is required."
+msgstr "கேள்வி, குரல், படம் இவற்றில் குறைந்தது ஒன்று தேவை."
+
+#: .\crop_clinic\services\gemini_service.py
+msgid "Issue"
+msgstr "பிரச்சினை"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "%(severity)s: %(category)s Detected"
+msgstr "%(severity)s: %(category)s கண்டறியப்பட்டது"
+
+#: .\crop_clinic\services\gemini_service.py
+msgid "AI-Detected Pattern Alert"
+msgstr "AI கண்டறிந்த பிரச்சினை எச்சரிக்கை"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Issue: %(issue)s"
+msgstr "பிரச்சினை: %(issue)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Crop: %(crop)s"
+msgstr "பயிர்: %(crop)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Affected farms: %(farms)s"
+msgstr "பாதிக்கப்பட்ட பண்ணைகள்: %(farms)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Location: %(location)s"
+msgstr "இடம்: %(location)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Severity: %(severity_label)s"
+msgstr "தீவிரம்: %(severity_label)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "AI Confidence: %(confidence)s"
+msgstr "AI நம்பகத்தன்மை: %(confidence)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Key Symptoms: %(symptoms)s"
+msgstr "முக்கிய அறிகுறிகள்: %(symptoms)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "First reported: %(first_reported)s"
+msgstr "முதலில் தெரிவிக்கப்பட்டது: %(first_reported)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid ""
+"%(severity)s Alert: %(issue)s detected in %(crop)s across %(farms)s farms."
+msgstr ""
+"%(severity)s எச்சரிக்கை: %(farms)s பண்ணைகளில் %(crop)s பயிரில் %(issue)s "
+"கண்டறியப்பட்டது."
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Area Alert: %(category)s"
+msgstr "பகுதி எச்சரிக்கை: %(category)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "%(crop)s Issue"
+msgstr "%(crop)s பிரச்சினை"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Important Alert for %(crop)s farmers!"
+msgstr "%(crop)s விவசாயிகளுக்கு முக்கிய எச்சரிக்கை!"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Issue Detected: %(issue)s"
+msgstr "கண்டறியப்பட்ட பிரச்சினை: %(issue)s"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Severity: %(severity)s"
+msgstr "தீவிரம்: %(severity)s"
+
+#: .\crop_clinic\services\gemini_service.py
+msgid "Key Symptoms to Watch:"
+msgstr "கவனிக்க வேண்டிய முக்கிய அறிகுறிகள்:"
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid "Please inspect your %(crop)s crops immediately."
+msgstr "உங்கள் %(crop)s பயிர்களை உடனே சரிபார்க்கவும்."
+
+#: .\crop_clinic\services\gemini_service.py
+msgid "Contact our experts if you notice similar symptoms."
+msgstr "இதே அறிகுறிகள் தென்பட்டால் எங்கள் நிபுணர்களைத் தொடர்பு கொள்ளவும்."
+
+#: .\crop_clinic\services\gemini_service.py
+#, python-format
+msgid ""
+"Area alert for %(crop)s: %(issue)s. Affected farms: %(farms)s. Severity: "
+"%(severity)s."
+msgstr ""
+"%(crop)s பகுதி எச்சரிக்கை: %(issue)s. பாதிக்கப்பட்ட பண்ணைகள்: %(farms)s. தீவிரம்: "
+"%(severity)s."
+
+#: .\crop_clinic\services\notification_service.py
+msgid "New Crop Query"
+msgstr "புதிய பயிர் கேள்வி"
+
+#: .\crop_clinic\services\notification_service.py
+#: .\notifications\services\labels.py
+msgid "New crop query"
+msgstr "புதிய பயிர் கேள்வி"
+
+#: .\crop_clinic\services\notification_service.py
+#: .\notifications\services\harvest_triggers.py
+msgid "Farmer"
+msgstr "விவசாயி"
+
+#: .\crop_clinic\services\notification_service.py
+msgid "New Message from Farmer"
+msgstr "விவசாயியிடமிருந்து புதிய செய்தி"
+
+#: .\crop_clinic\services\notification_service.py
+#, python-format
+msgid "Follow-up on %(subject)s"
+msgstr "%(subject)s: தொடர் செய்தி"
+
+#: .\crop_clinic\services\notification_service.py
+msgid "Reply from Crop Expert"
+msgstr "பயிர் நிபுணரின் பதில்"
+
+#: .\crop_clinic\services\notification_service.py
+#: .\notifications\services\sender_labels.py
+msgid "CropClinic Admin"
+msgstr "பயிர் கிளினிக் நிர்வாகி"
+
+#: .\crop_clinic\services\notification_service.py
+msgid "You have a new reply on your crop query."
+msgstr "உங்கள் பயிர் கேள்விக்கு புதிய பதில் வந்துள்ளது."
+
+#: .\crop_clinic\views\admin_alert_views.py
+msgid "Alert already processed"
+msgstr "எச்சரிக்கை ஏற்கனவே கையாளப்பட்டது"
+
+#: .\crop_clinic\views\admin_alert_views.py
+msgid "Alert approved and sent"
+msgstr "எச்சரிக்கை அங்கீகரிக்கப்பட்டு அனுப்பப்பட்டது"
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid "Area alert has already been sent for this issue pattern"
+msgstr "இந்தப் பிரச்சினை முறைக்கு பகுதி எச்சரிக்கை ஏற்கனவே அனுப்பப்பட்டது"
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid "Area-wide alert sent successfully"
+msgstr "பகுதி எச்சரிக்கை வெற்றிகரமாக அனுப்பப்பட்டது"
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid "Issue pattern dismissed successfully"
+msgstr "பிரச்சினை முறை நீக்கப்பட்டது"
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid ""
+"None of the chosen queries has a farm with a location, so the area cannot be "
+"found."
+msgstr ""
+"தேர்ந்தெடுத்த கேள்விகளில் எதற்கும் இடம் உள்ள பண்ணை இல்லை, எனவே பகுதியைக் கண்டறிய முடியாது."
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid "Alert draft cannot be generated for this issue pattern"
+msgstr "இந்தப் பிரச்சினை முறைக்கு எச்சரிக்கை வரைவை உருவாக்க முடியாது"
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid "AI insights are missing for this pattern"
+msgstr "இந்த முறைக்கு AI தகவல்கள் இல்லை"
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid "Notification marked as read"
+msgstr "அறிவிப்பு படித்ததாகக் குறிக்கப்பட்டது"
+
+#: .\crop_clinic\views\admin_issue_views.py
+msgid "Action recorded successfully"
+msgstr "நடவடிக்கை வெற்றிகரமாகப் பதிவு செய்யப்பட்டது"
+
+#: .\crop_clinic\views\admin_issue_views.py
+#, python-format
+msgid "%(updated_count)s notifications marked as read"
+msgstr "%(updated_count)s அறிவிப்புகள் படித்ததாகக் குறிக்கப்பட்டன"
+
+#: .\crop_clinic\views\admin_query_views.py
+#: .\crop_clinic\views\farmer_query_views.py
+#, python-format
+msgid "%(updated)s messages marked as read"
+msgstr "%(updated)s செய்திகள் படித்ததாகக் குறிக்கப்பட்டன"
+
+#: .\crop_clinic\views\admin_query_views.py
+#: .\crop_clinic\views\farmer_query_views.py
+msgid "Query is closed"
+msgstr "கேள்வி மூடப்பட்டது"
+
+#: .\crop_clinic\views\admin_query_views.py
+msgid "Not allowed to reply to this farmer"
+msgstr "இந்த விவசாயிக்குப் பதில் அளிக்க அனுமதி இல்லை"
+
+#: .\crop_clinic\views\admin_query_views.py
+msgid "Not allowed to reply to this farmer."
+msgstr "இந்த விவசாயிக்குப் பதில் அளிக்க அனுமதி இல்லை."
+
+#: .\crop_clinic\views\admin_query_views.py
+msgid "Admin response added"
+msgstr "நிர்வாகி பதில் சேர்க்கப்பட்டது"
+
+#: .\crop_clinic\views\ai_query_views.py
+msgid "AI response generated and saved"
+msgstr "AI பதில் உருவாக்கப்பட்டு சேமிக்கப்பட்டது"
+
+#: .\crop_clinic\views\ai_query_views.py
+msgid "No chat history found"
+msgstr "அரட்டை வரலாறு எதுவும் இல்லை"
+
+#: .\crop_clinic\views\farmer_query_views.py
+msgid "You do not own this query"
+msgstr "இந்தக் கேள்வி உங்களுடையது அல்ல"
+
+#: .\crop_clinic\views\farmer_query_views.py
+msgid "Expert query created successfully"
+msgstr "நிபுணர் கேள்வி வெற்றிகரமாக உருவாக்கப்பட்டது"
+
+#: .\crop_clinic\views\farmer_query_views.py
+msgid "Farmer follow-up added"
+msgstr "விவசாயியின் தொடர் செய்தி சேர்க்கப்பட்டது"
+
+#: .\crops\models\crop.py
+msgid "Variety does not belong to selected crop"
+msgstr "இந்த ரகம் தேர்ந்தெடுத்த பயிருக்குச் சொந்தமானது அல்ல"
+
+#: .\crops\serializers\farmer_crop_serializers.py
+#, python-format
+msgid ""
+"%(type)s is a type of %(main)s. Register %(main)s, then choose %(type)s when "
+"you book."
+msgstr ""
+"%(type)s என்பது %(main)s-இன் ஒரு வகை. முதலில் %(main)s-ஐப் பதிவு செய்து, முன்பதிவு "
+"செய்யும்போது %(type)s-ஐத் தேர்ந்தெடுக்கவும்."
+
+#: .\crops\serializers\farmer_crop_serializers.py
+msgid "Choose a crop from your SunValley list, or 'Other' - not both."
+msgstr "உங்கள் SunValley பட்டியலிலிருந்து ஒரு பயிர், அல்லது 'மற்றவை' - இரண்டும் அல்ல."
+
+#: .\crops\serializers\farmer_crop_serializers.py
+msgid ""
+"Choose a crop from your SunValley list, or pick 'Other' and select from the "
+"master list."
+msgstr ""
+"உங்கள் SunValley பட்டியலிலிருந்து ஒரு பயிரைத் தேர்ந்தெடுக்கவும், அல்லது 'மற்றவை' "
+"தேர்ந்தெடுத்து முதன்மைப் பட்டியலிலிருந்து தேர்ந்தெடுக்கவும்."
+
+#: .\crops\serializers\farmer_crop_serializers.py
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+msgid "This variety does not belong to the selected crop."
+msgstr "இந்த ரகம் தேர்ந்தெடுத்த பயிருக்குச் சொந்தமானது அல்ல."
+
+#: .\crops\serializers\plan_serializers.py
+msgid "No action is set for today"
+msgstr "இன்றைக்கு எந்த வேலையும் அமைக்கப்படவில்லை"
+
+#: .\crops\serializers\plan_serializers.py
+msgid "Upload crop_plan file OR select default_plan."
+msgstr "crop_plan கோப்பைப் பதிவேற்றவும் அல்லது default_plan-ஐத் தேர்ந்தெடுக்கவும்."
+
+#: .\crops\serializers\plan_serializers.py
+msgid "You cannot upload file and select default_plan together."
+msgstr ""
+"கோப்பைப் பதிவேற்றுவதும் default_plan-ஐத் தேர்ந்தெடுப்பதும் ஒன்றாகச் செய்ய முடியாது."
+
+#: .\crops\services\crop_plan_service.py
+msgid "Crop not found."
+msgstr "பயிர் கிடைக்கவில்லை."
+
+#: .\crops\services\crop_service.py .\harvest\services\booking_service.py
+#: .\harvest\views\farmer_views.py
+msgid "Crop not found"
+msgstr "பயிர் கிடைக்கவில்லை"
+
+#: .\crops\services\crop_service.py
+msgid "Not found"
+msgstr "கிடைக்கவில்லை"
+
+#: .\crops\services\crop_service.py
+msgid ""
+"This crop is on a SunValley crop list, so it cannot be deleted. Remove it from "
+"those lists first."
+msgstr ""
+"இந்தப் பயிர் ஒரு SunValley பயிர் பட்டியலில் உள்ளது, எனவே நீக்க முடியாது. முதலில் அந்தப் "
+"பட்டியல்களிலிருந்து நீக்கவும்."
+
+#: .\crops\services\crop_switch.py
+#, python-format
+msgid ""
+"This crop has %(bookings)s harvest booking(s) and %(settlements)s payment "
+"record(s), so it cannot be deleted (old data is kept). Edit it instead, for "
+"example pick the SunValley list crop."
+msgstr ""
+"இந்தப் பயிருக்கு %(bookings)s அறுவடை முன்பதிவுகளும் %(settlements)s பணப் பதிவுகளும் "
+"உள்ளன, எனவே நீக்க முடியாது (பழைய தரவு வைக்கப்படும்). பதிலாகத் திருத்தவும், உதாரணமாக "
+"SunValley பட்டியல் பயிரைத் தேர்ந்தெடுக்கவும்."
+
+#: .\crops\services\crop_switch.py
+#, python-format
+msgid ""
+"You already have this crop (%(clash_crop_name)s). Book with that one, or "
+"delete it first if it has no bookings."
+msgstr ""
+"உங்களிடம் இந்தப் பயிர் ஏற்கனவே உள்ளது (%(clash_crop_name)s). அதைக் கொண்டு முன்பதிவு "
+"செய்யவும், அல்லது முன்பதிவுகள் இல்லையென்றால் முதலில் அதை நீக்கவும்."
+
+#: .\crops\services\crop_switch.py
+msgid "This crop is no longer on your SunValley list."
+msgstr "இந்தப் பயிர் இப்போது உங்கள் SunValley பட்டியலில் இல்லை."
+
+#: .\crops\services\plan_excel.py
+msgid ""
+"Could not read the crop plan file. Upload an Excel file with Day, Stage and "
+"Action columns."
+msgstr ""
+"பயிர் திட்டக் கோப்பைப் படிக்க முடியவில்லை. Day, Stage, Action நெடுவரிசைகள் உள்ள Excel "
+"கோப்பைப் பதிவேற்றவும்."
+
+#: .\crops\services\plan_row_service.py .\crops\views\plan_views.py
+msgid "user_crop_plan_id is required."
+msgstr "user_crop_plan_id தேவை."
+
+#: .\crops\services\plan_row_service.py
+msgid "Provide either row_id, row_number, date, or day."
+msgstr "row_id, row_number, தேதி அல்லது நாள் இவற்றில் ஒன்றைத் தரவும்."
+
+#: .\crops\services\plan_row_service.py
+msgid "Invalid row_number."
+msgstr "தவறான row_number."
+
+#: .\crops\services\plan_row_service.py
+msgid "Invalid row_number format."
+msgstr "row_number வடிவம் தவறு."
+
+#: .\crops\views\crop_views.py .\harvest\views\admin_views.py
+msgid "Crop deleted successfully"
+msgstr "பயிர் வெற்றிகரமாக நீக்கப்பட்டது"
+
+#: .\crops\views\crop_views.py
+msgid "This crop is not on your SunValley list."
+msgstr "இந்தப் பயிர் உங்கள் SunValley பட்டியலில் இல்லை."
+
+#: .\crops\views\crop_views.py
+msgid "zone_id parameter is required."
+msgstr "zone_id அளவுரு தேவை."
+
+#: .\crops\views\master_views.py
+msgid "Crop Deleted successfully"
+msgstr "பயிர் வெற்றிகரமாக நீக்கப்பட்டது"
+
+#: .\crops\views\master_views.py
+msgid "crop_master_id is required"
+msgstr "crop_master_id தேவை"
+
+#: .\crops\views\plan_views.py
+msgid "Crop plan not found"
+msgstr "பயிர் திட்டம் கிடைக்கவில்லை"
+
+#: .\crops\views\plan_views.py
+msgid "Crop plan deleted successfully"
+msgstr "பயிர் திட்டம் வெற்றிகரமாக நீக்கப்பட்டது"
+
+#: .\farmzone\serializers\soil_serializers.py .\farmzone\views\soil_views.py
+msgid ""
+"Soil test already exists for this user, zone and crop. Please delete it "
+"before uploading a new one."
+msgstr ""
+"இந்தப் பயனர், மண்டலம், பயிருக்கு மண் பரிசோதனை ஏற்கனவே உள்ளது. புதியதைப் பதிவேற்றும் முன் "
+"அதை நீக்கவும்."
+
+#: .\farmzone\views\farm_views.py
+msgid "id query parameter is required"
+msgstr "id query அளவுரு தேவை"
+
+#: .\farmzone\views\farm_views.py
+msgid "Farm not found or not owned by you"
+msgstr "பண்ணை கிடைக்கவில்லை அல்லது உங்களுடையது அல்ல"
+
+#: .\farmzone\views\farm_views.py .\farmzone\views\zone_views.py
+msgid "GeoJSON data is required"
+msgstr "GeoJSON தரவு தேவை"
+
+#: .\farmzone\views\farm_views.py
+#, python-format
+msgid "unsupported geometry type: %(geometry_geom_type)s"
+msgstr "ஆதரிக்கப்படாத வடிவ வகை: %(geometry_geom_type)s"
+
+#: .\farmzone\views\farm_views.py
+#, python-format
+msgid "Unsupported geometry type: %(geometry_geom_type)s"
+msgstr "ஆதரிக்கப்படாத வடிவ வகை: %(geometry_geom_type)s"
+
+#: .\farmzone\views\soil_views.py
+msgid "You cannot update this soil test."
+msgstr "இந்த மண் பரிசோதனையைப் புதுப்பிக்க முடியாது."
+
+#: .\farmzone\views\soil_views.py
+msgid "You cannot delete this soil test."
+msgstr "இந்த மண் பரிசோதனையை நீக்க முடியாது."
+
+#: .\farmzone\views\weather_views.py
+msgid "Farm ID is required"
+msgstr "பண்ணை ID தேவை"
+
+#: .\farmzone\views\weather_views.py
+msgid "Farm not found"
+msgstr "பண்ணை கிடைக்கவில்லை"
+
+#: .\farmzone\views\weather_views.py
+msgid "Image fetched"
+msgstr "படம் பெறப்பட்டது"
+
+#: .\farmzone\views\zone_views.py
+#, python-format
+msgid "Unsupported geometry type: %(geometry_geom_type)s. Expected Polygon."
+msgstr "ஆதரிக்கப்படாத வடிவ வகை: %(geometry_geom_type)s. Polygon எதிர்பார்க்கப்பட்டது."
+
+#: .\farmzone\views\zone_views.py
+msgid "Farm is required"
+msgstr "பண்ணை தேவை"
+
+#: .\farmzone\views\zone_views.py
+msgid "Invalid farm"
+msgstr "தவறான பண்ணை"
+
+#: .\farmzone\views\zone_views.py
+msgid "You cannot add zone to this farm"
+msgstr "இந்தப் பண்ணையில் மண்டலம் சேர்க்க முடியாது"
+
+#: .\farmzone\views\zone_views.py
+msgid "zone and boundary are required"
+msgstr "மண்டலமும் எல்லையும் தேவை"
+
+#: .\farmzone\views\zone_views.py
+msgid "Invalid zone"
+msgstr "தவறான மண்டலம்"
+
+#: .\farmzone\views\zone_views.py
+msgid "You cannot add subzone to this zone"
+msgstr "இந்த மண்டலத்தில் துணை மண்டலம் சேர்க்க முடியாது"
+
+#: .\farmzone\views\zone_views.py
+msgid "SubZone boundary must be fully inside Zone boundary"
+msgstr "துணை மண்டல எல்லை முழுவதும் மண்டல எல்லைக்குள் இருக்க வேண்டும்"
+
+#: .\harvest\serializers.py
+msgid "Selected variety does not belong to crop"
+msgstr "தேர்ந்தெடுத்த ரகம் இந்தப் பயிருக்குச் சொந்தமானது அல்ல"
+
+#: .\harvest\serializers.py
+msgid "Farmer not mapped to SunValley"
+msgstr "விவசாயி எந்த SunValley-லும் இல்லை"
+
+#: .\harvest\serializers.py
+msgid "Harvest already submitted today"
+msgstr "இன்றைய அறுவடை ஏற்கனவே சமர்ப்பிக்கப்பட்டது"
+
+#: .\harvest\serializers.py
+msgid "Only SunValley admins can submit offline harvest"
+msgstr "SunValley நிர்வாகிகள் மட்டுமே ஆஃப்லைன் அறுவடையைச் சமர்ப்பிக்க முடியும்"
+
+#: .\harvest\serializers.py
+msgid "Invalid farmer_id"
+msgstr "தவறான farmer_id"
+
+#: .\harvest\serializers.py
+msgid "Farmer does not belong to your SunValley"
+msgstr "விவசாயி உங்கள் SunValley-ஐச் சேர்ந்தவர் அல்ல"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "%(field)s must be a number"
+msgstr "%(field)s ஒரு எண்ணாக இருக்க வேண்டும்"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "%(field)s must be more than 0"
+msgstr "%(field)s 0-ஐ விட அதிகமாக இருக்க வேண்டும்"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "%(field)s is too large"
+msgstr "%(field)s மிகப் பெரியது"
+
+#: .\harvest\services\booking_service.py
+msgid "grade is required"
+msgstr "கிரேடு தேவை"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "grade can be at most %(rules_grade_max_length)s characters"
+msgstr "கிரேடு அதிகபட்சம் %(rules_grade_max_length)s எழுத்துகள் இருக்கலாம்"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "bunch_count is required for %(name)s"
+msgstr "%(name)s-க்கு bunch_count தேவை"
+
+#: .\harvest\services\booking_service.py
+msgid "bunch_count is required for banana"
+msgstr "வாழைக்கு bunch_count தேவை"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid ""
+"%(name)s is booked by weight. Send expected_quantity (kg), not bunch_count"
+msgstr ""
+"%(name)s எடையின்படி முன்பதிவு செய்யப்படுகிறது. bunch_count அல்ல, "
+"expected_quantity (kg) அனுப்பவும்"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "expected_quantity is required for %(name)s"
+msgstr "%(name)s-க்கு expected_quantity தேவை"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Send bunch_count (bunches) or expected_quantity (kg) for %(name)s"
+msgstr ""
+"%(name)s-க்கு bunch_count (குலைகள்) அல்லது expected_quantity (kg) அனுப்பவும்"
+
+#: .\harvest\services\booking_service.py .\harvest\views\farmer_views.py
+msgid "crop is required"
+msgstr "பயிர் தேவை"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Crop master %(master_crop_id)s not registered by farmer"
+msgstr "முதன்மைப் பயிர் %(master_crop_id)s விவசாயியால் பதிவு செய்யப்படவில்லை"
+
+#: .\harvest\services\booking_service.py .\harvest\views\admin_views.py
+#, python-format
+msgid "Invalid variety %(variety_id)s for selected crop"
+msgstr "தேர்ந்தெடுத்த பயிருக்கு ரகம் %(variety_id)s தவறானது"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid ""
+"Register %(item_parent_display_name)s first, then book %(item_display_name)s"
+msgstr ""
+"முதலில் %(item_parent_display_name)s-ஐப் பதிவு செய்யவும், பிறகு "
+"%(item_display_name)s-ஐ முன்பதிவு செய்யவும்"
+
+#: .\harvest\services\quick_entry_crops.py
+#, python-format
+msgid ""
+"%(crop_name)s is not on your SunValley crop list. Only SunValley list crops can be sold "
+"through SunValley. Add it to the SunValley crop list first. Nothing was saved."
+msgstr "%(crop_name)s உங்கள் SunValley பயிர் பட்டியலில் இல்லை. SunValley பட்டியலில் உள்ள பயிர்களை மட்டுமே SunValley மூலம் விற்க முடியும். முதலில் இதை SunValley பயிர் பட்டியலில் சேர்க்கவும். எதுவும் சேமிக்கப்படவில்லை."
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Crop %(sunvalley_crop_id)s is not on your SunValley list"
+msgstr "பயிர் %(sunvalley_crop_id)s உங்கள் SunValley பட்டியலில் இல்லை"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Register %(parent_display_name)s first, then book %(item_display_name)s"
+msgstr ""
+"முதலில் %(parent_display_name)s-ஐப் பதிவு செய்யவும், பிறகு %(item_display_name)s-"
+"ஐ முன்பதிவு செய்யவும்"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Register %(item_local_name)s first, then book it"
+msgstr "முதலில் %(item_local_name)s-ஐப் பதிவு செய்யவும், பிறகு முன்பதிவு செய்யவும்"
+
+#: .\harvest\services\booking_service.py
+msgid "this crop"
+msgstr "இந்தப் பயிர்"
+
+#: .\harvest\services\booking_service.py .\harvest\views\admin_views.py
+msgid "each crop must be an object"
+msgstr "ஒவ்வொரு பயிரும் ஒரு object ஆக இருக்க வேண்டும்"
+
+#: .\harvest\services\booking_service.py
+msgid "Farmer is not assigned to any SunValley or Organization"
+msgstr "விவசாயி எந்த SunValley-லும் நிறுவனத்திலும் இல்லை"
+
+#: .\harvest\services\booking_service.py
+msgid "crops must be non-empty list"
+msgstr "crops வெறுமையற்ற பட்டியலாக இருக்க வேண்டும்"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Crop %(hc_id)s is cancelled"
+msgstr "பயிர் %(hc_id)s ரத்து செய்யப்பட்டது"
+
+#: .\harvest\services\booking_service.py .\harvest\views\verify_views.py
+#, python-format
+msgid "Crop %(hc_id)s already verified"
+msgstr "பயிர் %(hc_id)s ஏற்கனவே சரிபார்க்கப்பட்டது"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Editing closed at %(describe_deadline)s"
+msgstr "திருத்தும் நேரம் %(describe_deadline)s-க்கு முடிந்தது"
+
+#: .\harvest\services\booking_service.py .\harvest\views\admin_views.py
+msgid "crops list required"
+msgstr "crops பட்டியல் தேவை"
+
+#: .\harvest\services\booking_service.py
+msgid "Duplicate crop in request"
+msgstr "கோரிக்கையில் ஒரே பயிர் இரண்டு முறை உள்ளது"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Invalid harvest_crop_id %(harvest_crop_id)s"
+msgstr "தவறான harvest_crop_id %(harvest_crop_id)s"
+
+#: .\harvest\services\booking_service.py
+msgid "sunvalley_crop, crop or harvest_crop_id required"
+msgstr "sunvalley_crop, crop அல்லது harvest_crop_id தேவை"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Crop %(hc_id)s is already cancelled"
+msgstr "பயிர் %(hc_id)s ஏற்கனவே ரத்து செய்யப்பட்டது"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Crop %(hc_id)s already verified, it cannot be cancelled"
+msgstr "பயிர் %(hc_id)s ஏற்கனவே சரிபார்க்கப்பட்டது, ரத்து செய்ய முடியாது"
+
+#: .\harvest\services\booking_service.py
+msgid "Verified harvest cannot be cancelled"
+msgstr "சரிபார்க்கப்பட்ட அறுவடையை ரத்து செய்ய முடியாது"
+
+#: .\harvest\services\booking_service.py
+msgid "Nothing to cancel"
+msgstr "ரத்து செய்ய எதுவும் இல்லை"
+
+#: .\harvest\services\booking_service.py
+#, python-format
+msgid "Cancelling closed at %(describe_deadline)s"
+msgstr "ரத்து செய்யும் நேரம் %(describe_deadline)s-க்கு முடிந்தது"
+
+#: .\harvest\views\admin_views.py .\harvest\views\booking_views.py
+#: .\harvest\views\farmer_views.py .\harvest\views\verify_views.py
+msgid "Harvest not found"
+msgstr "அறுவடை கிடைக்கவில்லை"
+
+#: .\harvest\views\admin_views.py
+msgid "Harvest crop not found"
+msgstr "அறுவடைப் பயிர் கிடைக்கவில்லை"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid "Harvest crop %(harvest_crop_id)s not found"
+msgstr "அறுவடைப் பயிர் %(harvest_crop_id)s கிடைக்கவில்லை"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid "Crop %(master_crop_id)s not registered by farmer"
+msgstr "பயிர் %(master_crop_id)s விவசாயியால் பதிவு செய்யப்படவில்லை"
+
+#: .\harvest\views\admin_views.py
+msgid "Crop already exists in harvest"
+msgstr "பயிர் ஏற்கனவே அறுவடையில் உள்ளது"
+
+#: .\harvest\views\admin_views.py
+msgid "Harvest updated successfully"
+msgstr "அறுவடை வெற்றிகரமாகப் புதுப்பிக்கப்பட்டது"
+
+#: .\harvest\views\admin_views.py
+msgid "Harvest deleted successfully"
+msgstr "அறுவடை வெற்றிகரமாக நீக்கப்பட்டது"
+
+#: .\harvest\views\admin_views.py
+msgid "farmer_id & harvest_date required"
+msgstr "farmer_id மற்றும் harvest_date தேவை"
+
+#: .\harvest\views\admin_views.py
+msgid "Harvest saved successfully"
+msgstr "அறுவடை வெற்றிகரமாகச் சேமிக்கப்பட்டது"
+
+#: .\harvest\views\admin_views.py
+msgid "Unauthorized"
+msgstr "அனுமதி இல்லை"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid ""
+"%(farmer_name)s is a farmer of %(profile_sunvalley_name)s, not of your SunValley. "
+"Nothing was saved."
+msgstr ""
+"%(farmer_name)s %(profile_sunvalley_name)s-ன் விவசாயி, உங்கள் SunValley-ன் விவசாயி அல்ல. "
+"எதுவும் சேமிக்கப்படவில்லை."
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid ""
+"%(harvest_farmer_name)s's harvest on %(harvest_harvest_date)s (harvest "
+"%(harvest_id)s) belongs to %(owner)s, not to your SunValley. Nothing was saved."
+msgstr ""
+"%(harvest_harvest_date)s அன்று %(harvest_farmer_name)s-ன் அறுவடை (அறுவடை "
+"%(harvest_id)s) %(owner)s-க்குச் சொந்தமானது, உங்கள் SunValley-க்கு அல்ல. எதுவும் "
+"சேமிக்கப்படவில்லை."
+
+#: .\harvest\views\admin_views.py
+msgid "crop required"
+msgstr "பயிர் தேவை"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid "Crop %(master_crop_id)s not registered"
+msgstr "பயிர் %(master_crop_id)s பதிவு செய்யப்படவில்லை"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid "Invalid variety %(variety_id)s for Banana"
+msgstr "வாழைக்கு ரகம் %(variety_id)s தவறானது"
+
+#: .\harvest\views\admin_views.py .\harvest\views\farmer_views.py
+msgid "Invalid date format. Use YYYY-MM-DD"
+msgstr "தேதி வடிவம் தவறு. YYYY-MM-DD பயன்படுத்தவும்"
+
+#: .\harvest\views\admin_views.py
+msgid "harvest_crop_id required"
+msgstr "harvest_crop_id தேவை"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid ""
+"Crop %(hc_id)s is a booking that is not weighed yet. Use harvest/admin/"
+"verify/ for it."
+msgstr ""
+"பயிர் %(hc_id)s இன்னும் எடை போடப்படாத முன்பதிவு. அதற்கு harvest/admin/verify/ "
+"பயன்படுத்தவும்."
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid "Invalid number for crop %(hc_id)s"
+msgstr "பயிர் %(hc_id)s-க்குத் தவறான எண்"
+
+#: .\harvest\views\admin_views.py
+#, python-format
+msgid "Crop %(hc_id)s is already (partly) sold, so it cannot be deleted"
+msgstr "பயிர் %(hc_id)s ஏற்கனவே (பகுதியாக) விற்கப்பட்டது, எனவே நீக்க முடியாது"
+
+#: .\harvest\views\booking_views.py
+#, python-format
+msgid "%(field)s must be YYYY-MM-DD"
+msgstr "%(field)s YYYY-MM-DD வடிவத்தில் இருக்க வேண்டும்"
+
+#: .\harvest\views\booking_views.py
+msgid "Booking cancelled"
+msgstr "முன்பதிவு ரத்து செய்யப்பட்டது"
+
+#: .\harvest\views\booking_views.py
+#, python-format
+msgid "status must be one of %(sale_statuses)s"
+msgstr "status இவற்றில் ஒன்றாக இருக்க வேண்டும்: %(sale_statuses)s"
+
+#: .\harvest\views\farmer_list_views.py .\harvest\views\forecast_views.py
+#: .\harvest\views\graph_views.py
+msgid "date query param required (YYYY-MM-DD)"
+msgstr "date query அளவுரு தேவை (YYYY-MM-DD)"
+
+#: .\harvest\views\farmer_views.py
+msgid "filter must be 'upcoming' or 'future'"
+msgstr "filter 'upcoming' அல்லது 'future' ஆக இருக்க வேண்டும்"
+
+#: .\harvest\views\farmer_views.py
+msgid "No harvest found for this date"
+msgstr "இந்தத் தேதியில் அறுவடை எதுவும் இல்லை"
+
+#: .\harvest\views\farmer_views.py
+msgid "harvest_date required"
+msgstr "harvest_date தேவை"
+
+#: .\harvest\views\farmer_views.py
+msgid "Crops added successfully"
+msgstr "பயிர்கள் வெற்றிகரமாகச் சேர்க்கப்பட்டன"
+
+#: .\harvest\views\farmer_views.py
+msgid "Crop updated successfully"
+msgstr "பயிர் வெற்றிகரமாகப் புதுப்பிக்கப்பட்டது"
+
+#: .\harvest\views\farmer_views.py
+msgid "Crops updated successfully"
+msgstr "பயிர்கள் வெற்றிகரமாகப் புதுப்பிக்கப்பட்டன"
+
+#: .\harvest\views\farmer_views.py
+msgid "Last crop cancelled. Harvest also cancelled"
+msgstr "கடைசிப் பயிர் ரத்து செய்யப்பட்டது. அறுவடையும் ரத்து செய்யப்பட்டது"
+
+#: .\harvest\views\farmer_views.py
+msgid "Crop cancelled successfully"
+msgstr "பயிர் வெற்றிகரமாக ரத்து செய்யப்பட்டது"
+
+#: .\harvest\views\farmer_views.py
+msgid "Harvest cancelled successfully"
+msgstr "அறுவடை வெற்றிகரமாக ரத்து செய்யப்பட்டது"
+
+#: .\harvest\views\forecast_views.py
+msgid "User is not a SunValley admin"
+msgstr "பயனர் SunValley நிர்வாகி அல்ல"
+
+#: .\harvest\views\forecast_views.py
+msgid "Invalid date"
+msgstr "தவறான தேதி"
+
+#: .\harvest\views\forecast_views.py
+msgid "Please provide a valid calendar date in YYYY-MM-DD format"
+msgstr "YYYY-MM-DD வடிவத்தில் சரியான தேதியைத் தரவும்"
+
+#: .\harvest\views\verify_views.py
+msgid "crops required"
+msgstr "crops தேவை"
+
+#: .\harvest\views\verify_views.py
+#, python-format
+msgid "Crop %(harvest_crop_id)s not found"
+msgstr "பயிர் %(harvest_crop_id)s கிடைக்கவில்லை"
+
+#: .\harvest\views\verify_views.py
+#, python-format
+msgid "actual_quantity required for crop %(hc_id)s"
+msgstr "பயிர் %(hc_id)s-க்கு actual_quantity தேவை"
+
+#: .\harvest\views\verify_views.py
+#, python-format
+msgid "bunch_count required for crop %(hc_id)s"
+msgstr "பயிர் %(hc_id)s-க்கு bunch_count தேவை"
+
+#: .\harvest\views\verify_views.py
+#, python-format
+msgid "cut_type required for crop %(hc_id)s"
+msgstr "பயிர் %(hc_id)s-க்கு cut_type தேவை"
+
+#: .\harvest\views\verify_views.py
+#, python-format
+msgid ""
+"Crop %(id)s (%(name)s): send submitted_quantity (kg) when it came loose, or "
+"bunch_count, cut_type and actual_quantity when it came in bunches"
+msgstr ""
+"பயிர் %(id)s (%(name)s): தளர்வாக வந்தால் submitted_quantity (கிலோ) அனுப்பவும், "
+"குலைகளாக வந்தால் bunch_count, cut_type, actual_quantity அனுப்பவும்"
+
+#: .\harvest\views\verify_views.py
+#, python-format
+msgid "submitted_quantity required for crop %(id)s"
+msgstr "பயிர் %(id)s-க்கு submitted_quantity தேவை"
+
+#: .\harvest\views\verify_views.py
+msgid "Crops verified successfully"
+msgstr "பயிர்கள் வெற்றிகரமாகச் சரிபார்க்கப்பட்டன"
+
+#: .\inventory\services\sunvalley_crops.py
+#, python-format
+msgid "Crop %(raw)s is not on your SunValley crop list."
+msgstr "பயிர் %(raw)s உங்கள் SunValley பயிர் பட்டியலில் இல்லை."
+
+#: .\inventory\views\stock_views.py
+#, python-format
+msgid "period must be one of: %(periods)s."
+msgstr "period இவற்றில் ஒன்றாக இருக்க வேண்டும்: %(periods)s."
+
+#: .\inventory\views\stock_views.py
+msgid "Dates must be in YYYY-MM-DD format."
+msgstr "தேதிகள் YYYY-MM-DD வடிவத்தில் இருக்க வேண்டும்."
+
+#: .\inventory\views\stock_views.py
+msgid "date_from must be on or before date_to."
+msgstr "date_from, date_to-க்கு முன்போ அதே நாளோ இருக்க வேண்டும்."
+
+#: .\inventory\views\stock_views.py
+#, python-format
+msgid "Choose a shorter range: at most %(max)s periods."
+msgstr "குறுகிய வரம்பைத் தேர்ந்தெடுக்கவும்: அதிகபட்சம் %(max)s காலங்கள்."
+
+#: .\inventory\views\trash_views.py
+msgid "Lot not found"
+msgstr "லாட் கிடைக்கவில்லை"
+
+#: .\inventory\views\trash_views.py
+msgid "Lot moved to trash"
+msgstr "லாட் குப்பைக்கு நகர்த்தப்பட்டது"
+
+#: .\inventory\views\trash_views.py
+msgid "Lot restored"
+msgstr "லாட் மீட்டெடுக்கப்பட்டது"
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+#, python-format
+msgid "Hi %(name)s"
+msgstr "வணக்கம் %(name)s"
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+msgid "Here’s your crop plan update for today"
+msgstr "இன்றைய உங்கள் பயிர் திட்ட விவரங்கள்"
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+#: .\notifications\management\commands\send_todo_notifications.py
+msgid "Today"
+msgstr "இன்று"
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+#: .\notifications\management\commands\send_todo_notifications.py
+msgid "Tomorrow"
+msgstr "நாளை"
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+msgid "Day After"
+msgstr "நாளை மறுநாள்"
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+#, python-format
+msgid "%(crop)s Needs Attention Today"
+msgstr "%(crop)s இன்று கவனிக்க வேண்டும்"
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+#, python-format
+msgid "You have %(count)s crop plan update(s). Tap to view."
+msgstr "உங்களுக்கு %(count)s பயிர் திட்ட அறிவிப்புகள் உள்ளன. பார்க்க தட்டவும்."
+
+#: .\notifications\management\commands\send_cropplan_notifications.py
+msgid "View Crop Plan"
+msgstr "பயிர் திட்டத்தைப் பார்க்க"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+msgid "Today's Task"
+msgstr "இன்றைய வேலை"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+msgid "Tomorrow's Task Reminder"
+msgstr "நாளைய வேலை நினைவூட்டல்"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+#, python-format
+msgid "Farm: %(name)s"
+msgstr "பண்ணை: %(name)s"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+#, python-format
+msgid "Zone: %(name)s"
+msgstr "மண்டலம்: %(name)s"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+#, python-format
+msgid "Crop: %(name)s"
+msgstr "பயிர்: %(name)s"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+#, python-format
+msgid "Date: %(date)s"
+msgstr "தேதி: %(date)s"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+#, python-format
+msgid "Time: %(time)s"
+msgstr "நேரம்: %(time)s"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+#, python-format
+msgid "Note: %(note)s"
+msgstr "குறிப்பு: %(note)s"
+
+#: .\notifications\management\commands\send_todo_notifications.py
+msgid "View Task"
+msgstr "வேலையைப் பார்க்க"
+
+#: .\notifications\services\harvest_triggers.py
+msgid "New Harvest Submitted"
+msgstr "புதிய அறுவடை சமர்ப்பிக்கப்பட்டது"
+
+#: .\notifications\services\harvest_triggers.py
+#, python-format
+msgid "%(farmer)s submitted harvest for %(date)s."
+msgstr "%(farmer)s %(date)s அன்றைய அறுவடையைச் சமர்ப்பித்தார்."
+
+#: .\notifications\services\harvest_triggers.py
+#, python-format
+msgid "%(farmer)s submitted a harvest."
+msgstr "%(farmer)s ஒரு அறுவடையைச் சமர்ப்பித்தார்."
+
+#: .\notifications\services\harvest_triggers.py
+msgid "Review"
+msgstr "சரிபார்க்க"
+
+#: .\notifications\services\harvest_triggers.py
+msgid "Harvest Verified"
+msgstr "அறுவடை சரிபார்க்கப்பட்டது"
+
+#: .\notifications\services\harvest_triggers.py
+#, python-format
+msgid "Your harvest for %(date)s has been verified."
+msgstr "%(date)s அன்றைய உங்கள் அறுவடை சரிபார்க்கப்பட்டது."
+
+#: .\notifications\services\harvest_triggers.py
+msgid "Your harvest has been verified."
+msgstr "உங்கள் அறுவடை சரிபார்க்கப்பட்டது."
+
+#: .\notifications\services\harvest_triggers.py
+msgid "View"
+msgstr "பார்க்க"
+
+#: .\notifications\services\harvest_triggers.py
+msgid "crop"
+msgstr "பயிர்"
+
+#: .\notifications\services\harvest_triggers.py
+msgid "Payment Received"
+msgstr "பணம் கிடைத்தது"
+
+#: .\notifications\services\harvest_triggers.py
+#, python-format
+msgid "₹%(amount)s credited for %(crop)s."
+msgstr "%(crop)s-க்கு ₹%(amount)s வரவு வைக்கப்பட்டது."
+
+#: .\notifications\services\harvest_triggers.py
+#, python-format
+msgid "₹%(amount)s credited to your account."
+msgstr "உங்கள் கணக்கில் ₹%(amount)s வரவு வைக்கப்பட்டது."
+
+#: .\notifications\services\labels.py
+msgid "New harvest booking"
+msgstr "புதிய அறுவடை முன்பதிவு"
+
+#: .\notifications\services\labels.py
+msgid "New message from farmer"
+msgstr "விவசாயியிடமிருந்து புதிய செய்தி"
+
+#: .\notifications\services\labels.py
+msgid "Harvest verified"
+msgstr "அறுவடை சரிபார்க்கப்பட்டது"
+
+#: .\notifications\services\labels.py
+msgid "Payment received"
+msgstr "பணம் கிடைத்தது"
+
+#: .\notifications\services\labels.py
+msgid "Reply from crop expert"
+msgstr "பயிர் நிபுணரின் பதில்"
+
+#: .\notifications\services\labels.py
+msgid "Crop plan"
+msgstr "பயிர் திட்டம்"
+
+#: .\notifications\services\labels.py
+msgid "Task reminder"
+msgstr "வேலை நினைவூட்டல்"
+
+#: .\notifications\services\labels.py
+msgid "Alert"
+msgstr "எச்சரிக்கை"
+
+#: .\notifications\services\sender_labels.py
+msgid "Admin"
+msgstr "நிர்வாகி"
+
+#: .\notifications\services\sender_labels.py
+msgid "SunValley Admin"
+msgstr "SunValley நிர்வாகி"
+
+#: .\notifications\services\sender_labels.py
+msgid "Organization Admin"
+msgstr "நிறுவன நிர்வாகி"
+
+#: .\notifications\services\sender_labels.py
+msgid "Deputy Manager"
+msgstr "துணை மேலாளர்"
+
+#: .\notifications\services\sender_labels.py
+msgid "Bank Manager"
+msgstr "வங்கி மேலாளர்"
+
+#: .\notifications\views.py
+msgid "page and page_size must be numbers."
+msgstr "page மற்றும் page_size எண்களாக இருக்க வேண்டும்."
+
+#: .\notifications\views.py
+msgid "User with given phone_number not found."
+msgstr "கொடுக்கப்பட்ட phone_number உடைய பயனர் கிடைக்கவில்லை."
+
+#: .\notifications\views.py
+msgid "Authentication credentials were not provided."
+msgstr "உள்நுழைவு விவரங்கள் வழங்கப்படவில்லை."
+
+#: .\notifications\views.py
+msgid "Send the notification id: mark-read/<id>/ or {\"id\": <id>}."
+msgstr "அறிவிப்பின் id-ஐ அனுப்பவும்: mark-read/<id>/ அல்லது {\"id\": <id>}."
+
+#: .\notifications\views.py
+msgid "Notification not found."
+msgstr "அறிவிப்பு கிடைக்கவில்லை."
+
+#: .\notifications\views.py
+msgid "Notification marked as read."
+msgstr "அறிவிப்பு படித்ததாகக் குறிக்கப்பட்டது."
+
+#: .\notifications\views.py
+#, python-format
+msgid "%(updated)s notifications marked as read."
+msgstr "%(updated)s அறிவிப்புகள் படித்ததாகக் குறிக்கப்பட்டன."
+
+#: .\notifications\views.py
+msgid "fcm_token is too long."
+msgstr "fcm_token மிக நீளமானது."
+
+#: .\notifications\views.py
+msgid "Push token saved."
+msgstr "புஷ் டோக்கன் சேமிக்கப்பட்டது."
+
+#: .\notifications\views.py
+msgid "Push token removed."
+msgstr "புஷ் டோக்கன் நீக்கப்பட்டது."
+
+#: .\notifications\views.py
+msgid "Nothing to remove."
+msgstr "நீக்க எதுவும் இல்லை."
+
+#: .\organizations\views\dashboard_views.py
+#: .\organizations\views\farmer_views.py
+#: .\organizations\views\profile_views.py
+msgid "Organization admin profile not found."
+msgstr "நிறுவன நிர்வாகி சுயவிவரம் கிடைக்கவில்லை."
+
+#: .\organizations\views\farmer_views.py
+msgid "Farmer not found."
+msgstr "விவசாயி கிடைக்கவில்லை."
+
+#: .\organizations\views\farmer_views.py
+msgid "Organization admin profile not found"
+msgstr "நிறுவன நிர்வாகி சுயவிவரம் கிடைக்கவில்லை"
+
+#: .\sunvalley_deputymanager\services\deputy_common.py
+#: .\sunvalley_deputymanager\views\dashboard_views.py
+msgid "None of the requested sunvalley_ids are assigned to this deputy manager"
+msgstr "கேட்கப்பட்ட sunvalley_ids எதுவும் இந்தத் துணை மேலாளருக்கு ஒதுக்கப்படவில்லை"
+
+#: .\sunvalley_deputymanager\views\crop_views.py
+#: .\sunvalley_deputymanager\views\farmer_views.py
+#: .\sunvalley_deputymanager\views\harvest_views.py
+#: .\sunvalley_secretary\services\role_service.py
+#, python-format
+msgid "Invalid SunValley id: %(value)s"
+msgstr "தவறான SunValley id: %(value)s"
+
+#: .\sunvalley_deputymanager\views\dashboard_views.py
+msgid "Deputy manager profile not found"
+msgstr "துணை மேலாளர் சுயவிவரம் கிடைக்கவில்லை"
+
+#: .\sunvalley_deputymanager\views\dashboard_views.py
+msgid "No SunValley assigned to this deputy manager"
+msgstr "இந்தத் துணை மேலாளருக்கு SunValley எதுவும் ஒதுக்கப்படவில்லை"
+
+#: .\sunvalley_deputymanager\views\dashboard_views.py
+#, python-format
+msgid "Invalid group_by. Allowed: %(group_by_choices)s"
+msgstr "தவறான group_by. அனுமதிக்கப்பட்டவை: %(group_by_choices)s"
+
+#: .\sunvalley_deputymanager\views\dashboard_views.py
+#, python-format
+msgid "Invalid period. Allowed: %(period_choices)s"
+msgstr "தவறான காலம். அனுமதிக்கப்பட்டவை: %(period_choices)s"
+
+#: .\sunvalley_deputymanager\views\group_views.py
+msgid "SunValley not assigned to this Deputy Manager"
+msgstr "இந்த SunValley இந்தத் துணை மேலாளருக்கு ஒதுக்கப்படவில்லை"
+
+#: .\sunvalley_deputymanager\views\harvest_views.py
+msgid "Harvest not found."
+msgstr "அறுவடை கிடைக்கவில்லை."
+
+#: .\sunvalley_deputymanager\views\harvest_views.py
+msgid "Invalid date. Use YYYY-MM-DD"
+msgstr "தவறான தேதி. YYYY-MM-DD பயன்படுத்தவும்"
+
+#: .\sunvalley_deputymanager\views\trader_views.py
+msgid "Trader not found"
+msgstr "வியாபாரி கிடைக்கவில்லை"
+
+#: .\sunvalley_deputymanager\views\trader_views.py
+msgid "sunvalley_id is not assigned to this deputy manager"
+msgstr "இந்த sunvalley_id இந்தத் துணை மேலாளருக்கு ஒதுக்கப்படவில்லை"
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+msgid "Choose a crop from the master list."
+msgstr "முதன்மைப் பட்டியலிலிருந்து ஒரு பயிரைத் தேர்ந்தெடுக்கவும்."
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+msgid ""
+"Farmers already registered this crop, so only the local name and active flag "
+"can change."
+msgstr ""
+"விவசாயிகள் இந்தப் பயிரை ஏற்கனவே பதிவு செய்துள்ளனர், எனவே உள்ளூர்ப் பெயரும் செயல் நிலையும் "
+"மட்டுமே மாற்ற முடியும்."
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+msgid "Choose a crop from your own SunValley list."
+msgstr "உங்கள் சொந்த SunValley பட்டியலிலிருந்து ஒரு பயிரைத் தேர்ந்தெடுக்கவும்."
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+msgid "A crop cannot be a type of itself."
+msgstr "ஒரு பயிர் தன்னுடைய வகையாக இருக்க முடியாது."
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+#, python-format
+msgid ""
+"%(parent_display_name)s is itself a type of %(parent_parent_display_name)s. "
+"Choose the main crop."
+msgstr ""
+"%(parent_display_name)s தானே %(parent_parent_display_name)s-ன் ஒரு வகை. "
+"முதன்மைப் பயிரைத் தேர்ந்தெடுக்கவும்."
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+#, python-format
+msgid ""
+"%(parent_display_name)s is %(parent_crop_master_name)s, this crop is "
+"%(master_name)s."
+msgstr ""
+"%(parent_display_name)s என்பது %(parent_crop_master_name)s, இந்தப் பயிர் "
+"%(master_name)s."
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+msgid ""
+"A type needs its own variety (e.g. 'Nendran idiv'), so its stock stays "
+"separate."
+msgstr ""
+"ஒரு வகைக்குத் தனி ரகம் தேவை (எ.கா. 'Nendran idiv'), அதனால் அதன் இருப்பு தனியாக "
+"இருக்கும்."
+
+#: .\sunvalley_secretary\serializers\crop_serializers.py
+#, python-format
+msgid "%(instance_display_name)s has its own types, so it cannot be a type."
+msgstr ""
+"%(instance_display_name)s-க்குத் தனி வகைகள் உள்ளன, எனவே அது ஒரு வகையாக இருக்க "
+"முடியாது."
+
+#: .\sunvalley_secretary\serializers\farmer_serializers.py
+msgid "This phone number is already registered."
+msgstr "இந்தத் தொலைபேசி எண் ஏற்கனவே பதிவு செய்யப்பட்டுள்ளது."
+
+#: .\sunvalley_secretary\serializers\farmer_serializers.py
+msgid ""
+"This number has an unfinished sign-up in the farmer app. Ask the farmer to "
+"finish it, or remove the pending sign-up in admin."
+msgstr ""
+"இந்த எண்ணுக்கு விவசாயி செயலியில் முடிக்கப்படாத பதிவு உள்ளது. விவசாயியை அதை முடிக்கச் "
+"சொல்லவும், அல்லது admin-ல் அந்தப் பதிவை நீக்கவும்."
+
+#: .\sunvalley_secretary\serializers\farmer_serializers.py
+msgid "This farmer code is already used in your SunValley."
+msgstr "இந்த விவசாயி குறியீடு உங்கள் SunValley-ல் ஏற்கனவே பயன்படுத்தப்பட்டுள்ளது."
+
+#: .\sunvalley_secretary\serializers\farmer_serializers.py
+msgid "Must be different from the main number."
+msgstr "முதன்மை எண்ணிலிருந்து வேறுபட்டதாக இருக்க வேண்டும்."
+
+#: .\sunvalley_secretary\serializers\sunvalley_serializers.py
+msgid "Group code already exists for this SunValley"
+msgstr "இந்த SunValley-க்கு இந்தக் குழுக் குறியீடு ஏற்கனவே உள்ளது"
+
+#: .\sunvalley_secretary\services\group_service.py
+#: .\sunvalley_secretary\services\role_service.py
+msgid "SunValley not found"
+msgstr "SunValley கிடைக்கவில்லை"
+
+#: .\sunvalley_secretary\services\group_service.py
+msgid "Group not found"
+msgstr "குழு கிடைக்கவில்லை"
+
+#: .\sunvalley_secretary\services\role_service.py
+msgid "User not found"
+msgstr "பயனர் கிடைக்கவில்லை"
+
+#: .\sunvalley_secretary\services\role_service.py
+#, python-format
+msgid "SunValley not found: %(missing)s"
+msgstr "SunValley கிடைக்கவில்லை: %(missing)s"
+
+#: .\sunvalley_secretary\services\role_service.py
+msgid "bank_name is required"
+msgstr "bank_name தேவை"
+
+#: .\sunvalley_secretary\services\secretary_farmer_service.py
+msgid ""
+"That phone number was just used by another registration. "
+"Please check and retry."
+msgstr ""
+"அந்தத் தொலைபேசி எண் இப்போது வேறொரு பதிவில் பயன்படுத்தப்பட்டது. "
+"சரிபார்த்து மீண்டும் முயற்சிக்கவும்."
+
+#: .\sunvalley_secretary\services\secretary_farmer_service.py
+msgid "That phone number is already in use."
+msgstr "அந்தத் தொலைபேசி எண் ஏற்கனவே பயன்பாட்டில் உள்ளது."
+
+#: .\sunvalley_secretary\services\sunvalley_crop_service.py
+msgid "This crop is already in your SunValley list."
+msgstr "இந்தப் பயிர் ஏற்கனவே உங்கள் SunValley பட்டியலில் உள்ளது."
+
+#: .\sunvalley_secretary\views\role_views.py
+msgid "user_id and sunvalley_id required"
+msgstr "user_id மற்றும் sunvalley_id தேவை"
+
+#: .\sunvalley_secretary\views\role_views.py
+msgid "SunValley admin assigned successfully"
+msgstr "SunValley நிர்வாகி வெற்றிகரமாக நியமிக்கப்பட்டார்"
+
+#: .\sunvalley_secretary\views\role_views.py
+msgid "You are not allowed to view deputy managers"
+msgstr "துணை மேலாளர்களைப் பார்க்க உங்களுக்கு அனுமதி இல்லை"
+
+#: .\sunvalley_secretary\views\role_views.py
+msgid "Deputy Manager not found"
+msgstr "துணை மேலாளர் கிடைக்கவில்லை"
+
+#: .\sunvalley_secretary\views\role_views.py
+msgid "user_id is required"
+msgstr "user_id தேவை"
+
+#: .\sunvalley_secretary\views\role_views.py
+msgid "Deputy Manager Assigned"
+msgstr "துணை மேலாளர் நியமிக்கப்பட்டார்"
+
+#: .\sunvalley_secretary\views\role_views.py
+msgid "Bank Manager Assigned"
+msgstr "வங்கி மேலாளர் நியமிக்கப்பட்டார்"
+
+#: .\sunvalley_secretary\views\secretary_views.py
+msgid ""
+"Farmers have this crop, so it was hidden from new registrations instead of "
+"deleted."
+msgstr ""
+"விவசாயிகளிடம் இந்தப் பயிர் உள்ளது, எனவே நீக்குவதற்குப் பதிலாக புதிய பதிவுகளிலிருந்து "
+"மறைக்கப்பட்டது."
+
+#: .\sunvalley_secretary\views\secretary_views.py
+msgid ""
+"Login reset. The farmer must log in with OTP and choose a login method again."
+msgstr ""
+"உள்நுழைவு மீட்டமைக்கப்பட்டது. விவசாயி OTP மூலம் உள்நுழைந்து உள்நுழைவு முறையை மீண்டும் "
+"தேர்ந்தெடுக்க வேண்டும்."
+
+#: .\sunvalley_secretary\views\secretary_views.py
+msgid "booking_cutoff_time must be HH:MM (24 hour), e.g. 06:00"
+msgstr ""
+"booking_cutoff_time HH:MM (24 மணி நேர) வடிவத்தில் இருக்க வேண்டும், எ.கா. 06:00"
+
+#: .\sunvalley_secretary\views\sunvalley_views.py
+msgid "User not linked to any SunValley"
+msgstr "பயனர் எந்த SunValley-உடனும் இணைக்கப்படவில்லை"
+
+#: .\sunvalley_secretary\views\sunvalley_views.py
+msgid "Group deleted successfully"
+msgstr "குழு வெற்றிகரமாக நீக்கப்பட்டது"

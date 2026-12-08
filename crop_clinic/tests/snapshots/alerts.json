@@ -1,0 +1,23 @@
+{
+  "status": 200,
+  "body": [
+    {
+      "id": "<uuid>",
+      "title": "Disease Alert",
+      "crop_name": "Banana",
+      "sent_by_name": "Clinic Admin",
+      "total_recipients": 0,
+      "created_at": "<datetime>",
+      "ai_issue_category": "disease"
+    },
+    {
+      "id": "<uuid>",
+      "title": "Leaf spot alert",
+      "crop_name": "Banana",
+      "sent_by_name": "Clinic Admin",
+      "total_recipients": 0,
+      "created_at": "<datetime>",
+      "ai_issue_category": "disease"
+    }
+  ]
+}
