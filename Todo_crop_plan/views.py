@@ -11,6 +11,8 @@ from django.utils import timezone
 from django.db.models import Q
 from datetime import timedelta, date
 
+from accounts.services.farmer_context import farmer_or_self
+
 from .models import CropPlanTodo
 from .serializers import CropPlanTodoSerializer
 
@@ -35,7 +37,7 @@ class CropPlanTodoListView(generics.ListAPIView):
         return CropPlanTodo.objects.none()
 
     def list(self, request, *args, **kwargs):
-        user = request.user
+        user = farmer_or_self(request)
 
         logger.debug("Params: %s", request.query_params)
 
@@ -119,9 +121,9 @@ class CropPlanTodoCompleteView(generics.UpdateAPIView):
     permission_classes = [permissions.IsAuthenticated]
     lookup_field = "id"
 
-    # Scope lookups to the requesting user's todos only (prevents cross-user access)
+    # Scope lookups to the farmer's todos only (the caller, or X-FARMER-ID for a secretary)
     def get_queryset(self):
-        return CropPlanTodo.objects.filter(user=self.request.user)
+        return CropPlanTodo.objects.filter(user=farmer_or_self(self.request))
 
     def patch(self, request, *args, **kwargs):
         todo = self.get_object()
@@ -194,7 +196,7 @@ class CropPlanTodoByDateView(APIView):
         date_param = request.query_params.get("date")  # expected: YYYY-MM-DD
 
         # Base queryset scoped to the requesting user
-        queryset = CropPlanTodo.objects.filter(user=request.user)
+        queryset = CropPlanTodo.objects.filter(user=farmer_or_self(request))
 
         # Apply date filter if provided; otherwise return all tasks
         if date_param:

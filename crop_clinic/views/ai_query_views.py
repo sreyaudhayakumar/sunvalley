@@ -3,6 +3,7 @@ from django.utils.translation import gettext as _
 from rest_framework import viewsets, status
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
+from accounts.services.farmer_context import farmer_or_self
 from crop_clinic.models import AIQuery
 from crop_clinic.serializers import AIQueryCreateSerializer, AIQueryReadSerializer
 from crop_clinic.services.gemini_service import ask_gemini
@@ -18,7 +19,7 @@ class AIQueryViewSet(viewsets.ModelViewSet):
 
     def get_queryset(self):
 
-        queryset = AIQuery.objects.filter(user=self.request.user)
+        queryset = AIQuery.objects.filter(user=farmer_or_self(self.request))
 
         farm_id = self.request.query_params.get("farm_id")
         crop_id = self.request.query_params.get("crop_id")
@@ -52,7 +53,7 @@ class AIQueryViewSet(viewsets.ModelViewSet):
         2. Call Gemini
         3. Save AI response
         """
-        ai_query = serializer.save(user=self.request.user)
+        ai_query = serializer.save(user=farmer_or_self(self.request))
 
         ai_result = ask_gemini(
             question=ai_query.question,

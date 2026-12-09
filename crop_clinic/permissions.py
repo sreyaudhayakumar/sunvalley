@@ -1,3 +1,4 @@
+from accounts.services.farmer_context import farmer_or_self
 from rest_framework.permissions import BasePermission
 
 
@@ -11,7 +12,7 @@ class IsCropClinicAdmin(BasePermission):
 
 class IsFarmerOwner(BasePermission):
     def has_object_permission(self, request, view, obj):
-        return obj.farmer == request.user
+        return obj.farmer == farmer_or_self(request)
 
 
 class IsSunValleyAdmin(BasePermission):

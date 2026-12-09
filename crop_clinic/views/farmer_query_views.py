@@ -5,6 +5,7 @@ from django.utils import timezone
 from rest_framework import viewsets, status
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
+from accounts.services.farmer_context import farmer_or_self
 from crop_clinic.models import ExpertQuery, QueryResponse
 from rest_framework.exceptions import PermissionDenied, ValidationError
 from crop_clinic.serializers import (
@@ -36,10 +37,11 @@ class FarmerExpertQueryViewSet(viewsets.ModelViewSet):
     def get_queryset(self):
         """
         Used for LIST view.
-        Farmer sees only their own queries, ordered newest first.
+        Farmer sees only their own queries, ordered newest first. A secretary
+        sees the queries of the farmer in X-FARMER-ID.
         Supports ?unread=true to filter queries with unread admin responses.
         """
-        qs = ExpertQuery.objects.filter(farmer=self.request.user).order_by("-created_at")
+        qs = ExpertQuery.objects.filter(farmer=farmer_or_self(self.request)).order_by("-created_at")
         unread = self.request.query_params.get("unread")
         if unread and unread.lower() in ["true", "1", "yes"]:
             qs = qs.filter(responses__sender_type="admin", responses__is_read=False).distinct()
@@ -56,7 +58,7 @@ class FarmerExpertQueryViewSet(viewsets.ModelViewSet):
             return obj
 
         # Farmer must own the query
-        if obj.farmer != self.request.user:
+        if obj.farmer != farmer_or_self(self.request):
             raise PermissionDenied(_("You do not own this query"))
 
         return obj
@@ -68,6 +70,10 @@ class FarmerExpertQueryViewSet(viewsets.ModelViewSet):
         )
         serializer = self.get_serializer(instance)
         return Response(serializer.data)
+
+    def get_serializer_context(self):
+        # Unread counts are the farmer's, also when a secretary acts for them.
+        return {**super().get_serializer_context(), "viewer_type": "farmer"}
 
     def get_serializer_class(self):
         if self.action == "create":
@@ -84,7 +90,7 @@ class FarmerExpertQueryViewSet(viewsets.ModelViewSet):
         # 🔁 Use READ serializer for response
         response_serializer = ExpertQuerySerializer(
             instance,
-            context={"request": request}
+            context=self.get_serializer_context()
         )
 
         return Response(
@@ -118,7 +124,7 @@ class FarmerExpertQueryViewSet(viewsets.ModelViewSet):
         )
 
         expert_query = serializer.save(
-            farmer=self.request.user,
+            farmer=farmer_or_self(self.request),
             crop_stage=crop_stage,
             last_response_by="farmer",
             admin_responded=False,
@@ -204,6 +210,6 @@ class FarmerExpertQueryViewSet(viewsets.ModelViewSet):
     @action(detail=False, methods=["get"])
     def unread_summary(self, request):
         total = QueryResponse.objects.filter(
-            query__farmer=request.user, sender_type="admin", is_read=False
+            query__farmer=farmer_or_self(request), sender_type="admin", is_read=False
         ).count()
         return Response({"unread_count": total})

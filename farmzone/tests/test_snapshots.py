@@ -130,3 +130,14 @@ class FarmzoneSnapshotTests(SnapshotMixin, TestCase):
         kid = created.json().get("id", 0)
         self.snap("api_key_patch", staff.patch(API + f"api-keys/{kid}/", {"is_active": False, "api_key": "new-secret"}, format="json"))
         self.snap("api_key_detail", staff.get(API + f"api-keys/{kid}/"))
+
+    def test_secretary_soil_test(self):
+        """X-FARMER-ID: a secretary uploads a soil test for the farmer; a second upload is the farmer's duplicate."""
+        w = self.w
+        sec = self.client_for(w.admin)
+        hdr = {"HTTP_X_FARMER_ID": str(w.farmer.id)}
+        for name in ("sec_soil_test_upload", "sec_soil_test_duplicate"):
+            report = plan_excel()
+            report.name = "soil-report.xlsx"
+            self.snap(name, sec.post(API + "soil-tests/", {"zone": str(w.zone.id), "crop": w.crop.id, "soil_test": report},
+                                     format="multipart", **hdr))

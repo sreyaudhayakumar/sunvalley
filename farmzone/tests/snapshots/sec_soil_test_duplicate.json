@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "body": {
+    "non_field_errors": [
+      "Soil test already exists for this user, zone and crop. Please delete it before uploading a new one."
+    ]
+  }
+}

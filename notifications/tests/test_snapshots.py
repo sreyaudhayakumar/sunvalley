@@ -60,3 +60,17 @@ class NotificationSnapshotTests(SnapshotMixin, TestCase):
                 self.snap(f"{spelling}_anon_by_phone", anon.get(api, {"phone_number": self.w.farmer.phone_number}))
                 self.snap(f"{spelling}_anon_count_by_phone", anon.get(api + "unread-count/", {"phone_number": "+919822000002"}))
                 self.snap(f"{spelling}_secretary_list", self.client_for(self.w.admin).get(api))
+
+    def test_secretary_farmer_header(self):
+        """X-FARMER-ID: the secretary reads and marks the farmer's notifications; another SunValley gets 403."""
+        api = PREFIXES["short"]
+        hdr = {"HTTP_X_FARMER_ID": str(self.w.farmer.id)}
+        sec = self.client_for(self.w.admin)
+        self.snap("sec_farmer_list", sec.get(api, **hdr))
+        self.snap("sec_farmer_unread_count", sec.get(api + "unread-count/", **hdr))
+        self.snap("sec_farmer_detail", sec.get(api + f"{self.notes[0].id}/", **hdr))
+        self.snap("sec_farmer_mark_read", sec.patch(api + f"mark-read/{self.notes[0].id}/", **hdr))
+        self.snap("sec_farmer_mark_all", sec.post(api + "mark-all-read/", **hdr))
+        self.snap("sec_farmer2_detail", sec.get(api + f"{self.notes[0].id}/", HTTP_X_FARMER_ID=str(self.w.farmer2.id)))
+        other = self.client_for(self.w.other_admin)
+        self.snap("other_sec_farmer_list", other.get(api, **hdr))

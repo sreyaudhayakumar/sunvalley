@@ -1,0 +1,20 @@
+{
+  "status": 201,
+  "body": {
+    "message": "AI response generated and saved",
+    "data": {
+      "id": "<uuid>",
+      "farm": "<uuid>",
+      "farm_name": "Riverside Farm",
+      "zone": "<uuid>",
+      "zone_name": "Zone 1",
+      "subzone": null,
+      "crop": "<id>",
+      "question": "Why yellow leaves?",
+      "image": null,
+      "language": "en",
+      "ai_response": "Spray neem oil twice a week.",
+      "created_at": "<datetime>"
+    }
+  }
+}

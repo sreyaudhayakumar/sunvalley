@@ -152,6 +152,36 @@ class CropClinicSnapshotTests(SnapshotMixin, TestCase):
         self.snap("admin_ai_detail", admin.get(API + f"admin/ai-queries/{aid}/"))
         self.snap("ai_delete", f.delete(API + f"ai-queries/{aid}/"))
 
+    def test_secretary_acts_as_farmer(self):
+        """With X-FARMER-ID a secretary asks and follows up for the farmer, and uses AI chat for them."""
+        w = self.w
+        header = {"HTTP_X_FARMER_ID": str(w.farmer.id)}
+        sec, other = self.client_for(w.admin), self.client_for(w.other_admin)
+
+        created = sec.post(API + "expert-queries/", {
+            "farm": str(w.farm.id), "zone": str(w.zone.id), "crop": w.crop.id,
+            "query_title": "Yellow leaves", "query_description": "Asked by the secretary"}, format="multipart", **header)
+        self.snap("sec_expert_create", created)
+        qid = created.json().get("query_id")
+        self.snap("sec_expert_list", sec.get(API + "expert-queries/", **header))
+        self.snap("sec_expert_detail", sec.get(API + f"expert-queries/{qid}/", **header))
+        self.snap("sec_expert_follow_up", sec.post(
+            API + f"expert-queries/{qid}/follow_up/", {"response_text": "More spots today."}, format="multipart", **header))
+        self.snap("sec_expert_unread_summary", sec.get(API + "expert-queries/unread_summary/", **header))
+        self.snap("farmer_sees_sec_query", self.client_for(w.farmer).get(API + f"expert-queries/{qid}/"))
+        self.snap("sec_expert_list_no_header", sec.get(API + "expert-queries/"))
+        self.snap("sec_expert_farmer2_detail", sec.get(
+            API + f"expert-queries/{qid}/", HTTP_X_FARMER_ID=str(w.farmer2.id)))
+        self.snap("other_sec_expert_list", other.get(API + "expert-queries/", **header))
+
+        ai = sec.post(API + "ai-queries/", {
+            "farm": str(w.farm.id), "zone": str(w.zone.id), "crop": w.crop.id, "question": "Why yellow leaves?"},
+            format="multipart", **header)
+        self.snap("sec_ai_create", ai)
+        self.snap("sec_ai_list", sec.get(API + "ai-queries/", **header))
+        self.snap("farmer_sees_sec_ai", self.client_for(w.farmer).get(API + "ai-queries/"))
+        self.snap("other_sec_ai_list", other.get(API + "ai-queries/", **header))
+
     def test_issues_and_alerts(self):
         admin, pid = self.client_for(self.clinic_admin), self.pattern.id
         filters = {"all": {}, "inactive_too": {"active_only": "false"}, "severity": {"severity": "high"},

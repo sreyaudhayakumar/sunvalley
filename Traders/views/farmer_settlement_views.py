@@ -16,6 +16,7 @@ from Traders.models import FarmerPayment
 from asgiref.sync import async_to_sync
 from channels.layers import get_channel_layer
 from accounts.utils import get_effective_farmer
+from accounts.services.farmer_context import FARMER_ID_HEADER
 from Traders.services.farmer_sale_details import FarmerSaleDetails, bank_details, farmer_statement
 import logging
 
@@ -28,7 +29,9 @@ class FarmerSettlementViewSet(ModelViewSet):
     def get_queryset(self):
         user = self.request.user
 
-        if hasattr(user, "sunvalleyadmin"):
+        # A secretary sees every settlement of the SunValley, or only one
+        # farmer's when X-FARMER-ID is sent.
+        if hasattr(user, "sunvalleyadmin") and not self.request.headers.get(FARMER_ID_HEADER):
             return FarmerSettlement.objects.filter(
                 settlement__sunvalley=user.sunvalleyadmin.sunvalley
             )

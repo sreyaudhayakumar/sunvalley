@@ -260,6 +260,22 @@ class TradersSnapshotTests(SnapshotMixin, TestCase):
         self.assert_snapshot("settlement_after_update", self.get(f"settlements/{sid}/"))
 
     # ------------------------------------------------------------------ mark-paid branches
+    def test_secretary_farmer_header(self, *_):
+        """farmer-settlements/: X-FARMER-ID narrows the secretary's list to that farmer; other SunValleys get 403."""
+        self.client.force_authenticate(self.admin)
+        self.create_settlement()
+        self.assert_snapshot("fs_secretary_all", self.get("farmer-settlements/"))
+        self.assert_snapshot("fs_secretary_farmer_header", self.client.get(
+            API + "farmer-settlements/", HTTP_X_FARMER_ID=str(self.farmer.id)))
+        other = CustomUser.objects.create_user(
+            phone_number="+919811000009", password="9999", name="Other Secretary",
+            user_type=CustomUser.SUNVALLEY_ADMIN, is_verified=True,
+        )
+        SunValleyAdmin.objects.create(user=other, sunvalley=self.other_sunvalley)
+        self.client.force_authenticate(other)
+        self.assert_snapshot("fs_other_secretary_farmer_header", self.client.get(
+            API + "farmer-settlements/", HTTP_X_FARMER_ID=str(self.farmer.id)))
+
     def test_mark_paid_branches(self, *_):
         self.client.force_authenticate(self.admin)
         created = self.create_settlement()

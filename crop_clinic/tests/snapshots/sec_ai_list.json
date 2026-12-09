@@ -1,0 +1,27 @@
+{
+  "status": 200,
+  "body": {
+    "farm": {
+      "id": "<uuid>",
+      "name": "Riverside Farm"
+    },
+    "crop": {
+      "id": "<id>",
+      "name": "Banana"
+    },
+    "zone": {
+      "id": "<uuid>",
+      "name": "Zone 1"
+    },
+    "subzone": null,
+    "queries": [
+      {
+        "id": "<uuid>",
+        "question": "Why yellow leaves?",
+        "ai_response": "Spray neem oil twice a week.",
+        "image": null,
+        "created_at": "<datetime>"
+      }
+    ]
+  }
+}

@@ -72,3 +72,14 @@ def get_effective_farmer(request):
 
     setattr(request, _CACHE_ATTR, farmer)
     return farmer
+
+
+def farmer_or_self(request):
+    """
+    The farmer when the caller is a farmer or sends X-FARMER-ID, otherwise the
+    caller. For endpoints that other roles also use for their own records, so
+    they keep working unchanged when no header is sent.
+    """
+    if request.user.user_type == CustomUser.FARMER or request.headers.get(FARMER_ID_HEADER):
+        return get_effective_farmer(request)
+    return request.user

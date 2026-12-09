@@ -59,3 +59,17 @@ class TodoSnapshotTests(SnapshotMixin, TestCase):
         self.assert_snapshot("patch_other_farmer", self.client_for(self.w.farmer2).patch(url, {"status": "completed"}, format="json"))
         self.assert_snapshot("list_after", f.get(API))
         self.assert_snapshot("anon_list", self.client_for().get(API))
+
+    def test_secretary_acts_as_farmer(self):
+        """A secretary with X-FARMER-ID works on that farmer's to-dos; other SunValleys get 403."""
+        w = self.w
+        header = {"HTTP_X_FARMER_ID": str(w.farmer.id)}
+        sec, other = self.client_for(w.admin), self.client_for(w.other_admin)
+        url = API + f"{w.todos[1].id}/"
+        self.assert_snapshot("secretary_list", sec.get(API, **header))
+        self.assert_snapshot("secretary_by_date", sec.get(API + "by-date/", {"date": "2026-01-14"}, **header))
+        self.assert_snapshot("secretary_patch", sec.patch(url, {"status": "completed"}, format="json", **header))
+        self.assert_snapshot("secretary_no_header", sec.get(API))
+        self.assert_snapshot("secretary_other_sunvalley", other.get(API, **header))
+        self.assert_snapshot("secretary_other_sunvalley_patch",
+                             other.patch(url, {"status": "skipped"}, format="json", **header))

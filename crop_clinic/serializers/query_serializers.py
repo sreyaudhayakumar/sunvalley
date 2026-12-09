@@ -188,7 +188,7 @@ class ExpertQuerySerializer(serializers.ModelSerializer):
         request = self.context.get("request")
         if not request or not request.user.is_authenticated:
             return 0
-        viewer_type = "farmer" if request.user == obj.farmer else "admin"
+        viewer_type = self.context.get("viewer_type") or ("farmer" if request.user == obj.farmer else "admin")
         return obj.unread_count_for(viewer_type)
 
     def get_farmer_profile(self, obj):

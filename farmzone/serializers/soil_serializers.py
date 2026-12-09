@@ -1,6 +1,7 @@
 """Soil type, soil data and soil test serializers."""
 from django.utils.translation import gettext as _
 from rest_framework import serializers
+from accounts.services.farmer_context import get_effective_farmer
 from crops.serializer import CropSerializer
 from crops.models import Crop
 from farmzone.models import SoilData, SoilTest, SoilType
@@ -43,7 +44,7 @@ class SoilTestSerializer(serializers.ModelSerializer):
 
     def validate(self, data):
         request = self.context.get("request")
-        user = request.user
+        user = get_effective_farmer(request)  # the farmer, also when a secretary uploads
         if SoilTest.objects.filter(user=user, zone=data["zone"], crop=data["crop"]).exists():
             raise serializers.ValidationError(
                 _("Soil test already exists for this user, zone and crop. Please delete it before uploading a new one.")

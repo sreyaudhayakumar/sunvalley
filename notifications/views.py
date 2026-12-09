@@ -18,6 +18,7 @@ def _body(request):
         return {}
     return data if hasattr(data, "get") else {}
 from accounts.models import CustomUser
+from accounts.services.farmer_context import farmer_or_self
 
 
 class NotificationListView(generics.ListAPIView):
@@ -39,7 +40,8 @@ class NotificationListView(generics.ListAPIView):
                 return CustomUser.objects.get(phone_number=phone_number)
             except CustomUser.DoesNotExist:
                 return None
-        return user if (user and user.is_authenticated) else None
+        # The farmer in X-FARMER-ID when a secretary sends it, else the caller.
+        return farmer_or_self(request) if (user and user.is_authenticated) else None
 
     def get_queryset(self):
         user = self._resolve_user(self.request)
@@ -126,7 +128,8 @@ class NotificationUnreadCountView(generics.GenericAPIView):
                 return CustomUser.objects.get(phone_number=phone_number)
             except CustomUser.DoesNotExist:
                 return None
-        return user if (user and user.is_authenticated) else None
+        # The farmer in X-FARMER-ID when a secretary sends it, else the caller.
+        return farmer_or_self(request) if (user and user.is_authenticated) else None
 
     def get(self, request, *args, **kwargs):
         user = self._resolve_user(request)
@@ -184,7 +187,8 @@ class NotificationMarkReadView(generics.GenericAPIView):
         if notification_id is None:
             return Response({"error": _("Send the notification id: mark-read/<id>/ or {\"id\": <id>}.")},
                             status=status.HTTP_400_BAD_REQUEST)
-        notification = Notification.objects.filter(id=notification_id, user=request.user).first()
+        owner = farmer_or_self(request)
+        notification = Notification.objects.filter(id=notification_id, user=owner).first()
         if not notification:
             return Response({"error": _("Notification not found.")}, status=status.HTTP_404_NOT_FOUND)
         if not notification.is_read:
@@ -196,7 +200,7 @@ class NotificationMarkReadView(generics.GenericAPIView):
                 "message": _("Notification marked as read."),
                 "id": notification.id,
                 "is_read": True,
-                "unread_count": Notification.objects.filter(user=request.user, is_read=False).count(),
+                "unread_count": Notification.objects.filter(user=owner, is_read=False).count(),
             },
             status=status.HTTP_200_OK
         )
@@ -211,7 +215,7 @@ class NotificationMarkAllReadView(generics.GenericAPIView):
     permission_classes = [permissions.IsAuthenticated]
 
     def post(self, request, *args, **kwargs):
-        user = request.user
+        user = farmer_or_self(request) if request.user.is_authenticated else request.user
 
         # ✅ Optional fallback for debugging with phone_number
         phone_number = self.request.query_params.get('phone_number')
@@ -247,7 +251,7 @@ class NotificationDetailView(generics.RetrieveAPIView):
     lookup_field = "id"
 
     def get_queryset(self):
-        return Notification.objects.filter(user=self.request.user)
+        return Notification.objects.filter(user=farmer_or_self(self.request))
 
 
 class NotificationTypesView(generics.GenericAPIView):

@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "id": "<id>",
+    "title": "Harvest verified",
+    "message": [
+      "Harvest verified message"
+    ],
+    "date": "2026-01-21",
+    "is_read": false,
+    "created_at": "<datetime>",
+    "notification_type": "harvest_verified",
+    "reference_id": null,
+    "payload_type": "announce",
+    "route": "/farmer/home",
+    "priority": "high",
+    "sender_name": "SunValley Secretary",
+    "actions": [
+      {
+        "label": "Open",
+        "route": "/farmer/home"
+      }
+    ],
+    "push_summary": "Harvest verified",
+    "notification_id": "<id>",
+    "type": "announce",
+    "description": "Harvest verified",
+    "query_id": "",
+    "request_id": "<id>",
+    "project": "simplifyagri-farm",
+    "display_title": "Harvest verified",
+    "type_label": "Harvest verified"
+  }
+}
