@@ -17,6 +17,7 @@ from .views import (
     DeputySunValleyFarmersAPIView,
     DeputyRecentHarvestAPIView,
     DeputyTraderListAPIView,
+    DeputyTraderPaymentHistoryAPIView,
     DeputyTraderPurchaseDetailAPIView,
     DeputyTraderPurchaseSummaryAPIView,
     DeputyTraderSalesAPIView,
@@ -70,9 +71,10 @@ urlpatterns = [
         DeputyTraderSalesAPIView.as_view(),
         name="deputy-trader-sales"
     ),
-    # quantity / purchased / SunValley commission per trader (no trader payments are tracked)
+    # quantity / purchased / SunValley commission / paid / pending per trader
     path("traders/payments/", DeputyTraderPurchaseSummaryAPIView.as_view(), name="deputy-trader-payment-summary"),
     path("traders/<int:pk>/payments/", DeputyTraderPurchaseDetailAPIView.as_view(), name="deputy-trader-payment-detail"),
+    path("traders/<int:pk>/payment-history/", DeputyTraderPaymentHistoryAPIView.as_view(), name="deputy-trader-payment-history"),
     path(
         "harvest/forecast/",
         DeputyHarvestForecastAPIView.as_view(),

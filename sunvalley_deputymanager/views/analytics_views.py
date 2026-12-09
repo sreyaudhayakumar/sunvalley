@@ -14,7 +14,7 @@ endpoint that already reports it, so the screens agree:
                                                               deputy/commission/)
   farmer dues                         -> FarmerSettlement    (dashboard amount_paid_to_farmers /
                                                               pending_amount, deputy/farmer-payments/)
-  trader purchases (billed)           -> TraderSettlement    (traders/payments/)
+  trader dues                         -> TraderSettlement    (traders/payments/)
   lot remaining / available / trashed -> Lot                 (deputy/stock/)
 
 Range:   date | month=YYYY-MM | year=YYYY | period | start_date / end_date
@@ -74,6 +74,15 @@ def _rounded(rows, fields=SALES_FIELDS):
 
 def _top(rows, key, top, reverse=True):
     return sorted(rows, key=lambda r: r[key], reverse=reverse)[:top]
+
+
+def _trader_status(billed, paid):
+    # same rule as DeputyTraderPaymentSummaryAPIView
+    if billed - paid <= 0:
+        return "paid"
+    if paid <= 0:
+        return "not_paid"
+    return "partial"
 
 
 # =====================================================================
@@ -184,13 +193,14 @@ class DeputyBusinessAnalyticsAPIView(DeputyReportAPIView):
         farmer_paid = q(dues["paid"])
 
         allocated_by_trader = {r["trader_id"]: r["purchase_value"] for r in trader_sales}
-        bill_rows = self._trader_bills(qs["trader_bill"], allocated_by_trader)
-        trader_billed = sum((r["billed"] for r in bill_rows), ZERO)
+        payment_rows = self._trader_payments(qs["trader_bill"], allocated_by_trader)
+        trader_billed = sum((r["billed"] for r in payment_rows), ZERO)
+        trader_paid = sum((r["paid"] for r in payment_rows), ZERO)
 
         no_delivery = self._no_delivery(sunvalleys, p, qs["allocation"], farmer_rows)
 
         mismatched = [
-            r for r in bill_rows
+            r for r in payment_rows
             if abs(r["difference"]) >= RECONCILE_TOLERANCE
         ]
 
@@ -225,6 +235,8 @@ class DeputyBusinessAnalyticsAPIView(DeputyReportAPIView):
                 "total_sales_value": sales["gross_sales"],
                 "commission_earned": sales["commission_earned"],
                 "net_to_farmers": sales["net_to_farmers"],
+                "commission_realised": sales["commission_realised"],
+                "commission_pending": sales["commission_pending"],
                 "effective_commission_rate": sales["effective_rate"],
 
                 # == dashboard amount_paid_to_farmers / pending_amount
@@ -232,8 +244,10 @@ class DeputyBusinessAnalyticsAPIView(DeputyReportAPIView):
                 "amount_paid_to_farmers": farmer_paid,
                 "pending_to_farmers": farmer_payable - farmer_paid,
 
-                # == traders/payments/ total_purchased
+                # == traders/payments/
                 "trader_billed": trader_billed,
+                "trader_paid": trader_paid,
+                "trader_pending": trader_billed - trader_paid,
 
                 "traders_purchased_from": len(trader_sales),
                 "farmers_with_no_delivery": len(no_delivery),
@@ -260,6 +274,7 @@ class DeputyBusinessAnalyticsAPIView(DeputyReportAPIView):
                 "top_by_quantity": _top(trader_sales, "quantity", top),
                 "lowest_by_quantity": _top(trader_sales, "quantity", top, reverse=False),
                 "top_by_purchase_value": _top(trader_sales, "purchase_value", top),
+                "payment_status": _top(payment_rows, "pending", top),
             },
 
             # things that make two screens disagree; should all be 0
@@ -376,23 +391,28 @@ class DeputyBusinessAnalyticsAPIView(DeputyReportAPIView):
 
         return farmer_rows, crop_rows, zero_qty_lots
 
-    # -- trader purchases (billed) ----------------------------------------------
+    # -- trader dues -----------------------------------------------------------
 
-    def _trader_bills(self, trader_bill_qs, allocated_by_trader):
+    def _trader_payments(self, trader_bill_qs, allocated_by_trader):
         rows = (
             trader_bill_qs.order_by()
             .values("trader_id", "trader__name")
-            .annotate(billed=Sum("total_amount"))
+            .annotate(billed=Sum("total_amount"), paid=Sum("paid_amount"))
         )
 
         result = []
         for r in rows:
             billed = q(r["billed"])
+            paid = q(r["paid"])
             allocated = q(allocated_by_trader.get(r["trader_id"]))
             result.append({
                 "trader_id": r["trader_id"],
                 "trader_name": r["trader__name"],
                 "billed": billed,
+                "paid": paid,
+                "pending": billed - paid,
+                "payment_completion_pct": pct(paid, billed),
+                "status": _trader_status(billed, paid),
                 # what the lot allocations say this trader bought
                 "allocated_value": allocated,
                 "difference": billed - allocated,

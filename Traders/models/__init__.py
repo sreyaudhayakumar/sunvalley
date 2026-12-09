@@ -3,7 +3,7 @@
 from .trader import Trader
 from .settlement import Settlement, FarmerSettlement, TraderSettlement
 from .bank import BankSettlementBatch, BankSettlementItem
-from .payment import FarmerPayment
+from .payment import FarmerPayment, TraderPayment, TraderPaymentAllocation
 
 __all__ = [
     "Trader",
@@ -13,4 +13,7 @@ __all__ = [
     "BankSettlementBatch",
     "BankSettlementItem",
     "FarmerPayment",
+    "TraderPayment",
+    "TraderPaymentAllocation",
 ]
+

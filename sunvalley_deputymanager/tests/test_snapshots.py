@@ -82,6 +82,10 @@ class DeputySnapshotTests(SnapshotMixin, TestCase):
         paid = sec.post(f"/api/v1/traders/farmer-settlements/{fs_id}/pay/",
                         {"paid_amount": "1000.00", "payment_method": "cash", "paid_date": DAY}, format="json")
         self.assertEqual(paid.status_code, 200, paid.content)
+        # the trader pays SunValley part of the 150 kg x 50 = 7500 bill
+        trader_paid = sec.post(f"/api/v1/traders/traders/{w.trader.id}/pay/",
+                               {"amount": "3000.00", "payment_method": "bank", "paid_date": DAY}, format="json")
+        self.assertEqual(trader_paid.status_code, 201, trader_paid.content)
         return {"harvest_id": harvest.json()["harvest_id"], "settlement_id": sale.json()["id"]}
 
     def test_reports_with_filters(self):
@@ -104,6 +108,11 @@ class DeputySnapshotTests(SnapshotMixin, TestCase):
         self.assert_snapshot("trader_payments_detail", self.client.get(API + f"traders/{tid}/payments/"))
         self.assert_snapshot("trader_payments_detail_range", self.client.get(
             API + f"traders/{tid}/payments/", {"date_from": "2026-01-01", "date_to": "2026-01-31"}))
+        self.assert_snapshot("trader_payments_detail_partial", self.client.get(API + f"traders/{tid}/payments/", {"status": "partial"}))
+        self.assert_snapshot("trader_payment_history", self.client.get(API + f"traders/{tid}/payment-history/"))
+        self.assert_snapshot("trader_payment_history_range", self.client.get(
+            API + f"traders/{tid}/payment-history/", {"date_from": "2026-01-01", "date_to": "2026-01-31", "payment_method": "bank"}))
+        self.assert_snapshot("trader_payment_history_missing", self.client.get(API + "traders/999999/payment-history/"))
         self.assert_snapshot("trader_payments_missing", self.client.get(API + "traders/999999/payments/"))
         self.assert_snapshot("traders_search", self.client.get(API + "traders/", {"search": "Trader"}))
         self.assert_snapshot("farmers_has_farm", self.client.get(API + "farmers/", {"has_farm": "true"}))
@@ -126,3 +135,4 @@ class DeputySnapshotTests(SnapshotMixin, TestCase):
                 self.assert_snapshot(f"access_{who}_{slug}", client.get(API + path))
         self.assert_snapshot("access_other_deputy_traceability",
                              self.client_for(self.other_deputy).get(API + f"harvest-traceability/{self.ids['harvest_id']}/"))
+

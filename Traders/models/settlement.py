@@ -158,7 +158,29 @@ class TraderSettlement(models.Model):
     # Total amount
     total_amount = models.DecimalField(max_digits=14, decimal_places=2)
 
+    # How much of total_amount the trader has paid SunValley so far
+    # (sum of TraderPaymentAllocation.amount for this line).
+    paid_amount = models.DecimalField(
+        max_digits=14,
+        decimal_places=2,
+        default=Decimal("0.00")
+    )
+    is_paid = models.BooleanField(default=False)
+
+    @property
+    def balance_amount(self):
+        return self.total_amount - self.paid_amount
+
+    @property
+    def payment_status(self):
+        if self.paid_amount <= 0:
+            return "not_paid"
+        elif self.paid_amount < self.total_amount:
+            return "partial"
+        return "paid"
+
     def save(self, *args, **kwargs):
         # Auto-calculate total amount
         self.total_amount = self.quantity_sold * self.price_per_kg
         super().save(*args, **kwargs)
+

@@ -1,0 +1,27 @@
+{
+  "status": 201,
+  "body": {
+    "message": "Payment recorded successfully",
+    "trader_id": "<id>",
+    "trader_name": "Trader One",
+    "payment_id": "<id>",
+    "amount_paid": 1500.0,
+    "payment_method": "cash",
+    "paid_date": "2026-01-15",
+    "allocation_mode": "trader_fifo",
+    "unallocated_amount": 0.0,
+    "allocations": [
+      {
+        "trader_settlement_id": "<id>",
+        "settlement_id": "<id>",
+        "applied_amount": 1500.0,
+        "settlement_balance_after": 2500.0
+      }
+    ],
+    "summary": {
+      "trader_total_amount": 4000.0,
+      "trader_total_paid": 1500.0,
+      "trader_total_pending": 2500.0
+    }
+  }
+}

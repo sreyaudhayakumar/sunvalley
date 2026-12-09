@@ -1,0 +1,101 @@
+{
+  "status": 200,
+  "body": {
+    "trader_id": "<id>",
+    "trader_name": "Trader One",
+    "phone_number": "9822000100",
+    "company_name": "T1 Co",
+    "sunvalleys": [
+      {
+        "id": "<id>",
+        "name": "Snapshot SunValley"
+      }
+    ],
+    "summary": {
+      "total_quantity": 150.0,
+      "total_purchased": 7500.0,
+      "total_commission": 375.0,
+      "total_paid": 3000.0,
+      "total_pending": 4500.0,
+      "status": "partial"
+    },
+    "settlements": [
+      {
+        "id": "<id>",
+        "settlement_id": "<id>",
+        "settlement_date": "<today>",
+        "crop_name": "Banana",
+        "grade": "A",
+        "variety_name": null,
+        "local_name": null,
+        "quantity_sold": "150.00",
+        "price_per_kg": "50.00",
+        "total_amount": "7500.00",
+        "commission_percentage": "5.00",
+        "commission_amount": "375.00",
+        "paid_amount": "3000.00",
+        "balance_amount": "4500.00",
+        "is_paid": false,
+        "payment_status": "partial"
+      }
+    ],
+    "paid_settlements": [],
+    "partially_paid_settlements": [
+      {
+        "id": "<id>",
+        "settlement_id": "<id>",
+        "settlement_date": "<today>",
+        "crop_name": "Banana",
+        "grade": "A",
+        "variety_name": null,
+        "local_name": null,
+        "quantity_sold": "150.00",
+        "price_per_kg": "50.00",
+        "total_amount": "7500.00",
+        "commission_percentage": "5.00",
+        "commission_amount": "375.00",
+        "paid_amount": "3000.00",
+        "balance_amount": "4500.00",
+        "is_paid": false,
+        "payment_status": "partial"
+      }
+    ],
+    "unpaid_settlements": [],
+    "payment_history": [
+      {
+        "id": "<id>",
+        "amount": "3000.00",
+        "payment_method": "bank",
+        "payment_reference": "",
+        "bank_transaction_id": "",
+        "paid_date": "<today>",
+        "settlement": null,
+        "created_at": "<datetime>",
+        "allocations": [
+          {
+            "trader_settlement": "<id>",
+            "settlement_id": "<id>",
+            "settlement_date": "<today>",
+            "crop_name": "Banana",
+            "grade": "A",
+            "variety_name": null,
+            "local_name": null,
+            "quantity_sold": "150.00",
+            "price_per_kg": "50.00",
+            "settlement_line_total": "7500.00",
+            "settlement_line_paid": "3000.00",
+            "amount": "3000.00"
+          }
+        ]
+      }
+    ],
+    "payment_history_pagination": {
+      "count": 1,
+      "page": 1,
+      "page_size": 20,
+      "total_pages": 1,
+      "has_next": false,
+      "has_previous": false
+    }
+  }
+}

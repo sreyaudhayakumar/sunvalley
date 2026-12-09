@@ -9,6 +9,7 @@ from .trader_views import (
     DeputyTraderSalesAPIView,
     DeputyTraderPurchaseSummaryAPIView,
     DeputyTraderPurchaseDetailAPIView,
+    DeputyTraderPaymentHistoryAPIView,
 )
 from .farmer_views import DeputyManagerFarmersView, DeputyFarmerListAPIView, DeputyFarmerHistoryAPIView, DeputySunValleyFarmersAPIView
 from .dashboard_views import Deputy_ManagerDashboardSummaryAPIView
@@ -33,6 +34,7 @@ __all__ = [
     "DeputyTraderSalesAPIView",
     "DeputyTraderPurchaseSummaryAPIView",
     "DeputyTraderPurchaseDetailAPIView",
+    "DeputyTraderPaymentHistoryAPIView",
     "DeputyManagerFarmersView",
     "DeputyCancelledBookingsAPIView",
     "DeputySunValleyCropListAPIView",
@@ -51,3 +53,4 @@ __all__ = [
     "DeputyFarmerPaymentReportAPIView",
     "DeputyStockReportAPIView",
 ]
+

@@ -26,11 +26,15 @@
       "total_sales_value": 7500.0,
       "commission_earned": 375.0,
       "net_to_farmers": 7125.0,
+      "commission_realised": 150.0,
+      "commission_pending": 225.0,
       "effective_commission_rate": 5.0,
       "farmer_amount_payable": 7125.0,
       "amount_paid_to_farmers": 1000.0,
       "pending_to_farmers": 6125.0,
       "trader_billed": 7500.0,
+      "trader_paid": 3000.0,
+      "trader_pending": 4500.0,
       "traders_purchased_from": 1,
       "farmers_with_no_delivery": 0
     },
@@ -229,6 +233,19 @@
           "commission_earned": 375.0,
           "allocation_count": 3,
           "purchase_value": 7500.0
+        }
+      ],
+      "payment_status": [
+        {
+          "trader_id": "<id>",
+          "trader_name": "Trader One",
+          "billed": 7500.0,
+          "paid": 3000.0,
+          "pending": 4500.0,
+          "payment_completion_pct": 40.0,
+          "status": "partial",
+          "allocated_value": 7500.0,
+          "difference": 0.0
         }
       ]
     },

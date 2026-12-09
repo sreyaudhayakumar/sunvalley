@@ -2,7 +2,7 @@
 Recorded responses for the Traders endpoints (see common_testing/snapshot.py).
 
 One flow, the way the secretary app uses it: traders -> settlement (sells stock from lots)
--> farmer settlement payments -> bank batch -> mark paid -> trader payment -> reports.
+-> farmer settlement payments -> bank batch -> mark paid -> reports -> trader pays SunValley.
 A failure means a response changed: fix the code, don't re-record, unless the change is wanted.
 """
 import datetime
@@ -114,8 +114,7 @@ class TradersSnapshotTests(SnapshotMixin, TestCase):
         self.assertEqual(self.client.delete(API + f"traders/{self.trader.id}/").status_code, 405)
         self.assertTrue(Trader.objects.filter(id=self.trader.id).exists())
         # removed trader endpoints
-        for path in (f"traders/{self.trader.id}/pay/", f"traders/{self.trader.id}/payment-history/",
-                     "traders/purchases/", "sales/"):
+        for path in ("traders/purchases/", "sales/"):
             self.assertEqual(self.get(path).status_code, 404, path)
 
     # ------------------------------------------------------------------ settlements
@@ -190,6 +189,29 @@ class TradersSnapshotTests(SnapshotMixin, TestCase):
         self.assert_snapshot("trader_summary", self.get("traders/summary/"))
         self.assert_snapshot("trader_details_range", self.get(f"traders/{tid}/details/", {"date_from": str(DAY), "date_to": str(DAY)}))
         self.assert_snapshot("trader_details_other_sunvalley", self.get(f"traders/{self.foreign_trader.id}/details/"))
+
+        # trader -> SunValley payments (the sale is 80 kg x 50 = 4000)
+        self.assert_snapshot("trader_pay_missing", self.post(f"traders/{tid}/pay/"))
+        self.assert_snapshot("trader_pay_negative", self.post(f"traders/{tid}/pay/", {"amount": "-5"}))
+        self.assert_snapshot("trader_pay_unknown_settlement", self.post(f"traders/{tid}/pay/", {"amount": "10", "settlement_id": 999999}))
+        self.assert_snapshot(
+            "trader_pay_partial",
+            self.post(f"traders/{tid}/pay/", {"amount": "1500.00", "payment_method": "cash", "paid_date": str(DAY)}),
+        )
+        self.assert_snapshot("trader_summary_partial", self.get("traders/summary/", {"status": "partial"}))
+        self.assert_snapshot(
+            "trader_pay_rest",
+            self.post(
+                f"traders/{tid}/pay/",
+                {"amount": "2500.00", "payment_method": "upi", "paid_date": str(DAY), "settlement_id": settlement_id},
+            ),
+        )
+        self.assert_snapshot("trader_pay_other_sunvalley", self.post(f"traders/{self.foreign_trader.id}/pay/", {"amount": "1"}))
+        self.assert_snapshot("trader_payment_history", self.get(f"traders/{tid}/payment-history/"))
+        self.assert_snapshot("trader_payment_history_upi", self.get(f"traders/{tid}/payment-history/", {"payment_method": "upi"}))
+        self.assert_snapshot("trader_details_after_pay", self.get(f"traders/{tid}/details/"))
+        self.assert_snapshot("trader_summary_paid", self.get("traders/summary/", {"status": "paid"}))
+        self.assert_snapshot("trader_summary_pending", self.get("traders/summary/", {"status": "pending"}))
         self.assert_snapshot("fs_summary_end", self.get("farmer-settlements/summary/"))
 
     # ------------------------------------------------------------------ manual-mode settlement
@@ -262,3 +284,4 @@ class TradersSnapshotTests(SnapshotMixin, TestCase):
         self.assert_snapshot("mp_put_ok", put({"payment_id": payment_id, "transaction_id": "NEWTXN"}))
         self.assert_snapshot("mp_put_nan", put({"payment_id": payment_id, "transaction_id": "nan"}))
         self.assert_snapshot("mp_get_final", self.get(url, {"farmer_settlement_id": fs1}))
+

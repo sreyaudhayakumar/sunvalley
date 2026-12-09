@@ -1,18 +1,19 @@
-"""Traders: list, sales, purchase summary / detail (quantity, value and SunValley's commission).
+"""Traders: list, sales, purchase + payment summary / detail, payment history.
 
-SunValley is the trader; trader -> SunValley payments are not tracked or shown.
+Each trader line shows quantity, value, SunValley's commission, and how much of it
+the trader has paid SunValley (TraderPayment, recorded by the secretary).
 """
 from collections import defaultdict
 from django.utils.translation import gettext as _
-from django.db.models import Q
+from django.db.models import F, Q, Sum
 from rest_framework import status
 from rest_framework.response import Response
 from rest_framework.views import APIView
 from inventory.models import LotAllocation
-from Traders.models import Trader, TraderSettlement
-from Traders.serializers import TraderSettlementDetailSerializer
+from Traders.models import Trader, TraderPayment, TraderSettlement
+from Traders.serializers import TraderPaymentHistorySerializer, TraderSettlementDetailSerializer
 from Traders.services.trader_totals import trader_totals
-from sunvalley_deputymanager.services.deputy_common import ZERO, decimal_or_zero, ref
+from sunvalley_deputymanager.services.deputy_common import ZERO, decimal_or_zero, paginate_queryset, ref
 from sunvalley_deputymanager.permissions import IsDeputyManager
 from sunvalley_deputymanager.serializers import DeputyTraderListSerializer
 from .base import DeputyScopeMixin, _filter_by_params
@@ -30,6 +31,23 @@ def _trader_not_found_response():
 def _trader_sunvalley_refs(trader, sunvalleys):
     """Which of the deputy's SunValleys this trader is linked to."""
     return [ref(v) for v in trader.sunvalleys.filter(id__in=sunvalleys)]
+
+
+def _trader_payments(trader, sunvalleys, date_from, date_to):
+    """A trader's payments to the deputy's SunValleys, newest first, optionally limited by paid date."""
+    payments = TraderPayment.objects.filter(
+        trader=trader,
+        sunvalley__in=sunvalleys,
+    ).select_related("settlement").prefetch_related(
+        "allocations__trader_settlement__settlement__crop",
+        "allocations__trader_settlement__variety",
+    ).order_by("-paid_date", "-id")
+
+    if date_from:
+        payments = payments.filter(paid_date__gte=date_from)
+    if date_to:
+        payments = payments.filter(paid_date__lte=date_to)
+    return payments
 
 
 class DeputyTraderListAPIView(DeputyScopeMixin, APIView):
@@ -172,7 +190,9 @@ class DeputyTraderSalesAPIView(DeputyScopeMixin, APIView):
 class DeputyTraderPurchaseSummaryAPIView(DeputyScopeMixin, APIView):
     """
     GET traders/payments/  All traders across the deputy manager's assigned
-    SunValleys, with total quantity / purchased / SunValley commission.
+    SunValleys, with total quantity / purchased / SunValley commission /
+    paid / pending and a status (paid / partial / not_paid).
+    ?status=paid|partial|not_paid|pending  (pending = anything still owed)
     Deputy-manager equivalent of TraderViewSet.summary() for a SunValley admin.
     """
 
@@ -182,6 +202,7 @@ class DeputyTraderPurchaseSummaryAPIView(DeputyScopeMixin, APIView):
         sunvalleys = self.get_sunvalleys(request)
 
         qp = request.query_params
+        status_filter = qp.get("status")
         date_from = qp.get("date_from")
         date_to = qp.get("date_to")
         trader_id = qp.get("trader_id")
@@ -219,17 +240,25 @@ class DeputyTraderPurchaseSummaryAPIView(DeputyScopeMixin, APIView):
             if not lines:  # no settlements in range
                 continue
 
+            totals = trader_totals(lines)
+            if status_filter == "pending":
+                if totals["total_pending"] <= 0:
+                    continue
+            elif status_filter and status_filter != totals["status"]:
+                continue
+
             results.append({
                 "trader_id": trader.id,
                 "trader_name": trader.name,
                 "phone_number": trader.phone_number,
                 "company_name": trader.company_name,
                 "sunvalleys": _trader_sunvalley_refs(trader, sunvalleys),
-                **trader_totals(lines),
+                **totals,
             })
 
         return Response({
             "filters": {
+                "status": status_filter,
                 "date_from": date_from,
                 "date_to": date_to,
                 "trader_id": trader_id,
@@ -243,7 +272,9 @@ class DeputyTraderPurchaseSummaryAPIView(DeputyScopeMixin, APIView):
 class DeputyTraderPurchaseDetailAPIView(DeputyScopeMixin, APIView):
     """
     GET traders/<pk>/payments/  What one trader bought across the deputy
-    manager's assigned SunValleys, with SunValley's commission per line.
+    manager's assigned SunValleys, with SunValley's commission per line,
+    lines split by paid / partial / not_paid, and paginated payment history.
+    ?status=paid|partial|not_paid narrows `settlements`.
     Deputy-manager equivalent of TraderViewSet.details() for a SunValley admin.
     """
 
@@ -256,18 +287,29 @@ class DeputyTraderPurchaseDetailAPIView(DeputyScopeMixin, APIView):
         if not trader:
             return _trader_not_found_response()
 
+        status_filter = request.query_params.get("status")
         date_from = request.query_params.get("date_from")
         date_to = request.query_params.get("date_to")
 
         ts_qs = TraderSettlement.objects.filter(
             trader=trader,
             settlement__sunvalley__in=sunvalleys,
-        ).select_related("settlement", "settlement__crop", "variety")
+        ).select_related("settlement", "settlement__crop", "variety").order_by("settlement__settlement_date", "id")
 
         if date_from:
             ts_qs = ts_qs.filter(settlement__settlement_date__gte=date_from)
         if date_to:
             ts_qs = ts_qs.filter(settlement__settlement_date__lte=date_to)
+
+        paid_qs = ts_qs.filter(paid_amount__gte=F("total_amount"))
+        unpaid_qs = ts_qs.filter(paid_amount=0)
+        partial_qs = ts_qs.filter(paid_amount__gt=0).exclude(paid_amount__gte=F("total_amount"))
+
+        status_map = {"paid": paid_qs, "partial": partial_qs, "not_paid": unpaid_qs}
+        settlements_qs = status_map.get(status_filter, ts_qs)
+
+        payments = _trader_payments(trader, sunvalleys, date_from, date_to)
+        payment_page, payment_pagination = paginate_queryset(payments, request)
 
         return Response({
             "trader_id": trader.id,
@@ -278,5 +320,53 @@ class DeputyTraderPurchaseDetailAPIView(DeputyScopeMixin, APIView):
 
             "summary": trader_totals(ts_qs),
 
-            "settlements": TraderSettlementDetailSerializer(ts_qs, many=True).data,
+            "settlements": TraderSettlementDetailSerializer(settlements_qs, many=True).data,
+            "paid_settlements": TraderSettlementDetailSerializer(paid_qs, many=True).data,
+            "partially_paid_settlements": TraderSettlementDetailSerializer(partial_qs, many=True).data,
+            "unpaid_settlements": TraderSettlementDetailSerializer(unpaid_qs, many=True).data,
+
+            "payment_history": TraderPaymentHistorySerializer(payment_page, many=True).data,
+            "payment_history_pagination": payment_pagination,
         })
+
+
+class DeputyTraderPaymentHistoryAPIView(DeputyScopeMixin, APIView):
+    """
+    GET traders/<pk>/payment-history/  Payments one trader made to the deputy
+    manager's assigned SunValleys, newest first, paginated.
+    ?date_from=&date_to=&payment_method=cash|upi|bank&page=&page_size=
+    Deputy-manager equivalent of TraderViewSet.payment_history() for a SunValley admin.
+    """
+
+    permission_classes = [IsDeputyManager]
+
+    def get(self, request, pk):
+        sunvalleys = self.get_sunvalleys(request)
+
+        trader = _scoped_trader(pk, sunvalleys)
+        if not trader:
+            return _trader_not_found_response()
+
+        payments = _trader_payments(
+            trader,
+            sunvalleys,
+            request.query_params.get("date_from"),
+            request.query_params.get("date_to"),
+        )
+        payment_method = request.query_params.get("payment_method")
+        if payment_method:
+            payments = payments.filter(payment_method=payment_method)
+
+        total_amount = payments.aggregate(total=Sum("amount"))["total"] or ZERO
+
+        page, pagination = paginate_queryset(payments, request)
+
+        return Response({
+            "trader_id": trader.id,
+            "trader_name": trader.name,
+            "sunvalleys": _trader_sunvalley_refs(trader, sunvalleys),
+            "total_amount_in_range": total_amount,
+            "results": TraderPaymentHistorySerializer(page, many=True).data,
+            "pagination": pagination,
+        })
+

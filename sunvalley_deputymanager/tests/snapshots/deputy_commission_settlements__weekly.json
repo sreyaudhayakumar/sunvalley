@@ -44,6 +44,9 @@
         "commission_earned": 375.0,
         "net_to_farmers": 7125.0,
         "trader_billed": 7500.0,
+        "trader_paid": 3000.0,
+        "commission_realised": 150.0,
+        "commission_pending": 225.0,
         "farmer_count": 2
       }
     ],

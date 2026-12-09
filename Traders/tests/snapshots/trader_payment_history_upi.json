@@ -1,0 +1,44 @@
+{
+  "status": 200,
+  "body": {
+    "trader_id": "<id>",
+    "trader_name": "Trader One",
+    "total_amount_in_range": 2500.0,
+    "results": [
+      {
+        "id": "<id>",
+        "amount": "2500.00",
+        "payment_method": "upi",
+        "payment_reference": "",
+        "bank_transaction_id": "",
+        "paid_date": "2026-01-15",
+        "settlement": "<id>",
+        "created_at": "<datetime>",
+        "allocations": [
+          {
+            "trader_settlement": "<id>",
+            "settlement_id": "<id>",
+            "settlement_date": "2026-01-15",
+            "crop_name": "Banana",
+            "grade": "A",
+            "variety_name": null,
+            "local_name": null,
+            "quantity_sold": "80.00",
+            "price_per_kg": "50.00",
+            "settlement_line_total": "4000.00",
+            "settlement_line_paid": "4000.00",
+            "amount": "2500.00"
+          }
+        ]
+      }
+    ],
+    "pagination": {
+      "count": 1,
+      "page": 1,
+      "page_size": 20,
+      "total_pages": 1,
+      "has_next": false,
+      "has_previous": false
+    }
+  }
+}

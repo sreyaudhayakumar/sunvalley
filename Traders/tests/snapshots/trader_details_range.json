@@ -8,7 +8,10 @@
     "summary": {
       "total_quantity": 80.0,
       "total_purchased": 4000.0,
-      "total_commission": 200.0
+      "total_commission": 200.0,
+      "total_paid": 0.0,
+      "total_pending": 4000.0,
+      "status": "not_paid"
     },
     "settlements": [
       {
@@ -23,8 +26,43 @@
         "price_per_kg": "50.00",
         "total_amount": "4000.00",
         "commission_percentage": "5.00",
-        "commission_amount": "200.00"
+        "commission_amount": "200.00",
+        "paid_amount": "0.00",
+        "balance_amount": "4000.00",
+        "is_paid": false,
+        "payment_status": "not_paid"
       }
-    ]
+    ],
+    "paid_settlements": [],
+    "partially_paid_settlements": [],
+    "unpaid_settlements": [
+      {
+        "id": "<id>",
+        "settlement_id": "<id>",
+        "settlement_date": "2026-01-15",
+        "crop_name": "Banana",
+        "grade": "A",
+        "variety_name": null,
+        "local_name": null,
+        "quantity_sold": "80.00",
+        "price_per_kg": "50.00",
+        "total_amount": "4000.00",
+        "commission_percentage": "5.00",
+        "commission_amount": "200.00",
+        "paid_amount": "0.00",
+        "balance_amount": "4000.00",
+        "is_paid": false,
+        "payment_status": "not_paid"
+      }
+    ],
+    "payment_history": [],
+    "payment_history_pagination": {
+      "count": 0,
+      "page": 1,
+      "page_size": 20,
+      "total_pages": 0,
+      "has_next": false,
+      "has_previous": false
+    }
   }
 }

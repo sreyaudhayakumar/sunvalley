@@ -1,0 +1,8 @@
+{
+  "status": 400,
+  "body": {
+    "settlement_id": [
+      "This trader has no sale with this id in your SunValley."
+    ]
+  }
+}

@@ -38,6 +38,8 @@
       "gross_sales": 7500.0,
       "commission_earned": 375.0,
       "net_to_farmers": 7125.0,
+      "commission_realised": 150.0,
+      "commission_pending": 225.0,
       "effective_rate": 5.0,
       "settlements": 1,
       "farmers": 2,
@@ -53,6 +55,8 @@
           "gross_sales": 7500.0,
           "commission_earned": 375.0,
           "net_to_farmers": 7125.0,
+          "commission_realised": 150.0,
+          "commission_pending": 225.0,
           "effective_rate": 5.0,
           "settlements": 1,
           "farmers": 2,
@@ -68,6 +72,8 @@
           "gross_sales": 7500.0,
           "commission_earned": 375.0,
           "net_to_farmers": 7125.0,
+          "commission_realised": 150.0,
+          "commission_pending": 225.0,
           "effective_rate": 5.0,
           "settlements": 1,
           "farmers": 2,
@@ -83,6 +89,8 @@
           "gross_sales": 7500.0,
           "commission_earned": 375.0,
           "net_to_farmers": 7125.0,
+          "commission_realised": 150.0,
+          "commission_pending": 225.0,
           "effective_rate": 5.0,
           "settlements": 1,
           "farmers": 2,
@@ -101,6 +109,8 @@
           "gross_sales": 7500.0,
           "commission_earned": 375.0,
           "net_to_farmers": 7125.0,
+          "commission_realised": 150.0,
+          "commission_pending": 225.0,
           "effective_rate": 5.0,
           "settlements": 1,
           "farmers": 2,
@@ -118,6 +128,8 @@
           "gross_sales": 7500.0,
           "commission_earned": 375.0,
           "net_to_farmers": 7125.0,
+          "commission_realised": 150.0,
+          "commission_pending": 225.0,
           "effective_rate": 5.0,
           "settlements": 1,
           "farmers": 2,
@@ -132,6 +144,8 @@
           "gross_sales": 7500.0,
           "commission_earned": 375.0,
           "net_to_farmers": 7125.0,
+          "commission_realised": 150.0,
+          "commission_pending": 225.0,
           "effective_rate": 5.0,
           "settlements": 1,
           "farmers": 2,
@@ -146,6 +160,8 @@
           "gross_sales": 7500.0,
           "commission_earned": 375.0,
           "net_to_farmers": 7125.0,
+          "commission_realised": 150.0,
+          "commission_pending": 225.0,
           "effective_rate": 5.0,
           "settlements": 1,
           "farmers": 2,
@@ -163,6 +179,8 @@
           "gross_sales": 7500.0,
           "commission_earned": 375.0,
           "net_to_farmers": 7125.0,
+          "commission_realised": 150.0,
+          "commission_pending": 225.0,
           "effective_rate": 5.0,
           "settlements": 1,
           "farmers": 2,
@@ -180,6 +198,8 @@
           "gross_sales": 5500.0,
           "commission_earned": 275.0,
           "net_to_farmers": 5225.0,
+          "commission_realised": 110.0,
+          "commission_pending": 165.0,
           "effective_rate": 5.0,
           "settlements": 1,
           "farmers": 1,
@@ -195,6 +215,8 @@
           "gross_sales": 2000.0,
           "commission_earned": 100.0,
           "net_to_farmers": 1900.0,
+          "commission_realised": 40.0,
+          "commission_pending": 60.0,
           "effective_rate": 5.0,
           "settlements": 1,
           "farmers": 1,
@@ -209,6 +231,8 @@
           "gross_sales": 7500.0,
           "commission_earned": 375.0,
           "net_to_farmers": 7125.0,
+          "commission_realised": 150.0,
+          "commission_pending": 225.0,
           "effective_rate": 5.0,
           "settlements": 1,
           "farmers": 2,
@@ -227,6 +251,8 @@
           "gross_sales": 0.0,
           "commission_earned": 0.0,
           "net_to_farmers": 0.0,
+          "commission_realised": 0.0,
+          "commission_pending": 0.0,
           "effective_rate": 0.0,
           "settlements": 0,
           "farmers": 0,
@@ -248,6 +274,13 @@
             "trend": "up"
           },
           "quantity_sold": {
+            "current": 150.0,
+            "previous": 0.0,
+            "change": 150.0,
+            "change_pct": null,
+            "trend": "up"
+          },
+          "commission_realised": {
             "current": 150.0,
             "previous": 0.0,
             "change": 150.0,
@@ -278,6 +311,8 @@
           "gross_sales": 0.0,
           "commission_earned": 0.0,
           "net_to_farmers": 0.0,
+          "commission_realised": 0.0,
+          "commission_pending": 0.0,
           "effective_rate": 0.0,
           "settlements": 0,
           "farmers": 0,
@@ -299,6 +334,13 @@
             "trend": "up"
           },
           "quantity_sold": {
+            "current": 150.0,
+            "previous": 0.0,
+            "change": 150.0,
+            "change_pct": null,
+            "trend": "up"
+          },
+          "commission_realised": {
             "current": 150.0,
             "previous": 0.0,
             "change": 150.0,
@@ -333,7 +375,8 @@
           "commission_earned": 0.0,
           "gross_sales": 0.0,
           "quantity_sold": 0.0,
-          "effective_rate": 0.0
+          "effective_rate": 0.0,
+          "commission_realised": 0.0
         },
         {
           "year": 2026,
@@ -341,6 +384,7 @@
           "gross_sales": 7500.0,
           "quantity_sold": 150.0,
           "effective_rate": 5.0,
+          "commission_realised": 150.0,
           "change_vs_previous_year": {
             "current": 375.0,
             "previous": 0.0,
@@ -360,14 +404,16 @@
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             },
             {
               "year": 2026,
               "commission_earned": 375.0,
               "gross_sales": 7500.0,
               "quantity_sold": 150.0,
-              "effective_rate": 5.0
+              "effective_rate": 5.0,
+              "commission_realised": 150.0
             }
           ],
           "change_vs_previous_year": {
@@ -387,14 +433,16 @@
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             },
             {
               "year": 2026,
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             }
           ],
           "change_vs_previous_year": {
@@ -414,14 +462,16 @@
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             },
             {
               "year": 2026,
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             }
           ],
           "change_vs_previous_year": {
@@ -441,14 +491,16 @@
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             },
             {
               "year": 2026,
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             }
           ],
           "change_vs_previous_year": {
@@ -468,14 +520,16 @@
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             },
             {
               "year": 2026,
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             }
           ],
           "change_vs_previous_year": {
@@ -495,14 +549,16 @@
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             },
             {
               "year": 2026,
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             }
           ],
           "change_vs_previous_year": {
@@ -522,14 +578,16 @@
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             },
             {
               "year": 2026,
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             }
           ],
           "change_vs_previous_year": {
@@ -549,14 +607,16 @@
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             },
             {
               "year": 2026,
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             }
           ],
           "change_vs_previous_year": {
@@ -576,14 +636,16 @@
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             },
             {
               "year": 2026,
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             }
           ],
           "change_vs_previous_year": {
@@ -603,14 +665,16 @@
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             },
             {
               "year": 2026,
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             }
           ],
           "change_vs_previous_year": {
@@ -630,14 +694,16 @@
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             },
             {
               "year": 2026,
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             }
           ],
           "change_vs_previous_year": {
@@ -657,14 +723,16 @@
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             },
             {
               "year": 2026,
               "commission_earned": 0.0,
               "gross_sales": 0.0,
               "quantity_sold": 0.0,
-              "effective_rate": 0.0
+              "effective_rate": 0.0,
+              "commission_realised": 0.0
             }
           ],
           "change_vs_previous_year": {

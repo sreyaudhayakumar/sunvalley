@@ -18,7 +18,10 @@
         ],
         "total_quantity": 80.0,
         "total_purchased": 4000.0,
-        "total_commission": 200.0
+        "total_commission": 200.0,
+        "total_paid": 0.0,
+        "total_pending": 4000.0,
+        "status": "not_paid"
       }
     ]
   }

@@ -2,6 +2,7 @@
   "status": 200,
   "body": {
     "filters": {
+      "status": null,
       "date_from": null,
       "date_to": null,
       "trader_id": null,
@@ -22,7 +23,10 @@
         ],
         "total_quantity": 150.0,
         "total_purchased": 7500.0,
-        "total_commission": 375.0
+        "total_commission": 375.0,
+        "total_paid": 3000.0,
+        "total_pending": 4500.0,
+        "status": "partial"
       }
     ]
   }

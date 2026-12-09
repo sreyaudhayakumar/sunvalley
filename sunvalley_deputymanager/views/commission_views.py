@@ -26,8 +26,10 @@ from sunvalley_deputymanager.services.commission import (
     commission_lookups,
     compare_summaries,
     delta,
+    paid_ratio,
 )
 from sunvalley_deputymanager.services.deputy_common import (
+    CENT,
     ZERO,
     DeputyReportAPIView,
     int_param,
@@ -48,6 +50,7 @@ YOY_METRICS = (
     "gross_sales",
     "quantity_sold",
     "effective_rate",
+    "commission_realised",
 )
 
 
@@ -339,6 +342,7 @@ class DeputyCommissionSettlementListAPIView(DeputyReportAPIView):
 
         qs = qs.select_related("sunvalley", "crop").annotate(
             trader_billed=_sum_subquery(TraderSettlement, "total_amount"),
+            trader_paid=_sum_subquery(TraderSettlement, "paid_amount"),
             farmer_count=Coalesce(
                 Subquery(
                     FarmerSettlement.objects.filter(settlement=OuterRef("pk"))
@@ -359,6 +363,8 @@ class DeputyCommissionSettlementListAPIView(DeputyReportAPIView):
         for s in page:
             commission = s.commission_amount or ZERO
             billed = s.trader_billed or ZERO
+            paid = s.trader_paid or ZERO
+            realised = (commission * paid_ratio(paid, billed)).quantize(CENT)
 
             results.append({
                 "settlement_id": s.id,
@@ -373,6 +379,9 @@ class DeputyCommissionSettlementListAPIView(DeputyReportAPIView):
                 "commission_earned": commission,
                 "net_to_farmers": s.net_payable,
                 "trader_billed": billed,
+                "trader_paid": paid,
+                "commission_realised": realised,
+                "commission_pending": commission - realised,
                 "farmer_count": s.farmer_count,
             })
 

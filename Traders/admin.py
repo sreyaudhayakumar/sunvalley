@@ -10,6 +10,8 @@ from .models import (
     BankSettlementBatch,
     BankSettlementItem,
     FarmerPayment,
+    TraderPayment,
+    TraderPaymentAllocation,
 )
 
 from crops.models import CropMaster
@@ -238,6 +240,14 @@ class FarmerSettlementAdmin(admin.ModelAdmin):
 # 🔹 TRADER SETTLEMENT ADMIN
 # =====================================================
 
+class TraderPaymentAllocationInline(admin.TabularInline):
+    """Payments from the trader that were put against this sale line (or, on a payment, the lines it paid)."""
+    model = TraderPaymentAllocation
+    extra = 0
+    readonly_fields = ("created_at",)
+    autocomplete_fields = ("payment", "trader_settlement")
+
+
 @admin.register(TraderSettlement)
 class TraderSettlementAdmin(admin.ModelAdmin):
     list_display = (
@@ -249,12 +259,15 @@ class TraderSettlementAdmin(admin.ModelAdmin):
         "quantity_sold",
         "price_per_kg",
         "total_amount",
+        "paid_amount",
+        "is_paid",
     )
     list_select_related = ("settlement__crop", "settlement__sunvalley", "trader", "variety")
     search_fields = ("trader__name", "trader__phone_number", "settlement__crop__name")
-    list_filter = ("settlement__sunvalley", "settlement__settlement_date")
+    list_filter = ("is_paid", "settlement__sunvalley", "settlement__settlement_date")
     autocomplete_fields = ("settlement", "trader", "variety")
     ordering = ("-id",)
+    inlines = [TraderPaymentAllocationInline]
 
 
 # =====================================================
@@ -352,3 +365,49 @@ class FarmerPaymentAdmin(admin.ModelAdmin):
     @admin.display(description="Farmer", ordering="farmer_settlement__farmer__name")
     def farmer_name(self, obj):
         return obj.farmer_settlement.farmer.name if obj.farmer_settlement and obj.farmer_settlement.farmer else "-"
+
+
+# =====================================================
+# 🔹 TRADER PAYMENT ADMIN (trader → SunValley)
+# =====================================================
+
+@admin.register(TraderPayment)
+class TraderPaymentAdmin(admin.ModelAdmin):
+    list_display = (
+        "id",
+        "sunvalley",
+        "trader",
+        "amount",
+        "payment_method",
+        "payment_reference",
+        "bank_transaction_id",
+        "paid_date",
+        "settlement",
+        "created_by",
+        "created_at",
+    )
+    list_select_related = ("sunvalley", "trader", "settlement", "created_by")
+    list_filter = ("sunvalley", "payment_method", "paid_date")
+    search_fields = ("trader__name", "trader__phone_number", "payment_reference", "bank_transaction_id")
+    autocomplete_fields = ("sunvalley", "trader", "settlement", "created_by")
+    readonly_fields = ("created_at",)
+    date_hierarchy = "paid_date"
+    ordering = ("-paid_date", "-id")
+    inlines = [TraderPaymentAllocationInline]
+
+    def save_model(self, request, obj, form, change):
+        if not change and obj.created_by_id is None:
+            obj.created_by = request.user
+        super().save_model(request, obj, form, change)
+
+
+@admin.register(TraderPaymentAllocation)
+class TraderPaymentAllocationAdmin(admin.ModelAdmin):
+    list_display = ("id", "payment", "trader_settlement", "amount", "created_at")
+    list_select_related = ("payment__trader", "trader_settlement")
+    search_fields = ("payment__trader__name", "payment__trader__phone_number", "payment__payment_reference")
+    list_filter = ("created_at",)
+    autocomplete_fields = ("payment", "trader_settlement")
+    readonly_fields = ("created_at",)
+    date_hierarchy = "created_at"
+    ordering = ("-id",)

@@ -13,14 +13,19 @@ Working at allocation level (instead of Settlement.commission_amount)
 lets the numbers be sliced exactly by farmer, trader, grade and variety.
 Totals match Settlement.commission_amount to within paise rounding.
 
-SunValley is the trader, so trader -> SunValley payments are not tracked and
-there is no "realised" / "pending" split of the commission.
+"Realised" commission = the part of the commission already backed by
+trader payments: commission * (trader paid / trader billed) for that
+trader in that settlement. "Pending" = commission - realised.
 """
 
 from collections import defaultdict
 from decimal import Decimal, InvalidOperation
 
-from sunvalley_deputymanager.services.deputy_common import CENT, HUNDRED, ZERO, add_to
+from django.db.models import Sum
+
+from Traders.models import TraderSettlement
+
+from sunvalley_deputymanager.services.deputy_common import CENT, HUNDRED, ONE, ZERO, add_to
 from sunvalley_deputymanager.services.periods import VIEW_GROUPING, bucket_start, period_fields
 
 
@@ -92,13 +97,42 @@ ALLOCATION_FIELDS = (
 )
 
 
+def paid_ratio(paid, billed):
+    """Share of the bill the trader has paid, capped at 1."""
+    return min(paid / billed, ONE) if billed > 0 else ZERO
+
+
+def _paid_ratios(allocation_qs):
+    """
+    {(settlement_id, trader_id): paid / billed} from TraderSettlement,
+    capped at 1. One query, scoped to the settlements in allocation_qs.
+    """
+    rows = (
+        TraderSettlement.objects
+        .filter(settlement_id__in=allocation_qs.order_by().values("settlement_id"))
+        .order_by()
+        .values("settlement_id", "trader_id")
+        .annotate(billed=Sum("total_amount"), paid=Sum("paid_amount"))
+    )
+
+    ratios = {}
+    for r in rows:
+        ratios[(r["settlement_id"], r["trader_id"])] = paid_ratio(
+            r["paid"] or ZERO, r["billed"] or ZERO
+        )
+    return ratios
+
+
 def iter_commission_rows(allocation_qs):
-    """Yield one flat dict per LotAllocation with gross/commission."""
+    """Yield one flat dict per LotAllocation with gross/commission/realised."""
+    ratios = _paid_ratios(allocation_qs)
+
     for a in allocation_qs.order_by().values(*ALLOCATION_FIELDS).iterator():
         quantity = a["quantity"] or ZERO
         gross = quantity * (a["price_per_kg"] or ZERO)
         pct = a["settlement__commission_percentage"] or ZERO
         commission = gross * pct / HUNDRED
+        ratio = ratios.get((a["settlement_id"], a["trader_id"]), ZERO)
         grade = a["lot__grade"]
 
         yield {
@@ -108,6 +142,7 @@ def iter_commission_rows(allocation_qs):
             "gross": gross,
             "pct": pct,
             "commission": commission,
+            "realised": commission * ratio,
             "sunvalley_id": a["settlement__sunvalley_id"],
             "sunvalley_name": a["settlement__sunvalley__name"],
             "crop_id": a["lot__crop_id"],
@@ -128,7 +163,7 @@ def iter_commission_rows(allocation_qs):
 
 class CommissionBucket:
     __slots__ = (
-        "quantity", "gross", "commission",
+        "quantity", "gross", "commission", "realised",
         "settlements", "farmers", "traders",
     )
 
@@ -136,6 +171,7 @@ class CommissionBucket:
         self.quantity = ZERO
         self.gross = ZERO
         self.commission = ZERO
+        self.realised = ZERO
         self.settlements = set()
         self.farmers = set()
         self.traders = set()
@@ -144,6 +180,7 @@ class CommissionBucket:
         self.quantity += row["quantity"]
         self.gross += row["gross"]
         self.commission += row["commission"]
+        self.realised += row["realised"]
         self.settlements.add(row["settlement_id"])
         self.farmers.add(row["farmer_id"])
         self.traders.add(row["trader_id"])
@@ -151,12 +188,15 @@ class CommissionBucket:
     def as_dict(self):
         gross = self.gross.quantize(CENT)
         commission = self.commission.quantize(CENT)
+        realised = self.realised.quantize(CENT)
 
         return {
             "quantity_sold": self.quantity.quantize(CENT),
             "gross_sales": gross,
             "commission_earned": commission,
             "net_to_farmers": gross - commission,
+            "commission_realised": realised,
+            "commission_pending": commission - realised,
             "effective_rate": (
                 (self.commission / self.gross * HUNDRED).quantize(CENT)
                 if self.gross else ZERO
@@ -263,6 +303,7 @@ COMPARE_METRICS = (
     "commission_earned",
     "gross_sales",
     "quantity_sold",
+    "commission_realised",
     "effective_rate",
     "settlements",
 )

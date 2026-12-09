@@ -41,6 +41,8 @@
       "gross_sales": 0.0,
       "commission_earned": 0.0,
       "net_to_farmers": 0.0,
+      "commission_realised": 0.0,
+      "commission_pending": 0.0,
       "effective_rate": 0.0,
       "settlements": 0,
       "farmers": 0,
